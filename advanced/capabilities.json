@@ -23,16 +23,14 @@
   "task2": "Previous non-thinking settings; three APIs run all stages. MOSS only 128 single-audio targets after original 512.",
   "moss_scope": {
     "original": 512,
-    "unanimous_single": 128,
-    "reference": "cancelled_by_user",
-    "multi2": "cancelled_by_user",
-    "multi3": "cancelled_by_user"
+    "old128": "cancelled_by_user_partial_results_retained"
   },
   "qwen2_audio_scope": {
-    "original": "cancelled_by_user",
-    "unanimous_single": 128,
-    "environment": ".venv-qwen-omni",
-    "reference": false,
-    "multi_part": false
+    "old128": "cancelled_by_user",
+    "delivery_sets": [
+      "random120",
+      "majority120"
+    ],
+    "unique_audio_count": 206
   }
 }

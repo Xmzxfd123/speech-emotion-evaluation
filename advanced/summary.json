@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T05:21:18.232118+00:00",
+  "updated_at": "2026-11-28T05:34:40.942501+00:00",
   "expected": 1695,
   "protocol": {
     "seed": 20261128,
@@ -55,17 +55,15 @@
     ],
     "moss_scope": {
       "original": 512,
-      "unanimous_single": 128,
-      "reference": "cancelled_by_user",
-      "multi2": "cancelled_by_user",
-      "multi3": "cancelled_by_user"
+      "old128": "cancelled_by_user_partial_results_retained"
     },
     "qwen2_audio_scope": {
-      "original": "cancelled_by_user",
-      "unanimous_single": 128,
-      "environment": ".venv-qwen-omni",
-      "reference": false,
-      "multi_part": false
+      "old128": "cancelled_by_user",
+      "delivery_sets": [
+        "random120",
+        "majority120"
+      ],
+      "unique_audio_count": 206
     }
   },
   "capabilities": {
@@ -93,17 +91,15 @@
     "task2": "Previous non-thinking settings; three APIs run all stages. MOSS only 128 single-audio targets after original 512.",
     "moss_scope": {
       "original": 512,
-      "unanimous_single": 128,
-      "reference": "cancelled_by_user",
-      "multi2": "cancelled_by_user",
-      "multi3": "cancelled_by_user"
+      "old128": "cancelled_by_user_partial_results_retained"
     },
     "qwen2_audio_scope": {
-      "original": "cancelled_by_user",
-      "unanimous_single": 128,
-      "environment": ".venv-qwen-omni",
-      "reference": false,
-      "multi_part": false
+      "old128": "cancelled_by_user",
+      "delivery_sets": [
+        "random120",
+        "majority120"
+      ],
+      "unique_audio_count": 206
     }
   },
   "models": {
@@ -1023,32 +1019,32 @@
         "error_counts": {}
       },
       "reference": {
-        "completed": 105,
-        "valid": 105,
-        "correct": 66,
-        "pending": 23,
-        "accuracy_completed": 0.6285714285714286,
-        "accuracy_all_lower_bound": 0.515625,
-        "macro_f1_completed": 0.5097778151608379,
+        "completed": 128,
+        "valid": 128,
+        "correct": 80,
+        "pending": 0,
+        "accuracy_completed": 0.625,
+        "accuracy_all_lower_bound": 0.625,
+        "macro_f1_completed": 0.5012933411637913,
         "json_valid_rate": 1.0,
         "schema_valid_rate": 1.0,
-        "latency_mean": 1.3321933333333333,
-        "latency_p95": 1.6422,
+        "latency_mean": 1.427553125,
+        "latency_p95": 1.8246,
         "prediction_counts": {
-          "anger": 15,
+          "anger": 19,
           "disgust": 0,
-          "fear": 8,
-          "happy": 11,
-          "neutral": 66,
+          "fear": 9,
+          "happy": 13,
+          "neutral": 82,
           "sad": 5
         },
         "confusion": {
           "anger": {
-            "anger": 15,
+            "anger": 19,
             "disgust": 0,
             "fear": 0,
-            "happy": 2,
-            "neutral": 14,
+            "happy": 3,
+            "neutral": 18,
             "sad": 0,
             "invalid": 0
           },
@@ -1064,9 +1060,9 @@
           "fear": {
             "anger": 0,
             "disgust": 0,
-            "fear": 8,
+            "fear": 9,
             "happy": 1,
-            "neutral": 8,
+            "neutral": 11,
             "sad": 2,
             "invalid": 0
           },
@@ -1074,8 +1070,8 @@
             "anger": 0,
             "disgust": 0,
             "fear": 0,
-            "happy": 8,
-            "neutral": 7,
+            "happy": 9,
+            "neutral": 8,
             "sad": 0,
             "invalid": 0
           },
@@ -1084,7 +1080,7 @@
             "disgust": 0,
             "fear": 0,
             "happy": 0,
-            "neutral": 32,
+            "neutral": 40,
             "sad": 0,
             "invalid": 0
           },
@@ -1101,9 +1097,9 @@
         "per_class": {
           "anger": {
             "precision": 1.0,
-            "recall": 0.4838709677419355,
-            "f1": 0.6521739130434783,
-            "support": 31
+            "recall": 0.475,
+            "f1": 0.6440677966101694,
+            "support": 40
           },
           "disgust": {
             "precision": 0,
@@ -1113,21 +1109,21 @@
           },
           "fear": {
             "precision": 1.0,
-            "recall": 0.42105263157894735,
-            "f1": 0.5925925925925926,
-            "support": 19
+            "recall": 0.391304347826087,
+            "f1": 0.5625,
+            "support": 23
           },
           "happy": {
-            "precision": 0.7272727272727273,
-            "recall": 0.5333333333333333,
-            "f1": 0.6153846153846153,
-            "support": 15
+            "precision": 0.6923076923076923,
+            "recall": 0.5294117647058824,
+            "f1": 0.5999999999999999,
+            "support": 17
           },
           "neutral": {
-            "precision": 0.48484848484848486,
+            "precision": 0.4878048780487805,
             "recall": 1.0,
-            "f1": 0.653061224489796,
-            "support": 32
+            "f1": 0.6557377049180327,
+            "support": 40
           },
           "sad": {
             "precision": 0.6,
@@ -1140,74 +1136,74 @@
           {
             "truth": "anger",
             "prediction": "neutral",
-            "count": 14
+            "count": 18
           },
           {
             "truth": "fear",
             "prediction": "neutral",
-            "count": 8
+            "count": 11
           },
           {
             "truth": "happy",
             "prediction": "neutral",
-            "count": 7
+            "count": 8
+          },
+          {
+            "truth": "anger",
+            "prediction": "happy",
+            "count": 3
           },
           {
             "truth": "sad",
             "prediction": "neutral",
             "count": 3
-          },
-          {
-            "truth": "anger",
-            "prediction": "happy",
-            "count": 2
           }
         ],
         "error_counts": {},
         "paired": {
-          "valid_pairs": 105,
-          "flips": 11,
-          "before_correct": 62,
-          "after_correct": 66,
-          "wrong_to_correct": 6,
-          "correct_to_wrong": 2
+          "valid_pairs": 128,
+          "flips": 16,
+          "before_correct": 75,
+          "after_correct": 80,
+          "wrong_to_correct": 8,
+          "correct_to_wrong": 3
         }
       },
       "multi2": {
-        "completed": 1,
-        "valid": 1,
-        "pending": 30,
-        "exact_correct": 1,
-        "exact_accuracy": 1.0,
+        "completed": 31,
+        "valid": 22,
+        "pending": 0,
+        "exact_correct": 8,
+        "exact_accuracy": 0.25806451612903225,
         "segments": {
-          "completed": 2,
-          "valid": 2,
-          "correct": 2,
+          "completed": 62,
+          "valid": 44,
+          "correct": 27,
           "pending": 0,
-          "accuracy_completed": 1.0,
-          "accuracy_all_lower_bound": 1.0,
-          "macro_f1_completed": 0.3333333333333333,
+          "accuracy_completed": 0.43548387096774194,
+          "accuracy_all_lower_bound": 0.43548387096774194,
+          "macro_f1_completed": 0.41087239085557,
           "json_valid_rate": 1.0,
-          "schema_valid_rate": 1.0,
-          "latency_mean": 1.8372,
-          "latency_p95": 1.8372,
+          "schema_valid_rate": 0.7096774193548387,
+          "latency_mean": 1.737074193548387,
+          "latency_p95": 1.9364,
           "prediction_counts": {
-            "anger": 0,
+            "anger": 6,
             "disgust": 0,
-            "fear": 0,
-            "happy": 0,
-            "neutral": 1,
+            "fear": 8,
+            "happy": 5,
+            "neutral": 24,
             "sad": 1
           },
           "confusion": {
             "anger": {
-              "anger": 0,
+              "anger": 6,
               "disgust": 0,
               "fear": 0,
-              "happy": 0,
-              "neutral": 0,
+              "happy": 2,
+              "neutral": 6,
               "sad": 0,
-              "invalid": 0
+              "invalid": 9
             },
             "disgust": {
               "anger": 0,
@@ -1221,9 +1217,9 @@
             "fear": {
               "anger": 0,
               "disgust": 0,
-              "fear": 0,
-              "happy": 0,
-              "neutral": 0,
+              "fear": 8,
+              "happy": 1,
+              "neutral": 3,
               "sad": 0,
               "invalid": 0
             },
@@ -1231,19 +1227,176 @@
               "anger": 0,
               "disgust": 0,
               "fear": 0,
-              "happy": 0,
-              "neutral": 0,
+              "happy": 2,
+              "neutral": 3,
               "sad": 0,
-              "invalid": 0
+              "invalid": 1
             },
             "neutral": {
               "anger": 0,
               "disgust": 0,
               "fear": 0,
               "happy": 0,
+              "neutral": 10,
+              "sad": 0,
+              "invalid": 7
+            },
+            "sad": {
+              "anger": 0,
+              "disgust": 0,
+              "fear": 0,
+              "happy": 0,
+              "neutral": 2,
+              "sad": 1,
+              "invalid": 1
+            }
+          },
+          "per_class": {
+            "anger": {
+              "precision": 1.0,
+              "recall": 0.2608695652173913,
+              "f1": 0.41379310344827586,
+              "support": 23
+            },
+            "disgust": {
+              "precision": 0,
+              "recall": 0,
+              "f1": 0,
+              "support": 0
+            },
+            "fear": {
+              "precision": 1.0,
+              "recall": 0.6666666666666666,
+              "f1": 0.8,
+              "support": 12
+            },
+            "happy": {
+              "precision": 0.4,
+              "recall": 0.3333333333333333,
+              "f1": 0.3636363636363636,
+              "support": 6
+            },
+            "neutral": {
+              "precision": 0.4166666666666667,
+              "recall": 0.5882352941176471,
+              "f1": 0.48780487804878053,
+              "support": 17
+            },
+            "sad": {
+              "precision": 1.0,
+              "recall": 0.25,
+              "f1": 0.4,
+              "support": 4
+            }
+          },
+          "top_confusions": [
+            {
+              "truth": "anger",
+              "prediction": "neutral",
+              "count": 6
+            },
+            {
+              "truth": "fear",
+              "prediction": "neutral",
+              "count": 3
+            },
+            {
+              "truth": "happy",
+              "prediction": "neutral",
+              "count": 3
+            },
+            {
+              "truth": "anger",
+              "prediction": "happy",
+              "count": 2
+            },
+            {
+              "truth": "sad",
+              "prediction": "neutral",
+              "count": 2
+            }
+          ],
+          "error_counts": {
+            "invalid_schema": 18
+          }
+        },
+        "change_detection_valid_boundaries": 22,
+        "change_detection_correct": 18,
+        "error_counts": {
+          "invalid_schema": 9
+        }
+      },
+      "multi3": {
+        "completed": 22,
+        "valid": 17,
+        "pending": 0,
+        "exact_correct": 4,
+        "exact_accuracy": 0.18181818181818182,
+        "segments": {
+          "completed": 66,
+          "valid": 51,
+          "correct": 34,
+          "pending": 0,
+          "accuracy_completed": 0.5151515151515151,
+          "accuracy_all_lower_bound": 0.5151515151515151,
+          "macro_f1_completed": 0.4373015873015873,
+          "json_valid_rate": 1.0,
+          "schema_valid_rate": 0.7727272727272727,
+          "latency_mean": 1.9762227272727273,
+          "latency_p95": 2.1628,
+          "prediction_counts": {
+            "anger": 4,
+            "disgust": 0,
+            "fear": 3,
+            "happy": 9,
+            "neutral": 33,
+            "sad": 2
+          },
+          "confusion": {
+            "anger": {
+              "anger": 4,
+              "disgust": 0,
+              "fear": 0,
+              "happy": 2,
+              "neutral": 5,
+              "sad": 0,
+              "invalid": 6
+            },
+            "disgust": {
+              "anger": 0,
+              "disgust": 0,
+              "fear": 0,
+              "happy": 0,
               "neutral": 1,
               "sad": 0,
-              "invalid": 0
+              "invalid": 1
+            },
+            "fear": {
+              "anger": 0,
+              "disgust": 0,
+              "fear": 3,
+              "happy": 1,
+              "neutral": 4,
+              "sad": 1,
+              "invalid": 2
+            },
+            "happy": {
+              "anger": 0,
+              "disgust": 0,
+              "fear": 0,
+              "happy": 6,
+              "neutral": 3,
+              "sad": 0,
+              "invalid": 2
+            },
+            "neutral": {
+              "anger": 0,
+              "disgust": 0,
+              "fear": 0,
+              "happy": 0,
+              "neutral": 20,
+              "sad": 0,
+              "invalid": 3
             },
             "sad": {
               "anger": 0,
@@ -1252,186 +1405,83 @@
               "happy": 0,
               "neutral": 0,
               "sad": 1,
-              "invalid": 0
+              "invalid": 1
             }
           },
           "per_class": {
             "anger": {
-              "precision": 0,
-              "recall": 0,
-              "f1": 0,
-              "support": 0
-            },
-            "disgust": {
-              "precision": 0,
-              "recall": 0,
-              "f1": 0,
-              "support": 0
-            },
-            "fear": {
-              "precision": 0,
-              "recall": 0,
-              "f1": 0,
-              "support": 0
-            },
-            "happy": {
-              "precision": 0,
-              "recall": 0,
-              "f1": 0,
-              "support": 0
-            },
-            "neutral": {
               "precision": 1.0,
-              "recall": 1.0,
-              "f1": 1.0,
-              "support": 1
-            },
-            "sad": {
-              "precision": 1.0,
-              "recall": 1.0,
-              "f1": 1.0,
-              "support": 1
-            }
-          },
-          "top_confusions": [],
-          "error_counts": {}
-        },
-        "change_detection_valid_boundaries": 1,
-        "change_detection_correct": 1,
-        "error_counts": {}
-      },
-      "multi3": {
-        "completed": 1,
-        "valid": 1,
-        "pending": 21,
-        "exact_correct": 0,
-        "exact_accuracy": 0.0,
-        "segments": {
-          "completed": 3,
-          "valid": 3,
-          "correct": 2,
-          "pending": 0,
-          "accuracy_completed": 0.6666666666666666,
-          "accuracy_all_lower_bound": 0.6666666666666666,
-          "macro_f1_completed": 0.13333333333333333,
-          "json_valid_rate": 1.0,
-          "schema_valid_rate": 1.0,
-          "latency_mean": 1.9701,
-          "latency_p95": 1.9701,
-          "prediction_counts": {
-            "anger": 0,
-            "disgust": 0,
-            "fear": 0,
-            "happy": 0,
-            "neutral": 3,
-            "sad": 0
-          },
-          "confusion": {
-            "anger": {
-              "anger": 0,
-              "disgust": 0,
-              "fear": 0,
-              "happy": 0,
-              "neutral": 0,
-              "sad": 0,
-              "invalid": 0
+              "recall": 0.23529411764705882,
+              "f1": 0.38095238095238093,
+              "support": 17
             },
             "disgust": {
-              "anger": 0,
-              "disgust": 0,
-              "fear": 0,
-              "happy": 0,
-              "neutral": 0,
-              "sad": 0,
-              "invalid": 0
-            },
-            "fear": {
-              "anger": 0,
-              "disgust": 0,
-              "fear": 0,
-              "happy": 0,
-              "neutral": 1,
-              "sad": 0,
-              "invalid": 0
-            },
-            "happy": {
-              "anger": 0,
-              "disgust": 0,
-              "fear": 0,
-              "happy": 0,
-              "neutral": 0,
-              "sad": 0,
-              "invalid": 0
-            },
-            "neutral": {
-              "anger": 0,
-              "disgust": 0,
-              "fear": 0,
-              "happy": 0,
-              "neutral": 2,
-              "sad": 0,
-              "invalid": 0
-            },
-            "sad": {
-              "anger": 0,
-              "disgust": 0,
-              "fear": 0,
-              "happy": 0,
-              "neutral": 0,
-              "sad": 0,
-              "invalid": 0
-            }
-          },
-          "per_class": {
-            "anger": {
-              "precision": 0,
-              "recall": 0,
-              "f1": 0,
-              "support": 0
-            },
-            "disgust": {
-              "precision": 0,
-              "recall": 0,
-              "f1": 0,
-              "support": 0
-            },
-            "fear": {
               "precision": 0,
               "recall": 0.0,
               "f1": 0,
-              "support": 1
-            },
-            "happy": {
-              "precision": 0,
-              "recall": 0,
-              "f1": 0,
-              "support": 0
-            },
-            "neutral": {
-              "precision": 0.6666666666666666,
-              "recall": 1.0,
-              "f1": 0.8,
               "support": 2
             },
+            "fear": {
+              "precision": 1.0,
+              "recall": 0.2727272727272727,
+              "f1": 0.42857142857142855,
+              "support": 11
+            },
+            "happy": {
+              "precision": 0.6666666666666666,
+              "recall": 0.5454545454545454,
+              "f1": 0.6,
+              "support": 11
+            },
+            "neutral": {
+              "precision": 0.6060606060606061,
+              "recall": 0.8695652173913043,
+              "f1": 0.7142857142857143,
+              "support": 23
+            },
             "sad": {
-              "precision": 0,
-              "recall": 0,
-              "f1": 0,
-              "support": 0
+              "precision": 0.5,
+              "recall": 0.5,
+              "f1": 0.5,
+              "support": 2
             }
           },
           "top_confusions": [
             {
+              "truth": "anger",
+              "prediction": "neutral",
+              "count": 5
+            },
+            {
               "truth": "fear",
+              "prediction": "neutral",
+              "count": 4
+            },
+            {
+              "truth": "happy",
+              "prediction": "neutral",
+              "count": 3
+            },
+            {
+              "truth": "anger",
+              "prediction": "happy",
+              "count": 2
+            },
+            {
+              "truth": "disgust",
               "prediction": "neutral",
               "count": 1
             }
           ],
-          "error_counts": {}
+          "error_counts": {
+            "invalid_schema": 15
+          }
         },
-        "change_detection_valid_boundaries": 2,
-        "change_detection_correct": 1,
-        "error_counts": {}
+        "change_detection_valid_boundaries": 34,
+        "change_detection_correct": 20,
+        "error_counts": {
+          "invalid_schema": 5
+        }
       }
     },
     "stepaudio-3-realtime": {
@@ -2046,32 +2096,32 @@
     },
     "MOSS-Audio-4B-Instruct": {
       "single": {
-        "completed": 25,
-        "valid": 25,
-        "correct": 17,
-        "pending": 103,
-        "accuracy_completed": 0.68,
-        "accuracy_all_lower_bound": 0.1328125,
-        "macro_f1_completed": 0.3317901234567901,
+        "completed": 53,
+        "valid": 53,
+        "correct": 32,
+        "pending": 75,
+        "accuracy_completed": 0.6037735849056604,
+        "accuracy_all_lower_bound": 0.25,
+        "macro_f1_completed": 0.4275878442545109,
         "json_valid_rate": 1.0,
         "schema_valid_rate": 1.0,
-        "latency_mean": 7.19944,
+        "latency_mean": 7.139624528301887,
         "latency_p95": 8.0352,
         "prediction_counts": {
-          "anger": 7,
+          "anger": 11,
           "disgust": 0,
           "fear": 0,
-          "happy": 1,
-          "neutral": 17,
-          "sad": 0
+          "happy": 3,
+          "neutral": 36,
+          "sad": 3
         },
         "confusion": {
           "anger": {
-            "anger": 6,
+            "anger": 10,
             "disgust": 0,
             "fear": 0,
             "happy": 0,
-            "neutral": 3,
+            "neutral": 5,
             "sad": 0,
             "invalid": 0
           },
@@ -2080,7 +2130,7 @@
             "disgust": 0,
             "fear": 0,
             "happy": 0,
-            "neutral": 0,
+            "neutral": 2,
             "sad": 0,
             "invalid": 0
           },
@@ -2089,7 +2139,7 @@
             "disgust": 0,
             "fear": 0,
             "happy": 0,
-            "neutral": 2,
+            "neutral": 5,
             "sad": 0,
             "invalid": 0
           },
@@ -2097,8 +2147,8 @@
             "anger": 0,
             "disgust": 0,
             "fear": 0,
-            "happy": 1,
-            "neutral": 2,
+            "happy": 3,
+            "neutral": 6,
             "sad": 0,
             "invalid": 0
           },
@@ -2107,8 +2157,8 @@
             "disgust": 0,
             "fear": 0,
             "happy": 0,
-            "neutral": 10,
-            "sad": 0,
+            "neutral": 17,
+            "sad": 1,
             "invalid": 0
           },
           "sad": {
@@ -2116,62 +2166,67 @@
             "disgust": 0,
             "fear": 0,
             "happy": 0,
-            "neutral": 0,
-            "sad": 0,
+            "neutral": 1,
+            "sad": 2,
             "invalid": 0
           }
         },
         "per_class": {
           "anger": {
-            "precision": 0.8571428571428571,
+            "precision": 0.9090909090909091,
             "recall": 0.6666666666666666,
-            "f1": 0.75,
-            "support": 9
+            "f1": 0.7692307692307692,
+            "support": 15
           },
           "disgust": {
             "precision": 0,
-            "recall": 0,
+            "recall": 0.0,
             "f1": 0,
-            "support": 0
+            "support": 2
           },
           "fear": {
             "precision": 0,
             "recall": 0.0,
             "f1": 0,
-            "support": 3
+            "support": 6
           },
           "happy": {
             "precision": 1.0,
             "recall": 0.3333333333333333,
             "f1": 0.5,
-            "support": 3
+            "support": 9
           },
           "neutral": {
-            "precision": 0.5882352941176471,
-            "recall": 1.0,
-            "f1": 0.7407407407407407,
-            "support": 10
+            "precision": 0.4722222222222222,
+            "recall": 0.9444444444444444,
+            "f1": 0.6296296296296297,
+            "support": 18
           },
           "sad": {
-            "precision": 0,
-            "recall": 0,
-            "f1": 0,
-            "support": 0
+            "precision": 0.6666666666666666,
+            "recall": 0.6666666666666666,
+            "f1": 0.6666666666666666,
+            "support": 3
           }
         },
         "top_confusions": [
           {
+            "truth": "happy",
+            "prediction": "neutral",
+            "count": 6
+          },
+          {
             "truth": "anger",
             "prediction": "neutral",
-            "count": 3
+            "count": 5
           },
           {
             "truth": "fear",
             "prediction": "neutral",
-            "count": 2
+            "count": 5
           },
           {
-            "truth": "happy",
+            "truth": "disgust",
             "prediction": "neutral",
             "count": 2
           },
@@ -2304,6 +2359,6 @@
       }
     }
   },
-  "completed": 1390,
+  "completed": 1492,
   "complete": false
 }

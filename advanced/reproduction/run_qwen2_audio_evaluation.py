@@ -1,4 +1,4 @@
-"""Run Qwen2-Audio only on the 128 unanimous anonymous audios."""
+"""Run Qwen2-Audio only on the union of the two delivery cohorts."""
 import argparse,hashlib,json,os,random,time
 from pathlib import Path
 from run_moss_evaluation import ROOT,atomic,now,validate
@@ -9,8 +9,8 @@ os.environ.setdefault('HF_HUB_OFFLINE','1')
 def main():
     parser=argparse.ArgumentParser();parser.add_argument('--wait-for-moss',action='store_true');args=parser.parse_args()
     if args.wait_for_moss:
-        print('Queued: wait for MOSS original 512 and single-audio 128; Qwen weights not loaded.',flush=True)
-        while (len(list((ROOT/'evaluation/results/MOSS-Audio-4B-Instruct').glob('*.json')))<512 or len(list((ROOT/'evaluation/advanced/results/MOSS-Audio-4B-Instruct/single').glob('*.json')))<128):time.sleep(20)
+        print('Queued: wait for MOSS original 512; Qwen weights not loaded.',flush=True)
+        while len(list((ROOT/'evaluation/results/MOSS-Audio-4B-Instruct').glob('*.json')))<512:time.sleep(20)
         time.sleep(5)
     import librosa,torch,transformers
     from transformers import AutoProcessor,Qwen2AudioForConditionalGeneration
@@ -22,14 +22,14 @@ def main():
     print('Loading Qwen2-Audio-7B-Instruct on MPS FP16',flush=True)
     model=Qwen2AudioForConditionalGeneration.from_pretrained(str(folder),local_files_only=True,torch_dtype=dtype,device_map=device,attn_implementation='sdpa').eval()
     sr=processor.feature_extractor.sampling_rate
-    protocol={'model':MODEL,'environment':'.venv-qwen-omni','torch':torch.__version__,'transformers':transformers.__version__,'device':device,'dtype':'float16','attn_implementation':'sdpa','do_sample':False,'max_new_tokens':1536,'use_cache':True,'checkpoint_generation_config':model.generation_config.to_dict(),'scope':{'original':0,'unanimous_single':128},'started_at':now()}
+    protocol={'model':MODEL,'environment':'.venv-qwen-omni','torch':torch.__version__,'transformers':transformers.__version__,'device':device,'dtype':'float16','attn_implementation':'sdpa','do_sample':False,'max_new_tokens':1536,'use_cache':True,'checkpoint_generation_config':model.generation_config.to_dict(),'scope':json.loads((ROOT/'evaluation/delivery/selection.json').read_text())['protocol'],'started_at':now()}
     atomic(ROOT/'evaluation/qwen2_audio_protocol.json',protocol)
-    for stage in ['single']:
-        base=ROOT/'evaluation' if stage=='original' else ROOT/'evaluation/advanced'
+    for stage in ['delivery']:
+        base=ROOT/'evaluation/delivery'
         rows=json.loads((base/'manifest.json').read_text());random.Random(20261130).shuffle(rows)
-        prompt=(ROOT/'情绪识别提示词.txt').read_text() if stage=='original' else (base/'prompts/single.txt').read_text()
+        prompt=(ROOT/'情绪识别提示词.txt').read_text()
         for s in rows:
-            path=base/'results'/MODEL/(s['sample_id']+'.json') if stage=='original' else base/'results'/MODEL/'single'/(s['sample_id']+'.json')
+            path=base/'results'/MODEL/(s['sample_id']+'.json')
             if path.exists():continue
             begin=time.monotonic();started=now();audio_path=base/s['audio'];raw='';failure=None;tokens=0
             atomic(ROOT/'evaluation/qwen2_audio_inflight.json',{'sample_id':s['sample_id'],'stage':stage,'started_at':started})
@@ -50,10 +50,10 @@ def main():
             r={'sample_id':s['sample_id'],'model':MODEL,'task':'emotion','stage':stage,'started_at':started,'finished_at':now(),'latency_seconds':round(time.monotonic()-begin,4),'attempt_number':1,'raw_text':raw,'parsed':parsed,'json_valid':jv,'schema_valid':sv,'error':failure or error,'usage':{'output_tokens':tokens},'prompt_sha256':hashlib.sha256(prompt.encode()).hexdigest(),'audio_sha256':hashlib.sha256(audio_path.read_bytes()).hexdigest(),'parameters':{'device':'mps','dtype':'float16','do_sample':False,'max_new_tokens':1536,'use_cache':True}}
             if stage=='single':r['audio_sha256']=[r['audio_sha256']]
             atomic(path,r)
-            if stage=='single':atomic(base/'attempts'/MODEL/'single'/s['sample_id']/'01.json',r)
+            atomic(base/'attempts'/MODEL/s['sample_id']/'01.json',r)
             (ROOT/'evaluation/qwen2_audio_inflight.json').unlink(missing_ok=True)
             print(json.dumps({'sample_id':s['sample_id'],'stage':stage,'valid':sv,'seconds':r['latency_seconds'],'tokens':tokens,'error':r['error']},ensure_ascii=False),flush=True)
             if failure:raise RuntimeError(failure)
             torch.mps.empty_cache()
-    atomic(ROOT/'evaluation/qwen2_audio_complete.json',{'completed_at':now(),'original':0,'unanimous_single':128})
+    atomic(ROOT/'evaluation/qwen2_audio_complete.json',{'completed_at':now(),'random120':120,'majority120':120,'unique_audios':len(rows)})
 if __name__=='__main__':main()
