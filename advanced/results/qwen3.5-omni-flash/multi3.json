@@ -1,0 +1,69 @@
+{
+  "m_8bd0b12cc1134a3b": {
+    "sample_id": "m_8bd0b12cc1134a3b",
+    "model": "qwen3.5-omni-flash",
+    "stage": "multi3",
+    "started_at": "2026-11-28T04:51:25.788335+00:00",
+    "finished_at": "2026-11-28T04:51:27.758402+00:00",
+    "latency_seconds": 1.9701,
+    "attempt_number": 1,
+    "prompt_sha256": "aed5ee111456f28f49d8cafb843adc7a390913477f1a3602a401e78b13eb352f",
+    "audio_sha256": [
+      "268bb9bd79c30d89f2e57aa779fa5ed3cfe2d07a33023eba4180d5cecf9f96e6"
+    ],
+    "parsed": {
+      "segments": [
+        {
+          "index": 1,
+          "emotion": "neutral",
+          "evidence": "说话人语速平稳，音高适中且无明显起伏，语气平淡陈述事实。",
+          "confidence": 0.9
+        },
+        {
+          "index": 2,
+          "emotion": "neutral",
+          "evidence": "女性声音语调平缓，没有明显的情感波动或强调重音。",
+          "confidence": 0.85
+        },
+        {
+          "index": 3,
+          "emotion": "neutral",
+          "evidence": "说话人语气平和，语速正常，表达需求时没有强烈的情绪色彩。",
+          "confidence": 0.85
+        }
+      ]
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "raw_text": "{\n  \"segments\": [\n    {\n      \"index\": 1,\n      \"emotion\": \"neutral\",\n      \"evidence\": \"说话人语速平稳，音高适中且无明显起伏，语气平淡陈述事实。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"index\": 2,\n      \"emotion\": \"neutral\",\n      \"evidence\": \"女性声音语调平缓，没有明显的情感波动或强调重音。\",\n      \"confidence\": 0.85\n    },\n    {\n      \"index\": 3,\n      \"emotion\": \"neutral\",\n      \"evidence\": \"说话人语气平和，语速正常，表达需求时没有强烈的情绪色彩。\",\n      \"confidence\": 0.85\n    }\n  ]\n}",
+    "reasoning_content": "",
+    "parameters": {
+      "model": "qwen3.5-omni-flash",
+      "modalities": [
+        "text"
+      ],
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "enable_thinking": false,
+      "temperature": 0,
+      "max_tokens": 1536
+    },
+    "http_status": 200,
+    "returned_model": "qwen3.5-omni-flash",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 320,
+      "completion_tokens": 181,
+      "total_tokens": 501,
+      "completion_tokens_details": {
+        "text_tokens": 181
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 51,
+        "text_tokens": 269
+      }
+    }
+  }
+}

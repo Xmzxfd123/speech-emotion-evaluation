@@ -1,0 +1,55 @@
+中等思考、一致样本、中性参考与多情绪评测
+公开快照：2026-11-28T05:08:04.758549+00:00
+完成 1134/1695 条；其中Qwen3.8思考512条，三个API各309条，MOSS及Qwen2-Audio各仅128条单音频。两种本地模型的原始512条结果另见主评测页。
+
+思考设置：仅Qwen3.8，enable_thinking=true、reasoning_effort=medium，其余生成参数不传，使用服务端默认。Qwen3.5官方不支持思考；StepAudio中等强度无法确认，用户明确要求跳过其思考组。与历史非思考结果比较同时改变了其他参数设置，不能把差异只归因于思考。
+第2项按用户要求沿用旧非思考配置：Qwen temperature=0、enable_thinking=false、max_tokens=1536；Step沿用旧接口参数 temperature=0.6、max_response_output_tokens=1536（未确认独立思考开关）；MOSS本地MPS BF16贪心解码，max_new_tokens=1536。
+筛选：从全7442条中，按官方tabulatedVotes.csv的queryType=1纯音频评分筛出所有投票者均投数据集目标类别的274条；再选择128条，六类数量为anger40/disgust2/fear23/happy17/neutral40/sad6，覆盖86位说话人、12句台词。稀有类别样本极少，宏平均F1也受个别样本显著影响。
+参考：仅三个API参与。同一说话人、独立中性音频、排除128个待测文件。优先观众一致，其次中性严格多数，再优先同一句台词。第一条为参考，第二条为目标；模型只预测目标。Qwen API在同一输入中包含两条独立音频，Step在同一会话中先后提交两条音频并只在二者提交后生成一次。MOSS和本地Qwen2-Audio不参与参考及拼接实验。
+拼接：31条双片段+22条三片段，128条源音频在两个集合合计各出现一次。固定随机顺序，片段间插入0.35秒静音，不调节增益。提示词给定片段数，不提供情绪、演员信息、文件名或具体时间边界；相邻相同情绪也须分段输出。因此测试的是已知片段数下的有序情绪识别，不是无约束的情绪边界检测。
+统计：单音频分母为已完成数，格式/调用失败计错。参考改善只在两组均有效的配对中计算，并同时报告各组全部完成结果。多片段既报告整条序列全部正确率，也报告原片段级准确率/Macro-F1；结构无效的整条音频所有片段均计错。
+局限：一致样本偏向清晰表演，不能推广为全数据集性能；观众一致也不等于客观真值；中性参考增加输入长度和上下文，收益不能完全归因于说话人校准；拼接中可能换说话人及台词，且没有新的人类整体标注；格式有效、分类正确都不能证明声学证据真实。
+
+qwen3.8-omni-flash
+  single: 完成128，有效128
+    准确率 82.03%；Macro-F1 0.6920；预测分布 {"anger": 31, "disgust": 0, "fear": 21, "happy": 9, "neutral": 60, "sad": 7}
+  reference: 完成128，有效127
+    准确率 91.41%；Macro-F1 0.7681；预测分布 {"anger": 34, "disgust": 0, "fear": 28, "happy": 15, "neutral": 45, "sad": 5}
+    与无参考配对：{"valid_pairs": 127, "flips": 22, "before_correct": 104, "after_correct": 117, "wrong_to_correct": 17, "correct_to_wrong": 4}
+    错误：{"invalid_schema": 1}
+  multi2: 完成31，有效27
+    整序列准确率 51.61%；片段准确率 69.35%；片段Macro-F1 0.6408
+    错误：{"invalid_schema": 3, "invalid_json": 1}
+  multi3: 完成22，有效17
+    整序列准确率 36.36%；片段准确率 62.12%；片段Macro-F1 0.5844
+    错误：{"invalid_json": 4, "invalid_schema": 1}
+  thinking: 完成512，有效507
+    准确率 30.86%；Macro-F1 0.2681；预测分布 {"anger": 30, "disgust": 0, "fear": 25, "happy": 17, "neutral": 367, "sad": 68}
+    与历史非思考配对：{"valid_pairs": 507, "flips": 87, "before_correct": 165, "after_correct": 158, "wrong_to_correct": 15, "correct_to_wrong": 22}
+    错误：{"invalid_json": 5}
+qwen3.5-omni-flash
+  single: 完成1，有效1
+    准确率 0.00%；Macro-F1 0.0000；预测分布 {"anger": 0, "disgust": 0, "fear": 0, "happy": 0, "neutral": 1, "sad": 0}
+  reference: 完成1，有效1
+    准确率 0.00%；Macro-F1 0.0000；预测分布 {"anger": 0, "disgust": 0, "fear": 0, "happy": 1, "neutral": 0, "sad": 0}
+    与无参考配对：{"valid_pairs": 1, "flips": 1, "before_correct": 0, "after_correct": 0, "wrong_to_correct": 0, "correct_to_wrong": 0}
+  multi2: 完成1，有效1
+    整序列准确率 100.00%；片段准确率 100.00%；片段Macro-F1 0.3333
+  multi3: 完成1，有效1
+    整序列准确率 0.00%；片段准确率 66.67%；片段Macro-F1 0.1333
+stepaudio-3-realtime
+  single: 完成128，有效128
+    准确率 82.81%；Macro-F1 0.6558；预测分布 {"anger": 33, "disgust": 0, "fear": 17, "happy": 19, "neutral": 54, "sad": 5}
+  reference: 完成128，有效128
+    准确率 81.25%；Macro-F1 0.6593；预测分布 {"anger": 33, "disgust": 0, "fear": 16, "happy": 20, "neutral": 56, "sad": 3}
+    与无参考配对：{"valid_pairs": 128, "flips": 11, "before_correct": 106, "after_correct": 104, "wrong_to_correct": 4, "correct_to_wrong": 6}
+  multi2: 完成31，有效30
+    整序列准确率 51.61%；片段准确率 69.35%；片段Macro-F1 0.5414
+    错误：{"invalid_schema": 1}
+  multi3: 完成22，有效21
+    整序列准确率 27.27%；片段准确率 62.12%；片段Macro-F1 0.4871
+    错误：{"invalid_schema": 1}
+MOSS-Audio-4B-Instruct
+  single: 完成0，有效0
+Qwen2-Audio-7B-Instruct
+  single: 完成0，有效0

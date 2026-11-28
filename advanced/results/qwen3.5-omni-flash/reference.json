@@ -1,0 +1,53 @@
+{
+  "u_fa7868667dee6e2d": {
+    "sample_id": "u_fa7868667dee6e2d",
+    "model": "qwen3.5-omni-flash",
+    "stage": "reference",
+    "started_at": "2026-11-28T04:51:22.746010+00:00",
+    "finished_at": "2026-11-28T04:51:23.942013+00:00",
+    "latency_seconds": 1.196,
+    "attempt_number": 1,
+    "prompt_sha256": "2e8cda98c9d17f52cdf142c1de3e9b6c53cbb1a195151c1729470eab8bb1c7b2",
+    "audio_sha256": [
+      "db001a6171d4bf9e290d1fc5d5114165c668a83777900fe28cc3ef6fa4d822cc",
+      "0769196cacd5bb7c9f1ebd3045de1dc7566aad94e08e232f342ce2de41db24f0"
+    ],
+    "parsed": {
+      "emotion": "happy",
+      "evidence": "目标音频中说话人的音高整体显著高于参考音频，且在句末呈现明显的上扬语调，这种高亢且带有积极色彩的声学表现通常与高兴情绪相关。",
+      "confidence": 0.85
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "raw_text": "{\n  \"emotion\": \"happy\",\n  \"evidence\": \"目标音频中说话人的音高整体显著高于参考音频，且在句末呈现明显的上扬语调，这种高亢且带有积极色彩的声学表现通常与高兴情绪相关。\",\n  \"confidence\": 0.85\n}",
+    "reasoning_content": "",
+    "parameters": {
+      "model": "qwen3.5-omni-flash",
+      "modalities": [
+        "text"
+      ],
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "enable_thinking": false,
+      "temperature": 0,
+      "max_tokens": 1536
+    },
+    "http_status": 200,
+    "returned_model": "qwen3.5-omni-flash",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 1298,
+      "completion_tokens": 66,
+      "total_tokens": 1364,
+      "completion_tokens_details": {
+        "text_tokens": 66
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 32,
+        "text_tokens": 1266
+      }
+    }
+  }
+}

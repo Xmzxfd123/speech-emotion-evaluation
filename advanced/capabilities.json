@@ -1,0 +1,38 @@
+{
+  "thinking_models": [
+    "qwen3.8-omni-flash"
+  ],
+  "qwen3.8-omni-flash": {
+    "status": "supported",
+    "enable_thinking": true,
+    "reasoning_effort": "medium",
+    "other_generation_parameters": "omitted: provider defaults",
+    "probe_reasoning_observed": true,
+    "source": "https://help.aliyun.com/en/model-studio/qwen-omni"
+  },
+  "qwen3.5-omni-flash": {
+    "status": "unsupported",
+    "note": "Official capability matrix says no thinking support; probe accepted parameters but returned no reasoning. Not counted as thinking run.",
+    "source": "https://help.aliyun.com/zh/model-studio/omni/"
+  },
+  "stepaudio-3-realtime": {
+    "status": "skipped_by_user",
+    "note": "No confirmed medium thinking control in current realtime interface; supplied fields were not echoed. User explicitly chose to skip thinking stage.",
+    "source": "https://platform.stepfun.ai/docs/en/api-reference/realtime/chat"
+  },
+  "task2": "Previous non-thinking settings; three APIs run all stages. MOSS only 128 single-audio targets after original 512.",
+  "moss_scope": {
+    "original": 512,
+    "unanimous_single": 128,
+    "reference": "cancelled_by_user",
+    "multi2": "cancelled_by_user",
+    "multi3": "cancelled_by_user"
+  },
+  "qwen2_audio_scope": {
+    "original": 512,
+    "unanimous_single": 128,
+    "environment": ".venv-qwen-omni",
+    "reference": false,
+    "multi_part": false
+  }
+}

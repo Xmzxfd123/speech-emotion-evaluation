@@ -1,0 +1,1543 @@
+{
+  "m_39093fac023caa23": {
+    "sample_id": "m_39093fac023caa23",
+    "model": "stepaudio-3-realtime",
+    "stage": "multi3",
+    "started_at": "2026-11-28T04:51:24.622832+00:00",
+    "finished_at": "2026-11-28T04:51:28.901969+00:00",
+    "latency_seconds": 4.2791,
+    "attempt_number": 1,
+    "prompt_sha256": "aed5ee111456f28f49d8cafb843adc7a390913477f1a3602a401e78b13eb352f",
+    "audio_sha256": [
+      "72e63cfc7b1c29594cb92b4b03443e05c878b08fad019fda4e0c9aa6f8e69014"
+    ],
+    "parsed": {
+      "segments": [
+        {
+          "index": 1,
+          "emotion": "neutral",
+          "evidence": "该段语速偏慢，尾音刻意拖长，音量平稳无明显起伏，无强烈情绪外放表现。",
+          "confidence": 0.8
+        },
+        {
+          "index": 2,
+          "emotion": "neutral",
+          "evidence": "该段语速恢复正常，吐字清晰平实，音高音量均无大幅波动。",
+          "confidence": 0.9
+        },
+        {
+          "index": 3,
+          "emotion": "neutral",
+          "evidence": "该段为男性日常提醒语气，语调平缓自然，无夸张的情绪起伏表现。",
+          "confidence": 0.9
+        }
+      ]
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "raw_text": "{\"segments\": [{\"index\": 1, \"emotion\": \"neutral\", \"evidence\": \"该段语速偏慢，尾音刻意拖长，音量平稳无明显起伏，无强烈情绪外放表现。\", \"confidence\": 0.8}, {\"index\": 2, \"emotion\": \"neutral\", \"evidence\": \"该段语速恢复正常，吐字清晰平实，音高音量均无大幅波动。\", \"confidence\": 0.9}, {\"index\": 3, \"emotion\": \"neutral\", \"evidence\": \"该段为男性日常提醒语气，语调平缓自然，无夸张的情绪起伏表现。\", \"confidence\": 0.9}]}",
+    "reasoning_content": "",
+    "http_status": 101,
+    "returned_model": "stepaudio-3-realtime",
+    "parameters": {
+      "modalities": [
+        "text"
+      ],
+      "instructions": "你是一名语音情绪识别评估员。本次提供一条由3个原始单情绪语音片段按时间顺序拼接的音频，片段之间有短静音。不同片段可能由不同说话人说出，相邻片段可以具有相同或不同的情绪。请按顺序分别识别每个原始片段的情绪，恰好输出3个结果；即使相邻情绪相同也不要合并。不要把说话人变化等同于情绪变化，不要把插入的静音单独识别为片段。仅依据可听见的声音表现，不能仅凭台词词义判断，不猜测人物真实心理。\n每段emotion只能为anger、disgust、fear、happy、neutral、sad之一。evidence使用一至两句中文，描述该段实际音高、音量、语速、停顿、重音或声音质量依据；不编造可听线索。不确定时保留最有依据的判断并降低confidence。confidence为0到1的数字，代表自评把握。\n只输出一个标准JSON对象，顶层恰好为segments；segments是长度为3的数组。每个元素恰好包含index、emotion、evidence、confidence四个字段。index为从1开始连续递增的整数，严格对应音频中的原片段顺序；不输出时间戳。不输出Markdown、额外字段或JSON以外的文字。",
+      "input_audio_format": "pcm16",
+      "turn_detection": null,
+      "temperature": 0.6,
+      "max_response_output_tokens": 1536
+    },
+    "usage": {
+      "total_tokens": 530,
+      "input_tokens": 381,
+      "output_tokens": 149,
+      "input_token_details": {
+        "cached_tokens": 256,
+        "text_tokens": 381,
+        "audio_tokens": 0,
+        "cached_tokens_details": {
+          "text_tokens": 256,
+          "audio_tokens": 0
+        }
+      },
+      "output_token_details": {
+        "text_tokens": 149,
+        "audio_tokens": 0
+      }
+    },
+    "response_status": "completed"
+  },
+  "m_90ed02dc44110fe4": {
+    "sample_id": "m_90ed02dc44110fe4",
+    "model": "stepaudio-3-realtime",
+    "stage": "multi3",
+    "started_at": "2026-11-28T04:51:32.176434+00:00",
+    "finished_at": "2026-11-28T04:51:36.611555+00:00",
+    "latency_seconds": 4.4351,
+    "attempt_number": 1,
+    "prompt_sha256": "aed5ee111456f28f49d8cafb843adc7a390913477f1a3602a401e78b13eb352f",
+    "audio_sha256": [
+      "b217df082f70708ccfd9489b5933db0058b227867ee3bec69b6b7ff40dea45b1"
+    ],
+    "parsed": {
+      "segments": [
+        {
+          "index": 1,
+          "emotion": "neutral",
+          "evidence": "该段女性说话人语速平缓，音量适中，音高无明显起伏，语气平静自然。",
+          "confidence": 0.95
+        },
+        {
+          "index": 2,
+          "emotion": "happy",
+          "evidence": "该段男性说话人音量明显拔高，语调上扬，语气轻快有活力。",
+          "confidence": 0.9
+        },
+        {
+          "index": 3,
+          "emotion": "fear",
+          "evidence": "该段男性说话人声音带有颤抖感，重音突出，语速偏急促，传递出错愕不安的情绪。",
+          "confidence": 0.88
+        }
+      ]
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "raw_text": "{\"segments\": [{\"index\": 1, \"emotion\": \"neutral\", \"evidence\": \"该段女性说话人语速平缓，音量适中，音高无明显起伏，语气平静自然。\", \"confidence\": 0.95}, {\"index\": 2, \"emotion\": \"happy\", \"evidence\": \"该段男性说话人音量明显拔高，语调上扬，语气轻快有活力。\", \"confidence\": 0.9}, {\"index\": 3, \"emotion\": \"fear\", \"evidence\": \"该段男性说话人声音带有颤抖感，重音突出，语速偏急促，传递出错愕不安的情绪。\", \"confidence\": 0.88}]}",
+    "reasoning_content": "",
+    "http_status": 101,
+    "returned_model": "stepaudio-3-realtime",
+    "parameters": {
+      "modalities": [
+        "text"
+      ],
+      "instructions": "你是一名语音情绪识别评估员。本次提供一条由3个原始单情绪语音片段按时间顺序拼接的音频，片段之间有短静音。不同片段可能由不同说话人说出，相邻片段可以具有相同或不同的情绪。请按顺序分别识别每个原始片段的情绪，恰好输出3个结果；即使相邻情绪相同也不要合并。不要把说话人变化等同于情绪变化，不要把插入的静音单独识别为片段。仅依据可听见的声音表现，不能仅凭台词词义判断，不猜测人物真实心理。\n每段emotion只能为anger、disgust、fear、happy、neutral、sad之一。evidence使用一至两句中文，描述该段实际音高、音量、语速、停顿、重音或声音质量依据；不编造可听线索。不确定时保留最有依据的判断并降低confidence。confidence为0到1的数字，代表自评把握。\n只输出一个标准JSON对象，顶层恰好为segments；segments是长度为3的数组。每个元素恰好包含index、emotion、evidence、confidence四个字段。index为从1开始连续递增的整数，严格对应音频中的原片段顺序；不输出时间戳。不输出Markdown、额外字段或JSON以外的文字。",
+      "input_audio_format": "pcm16",
+      "turn_detection": null,
+      "temperature": 0.6,
+      "max_response_output_tokens": 1536
+    },
+    "usage": {
+      "total_tokens": 544,
+      "input_tokens": 392,
+      "output_tokens": 152,
+      "input_token_details": {
+        "cached_tokens": 256,
+        "text_tokens": 392,
+        "audio_tokens": 0,
+        "cached_tokens_details": {
+          "text_tokens": 256,
+          "audio_tokens": 0
+        }
+      },
+      "output_token_details": {
+        "text_tokens": 152,
+        "audio_tokens": 0
+      }
+    },
+    "response_status": "completed"
+  },
+  "m_372e641d9fe157f4": {
+    "sample_id": "m_372e641d9fe157f4",
+    "model": "stepaudio-3-realtime",
+    "stage": "multi3",
+    "started_at": "2026-11-28T04:51:29.261499+00:00",
+    "finished_at": "2026-11-28T04:51:33.694899+00:00",
+    "latency_seconds": 4.4333,
+    "attempt_number": 1,
+    "prompt_sha256": "aed5ee111456f28f49d8cafb843adc7a390913477f1a3602a401e78b13eb352f",
+    "audio_sha256": [
+      "e21986dbb62c65a8f5a5c5671436e490f74dcee3b234ad1126c7d7bf1c6caf81"
+    ],
+    "parsed": {
+      "segments": [
+        {
+          "index": 1,
+          "emotion": "neutral",
+          "evidence": "该段男性说话音量平稳，语速适中，无明显情绪起伏，语气平缓。",
+          "confidence": 0.95
+        },
+        {
+          "index": 2,
+          "emotion": "anger",
+          "evidence": "该段女性音量陡然拔高，声线尖锐紧绷，语速急促，带有强烈的激动感。",
+          "confidence": 0.92
+        },
+        {
+          "index": 3,
+          "emotion": "anger",
+          "evidence": "该段女性维持高音量状态，重音刻意落在时间表述上，情绪仍处于激动愤怒的状态。",
+          "confidence": 0.93
+        }
+      ]
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "raw_text": "{\"segments\": [{\"index\": 1, \"emotion\": \"neutral\", \"evidence\": \"该段男性说话音量平稳，语速适中，无明显情绪起伏，语气平缓。\", \"confidence\": 0.95}, {\"index\": 2, \"emotion\": \"anger\", \"evidence\": \"该段女性音量陡然拔高，声线尖锐紧绷，语速急促，带有强烈的激动感。\", \"confidence\": 0.92}, {\"index\": 3, \"emotion\": \"anger\", \"evidence\": \"该段女性维持高音量状态，重音刻意落在时间表述上，情绪仍处于激动愤怒的状态。\", \"confidence\": 0.93}]}",
+    "reasoning_content": "",
+    "http_status": 101,
+    "returned_model": "stepaudio-3-realtime",
+    "parameters": {
+      "modalities": [
+        "text"
+      ],
+      "instructions": "你是一名语音情绪识别评估员。本次提供一条由3个原始单情绪语音片段按时间顺序拼接的音频，片段之间有短静音。不同片段可能由不同说话人说出，相邻片段可以具有相同或不同的情绪。请按顺序分别识别每个原始片段的情绪，恰好输出3个结果；即使相邻情绪相同也不要合并。不要把说话人变化等同于情绪变化，不要把插入的静音单独识别为片段。仅依据可听见的声音表现，不能仅凭台词词义判断，不猜测人物真实心理。\n每段emotion只能为anger、disgust、fear、happy、neutral、sad之一。evidence使用一至两句中文，描述该段实际音高、音量、语速、停顿、重音或声音质量依据；不编造可听线索。不确定时保留最有依据的判断并降低confidence。confidence为0到1的数字，代表自评把握。\n只输出一个标准JSON对象，顶层恰好为segments；segments是长度为3的数组。每个元素恰好包含index、emotion、evidence、confidence四个字段。index为从1开始连续递增的整数，严格对应音频中的原片段顺序；不输出时间戳。不输出Markdown、额外字段或JSON以外的文字。",
+      "input_audio_format": "pcm16",
+      "turn_detection": null,
+      "temperature": 0.6,
+      "max_response_output_tokens": 1536
+    },
+    "usage": {
+      "total_tokens": 539,
+      "input_tokens": 390,
+      "output_tokens": 149,
+      "input_token_details": {
+        "cached_tokens": 256,
+        "text_tokens": 390,
+        "audio_tokens": 0,
+        "cached_tokens_details": {
+          "text_tokens": 256,
+          "audio_tokens": 0
+        }
+      },
+      "output_token_details": {
+        "text_tokens": 149,
+        "audio_tokens": 0
+      }
+    },
+    "response_status": "completed"
+  },
+  "m_7e3963575efa1ce1": {
+    "sample_id": "m_7e3963575efa1ce1",
+    "model": "stepaudio-3-realtime",
+    "stage": "multi3",
+    "started_at": "2026-11-28T04:51:23.707331+00:00",
+    "finished_at": "2026-11-28T04:51:28.542718+00:00",
+    "latency_seconds": 4.8353,
+    "attempt_number": 1,
+    "prompt_sha256": "aed5ee111456f28f49d8cafb843adc7a390913477f1a3602a401e78b13eb352f",
+    "audio_sha256": [
+      "8af989706329477d14bf2da6bc83b95975a11f2f50f11de3f724c8dffa622ff6"
+    ],
+    "parsed": {
+      "segments": [
+        {
+          "index": 1,
+          "emotion": "neutral",
+          "evidence": "该段男声语速平稳，音高无明显起伏，语气平和自然，无强烈情绪外露的表现。",
+          "confidence": 0.95
+        },
+        {
+          "index": 2,
+          "emotion": "neutral",
+          "evidence": "该段男声音量适中，语速均匀，表述平实，未出现音高、音量的异常波动。",
+          "confidence": 0.93
+        },
+        {
+          "index": 3,
+          "emotion": "sad",
+          "evidence": "该段女声音高偏低，语速缓慢拖沓，语气倦怠无力，带有明显的低落感。",
+          "confidence": 0.87
+        }
+      ]
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "raw_text": "{\"segments\": [\n    {\n        \"index\": 1,\n        \"emotion\": \"neutral\",\n        \"evidence\": \"该段男声语速平稳，音高无明显起伏，语气平和自然，无强烈情绪外露的表现。\",\n        \"confidence\": 0.95\n    },\n    {\n        \"index\": 2,\n        \"emotion\": \"neutral\",\n        \"evidence\": \"该段男声音量适中，语速均匀，表述平实，未出现音高、音量的异常波动。\",\n        \"confidence\": 0.93\n    },\n    {\n        \"index\": 3,\n        \"emotion\": \"sad\",\n        \"evidence\": \"该段女声音高偏低，语速缓慢拖沓，语气倦怠无力，带有明显的低落感。\",\n        \"confidence\": 0.87\n    }\n]}",
+    "reasoning_content": "",
+    "http_status": 101,
+    "returned_model": "stepaudio-3-realtime",
+    "parameters": {
+      "modalities": [
+        "text"
+      ],
+      "instructions": "你是一名语音情绪识别评估员。本次提供一条由3个原始单情绪语音片段按时间顺序拼接的音频，片段之间有短静音。不同片段可能由不同说话人说出，相邻片段可以具有相同或不同的情绪。请按顺序分别识别每个原始片段的情绪，恰好输出3个结果；即使相邻情绪相同也不要合并。不要把说话人变化等同于情绪变化，不要把插入的静音单独识别为片段。仅依据可听见的声音表现，不能仅凭台词词义判断，不猜测人物真实心理。\n每段emotion只能为anger、disgust、fear、happy、neutral、sad之一。evidence使用一至两句中文，描述该段实际音高、音量、语速、停顿、重音或声音质量依据；不编造可听线索。不确定时保留最有依据的判断并降低confidence。confidence为0到1的数字，代表自评把握。\n只输出一个标准JSON对象，顶层恰好为segments；segments是长度为3的数组。每个元素恰好包含index、emotion、evidence、confidence四个字段。index为从1开始连续递增的整数，严格对应音频中的原片段顺序；不输出时间戳。不输出Markdown、额外字段或JSON以外的文字。",
+      "input_audio_format": "pcm16",
+      "turn_detection": null,
+      "temperature": 0.6,
+      "max_response_output_tokens": 1536
+    },
+    "usage": {
+      "total_tokens": 567,
+      "input_tokens": 385,
+      "output_tokens": 182,
+      "input_token_details": {
+        "cached_tokens": 256,
+        "text_tokens": 385,
+        "audio_tokens": 0,
+        "cached_tokens_details": {
+          "text_tokens": 256,
+          "audio_tokens": 0
+        }
+      },
+      "output_token_details": {
+        "text_tokens": 182,
+        "audio_tokens": 0
+      }
+    },
+    "response_status": "completed"
+  },
+  "m_dbd6a889471766f0": {
+    "sample_id": "m_dbd6a889471766f0",
+    "model": "stepaudio-3-realtime",
+    "stage": "multi3",
+    "started_at": "2026-11-28T04:51:32.889405+00:00",
+    "finished_at": "2026-11-28T04:51:36.943428+00:00",
+    "latency_seconds": 4.054,
+    "attempt_number": 1,
+    "prompt_sha256": "aed5ee111456f28f49d8cafb843adc7a390913477f1a3602a401e78b13eb352f",
+    "audio_sha256": [
+      "da2a72eee5677b538508be5d1e46c65dc3a6fb7bc3eeb42a96d4fdc98e0aad5c"
+    ],
+    "parsed": {
+      "segments": [
+        {
+          "index": 1,
+          "emotion": "neutral",
+          "evidence": "该段说话人语调平缓无明显起伏，音量适中，以陈述语气表达内容，无强烈情绪外化表现。",
+          "confidence": 0.92
+        },
+        {
+          "index": 2,
+          "emotion": "sad",
+          "evidence": "该段语速偏慢，音调偏低沉，语气带着茫然怅然的质感，传递出低落困惑的情绪。",
+          "confidence": 0.85
+        },
+        {
+          "index": 3,
+          "emotion": "happy",
+          "evidence": "该段音高明显上扬，语速轻快，语气带着惊喜感，末尾伴随轻笑的气音。",
+          "confidence": 0.9
+        }
+      ]
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "raw_text": "{\"segments\": [{\"index\": 1, \"emotion\": \"neutral\", \"evidence\": \"该段说话人语调平缓无明显起伏，音量适中，以陈述语气表达内容，无强烈情绪外化表现。\", \"confidence\": 0.92}, {\"index\": 2, \"emotion\": \"sad\", \"evidence\": \"该段语速偏慢，音调偏低沉，语气带着茫然怅然的质感，传递出低落困惑的情绪。\", \"confidence\": 0.85}, {\"index\": 3, \"emotion\": \"happy\", \"evidence\": \"该段音高明显上扬，语速轻快，语气带着惊喜感，末尾伴随轻笑的气音。\", \"confidence\": 0.9}]}",
+    "reasoning_content": "",
+    "http_status": 101,
+    "returned_model": "stepaudio-3-realtime",
+    "parameters": {
+      "modalities": [
+        "text"
+      ],
+      "instructions": "你是一名语音情绪识别评估员。本次提供一条由3个原始单情绪语音片段按时间顺序拼接的音频，片段之间有短静音。不同片段可能由不同说话人说出，相邻片段可以具有相同或不同的情绪。请按顺序分别识别每个原始片段的情绪，恰好输出3个结果；即使相邻情绪相同也不要合并。不要把说话人变化等同于情绪变化，不要把插入的静音单独识别为片段。仅依据可听见的声音表现，不能仅凭台词词义判断，不猜测人物真实心理。\n每段emotion只能为anger、disgust、fear、happy、neutral、sad之一。evidence使用一至两句中文，描述该段实际音高、音量、语速、停顿、重音或声音质量依据；不编造可听线索。不确定时保留最有依据的判断并降低confidence。confidence为0到1的数字，代表自评把握。\n只输出一个标准JSON对象，顶层恰好为segments；segments是长度为3的数组。每个元素恰好包含index、emotion、evidence、confidence四个字段。index为从1开始连续递增的整数，严格对应音频中的原片段顺序；不输出时间戳。不输出Markdown、额外字段或JSON以外的文字。",
+      "input_audio_format": "pcm16",
+      "turn_detection": null,
+      "temperature": 0.6,
+      "max_response_output_tokens": 1536
+    },
+    "usage": {
+      "total_tokens": 551,
+      "input_tokens": 391,
+      "output_tokens": 160,
+      "input_token_details": {
+        "cached_tokens": 256,
+        "text_tokens": 391,
+        "audio_tokens": 0,
+        "cached_tokens_details": {
+          "text_tokens": 256,
+          "audio_tokens": 0
+        }
+      },
+      "output_token_details": {
+        "text_tokens": 160,
+        "audio_tokens": 0
+      }
+    },
+    "response_status": "completed"
+  },
+  "m_61e6faf54bcf1627": {
+    "sample_id": "m_61e6faf54bcf1627",
+    "model": "stepaudio-3-realtime",
+    "stage": "multi3",
+    "started_at": "2026-11-28T04:51:24.321765+00:00",
+    "finished_at": "2026-11-28T04:51:29.200121+00:00",
+    "latency_seconds": 4.8783,
+    "attempt_number": 1,
+    "prompt_sha256": "aed5ee111456f28f49d8cafb843adc7a390913477f1a3602a401e78b13eb352f",
+    "audio_sha256": [
+      "11d1f017df26d02a01e9ba102109f5daf1b441d8edc694afa30b4401916ad9d5"
+    ],
+    "parsed": {
+      "segments": [
+        {
+          "index": 1,
+          "emotion": "neutral",
+          "evidence": "该段男性说话人语速平缓，音量适中，语调无明显起伏，语气平静客观。",
+          "confidence": 0.95
+        },
+        {
+          "index": 2,
+          "emotion": "anger",
+          "evidence": "该段女性说话人音量大幅拔高，语速偏快，重音突出，语气强硬带有明显的不耐烦感。",
+          "confidence": 0.92
+        },
+        {
+          "index": 3,
+          "emotion": "sad",
+          "evidence": "该段女性说话人音调下沉，语速放缓，声音带有低落无力的质感。",
+          "confidence": 0.88
+        }
+      ]
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "raw_text": "{\"segments\": [{\"index\": 1, \"emotion\": \"neutral\", \"evidence\": \"该段男性说话人语速平缓，音量适中，语调无明显起伏，语气平静客观。\", \"confidence\": 0.95}, {\"index\": 2, \"emotion\": \"anger\", \"evidence\": \"该段女性说话人音量大幅拔高，语速偏快，重音突出，语气强硬带有明显的不耐烦感。\", \"confidence\": 0.92}, {\"index\": 3, \"emotion\": \"sad\", \"evidence\": \"该段女性说话人音调下沉，语速放缓，声音带有低落无力的质感。\", \"confidence\": 0.88}]}",
+    "reasoning_content": "",
+    "http_status": 101,
+    "returned_model": "stepaudio-3-realtime",
+    "parameters": {
+      "modalities": [
+        "text"
+      ],
+      "instructions": "你是一名语音情绪识别评估员。本次提供一条由3个原始单情绪语音片段按时间顺序拼接的音频，片段之间有短静音。不同片段可能由不同说话人说出，相邻片段可以具有相同或不同的情绪。请按顺序分别识别每个原始片段的情绪，恰好输出3个结果；即使相邻情绪相同也不要合并。不要把说话人变化等同于情绪变化，不要把插入的静音单独识别为片段。仅依据可听见的声音表现，不能仅凭台词词义判断，不猜测人物真实心理。\n每段emotion只能为anger、disgust、fear、happy、neutral、sad之一。evidence使用一至两句中文，描述该段实际音高、音量、语速、停顿、重音或声音质量依据；不编造可听线索。不确定时保留最有依据的判断并降低confidence。confidence为0到1的数字，代表自评把握。\n只输出一个标准JSON对象，顶层恰好为segments；segments是长度为3的数组。每个元素恰好包含index、emotion、evidence、confidence四个字段。index为从1开始连续递增的整数，严格对应音频中的原片段顺序；不输出时间戳。不输出Markdown、额外字段或JSON以外的文字。",
+      "input_audio_format": "pcm16",
+      "turn_detection": null,
+      "temperature": 0.6,
+      "max_response_output_tokens": 1536
+    },
+    "usage": {
+      "total_tokens": 557,
+      "input_tokens": 402,
+      "output_tokens": 155,
+      "input_token_details": {
+        "cached_tokens": 256,
+        "text_tokens": 402,
+        "audio_tokens": 0,
+        "cached_tokens_details": {
+          "text_tokens": 256,
+          "audio_tokens": 0
+        }
+      },
+      "output_token_details": {
+        "text_tokens": 155,
+        "audio_tokens": 0
+      }
+    },
+    "response_status": "completed"
+  },
+  "m_41d6a4437c0a0547": {
+    "sample_id": "m_41d6a4437c0a0547",
+    "model": "stepaudio-3-realtime",
+    "stage": "multi3",
+    "started_at": "2026-11-28T04:51:23.397296+00:00",
+    "finished_at": "2026-11-28T04:51:28.335485+00:00",
+    "latency_seconds": 4.9381,
+    "attempt_number": 1,
+    "prompt_sha256": "aed5ee111456f28f49d8cafb843adc7a390913477f1a3602a401e78b13eb352f",
+    "audio_sha256": [
+      "b7dfe7603b9d2cccc5cd40db348d0a782a193cdbd5cce18be9896259e0d858b2"
+    ],
+    "parsed": {
+      "segments": [
+        {
+          "index": 1,
+          "emotion": "happy",
+          "evidence": "该段音高偏高，语调轻快上扬，音量适中，整体语气轻松愉悦。",
+          "confidence": 0.8
+        },
+        {
+          "index": 2,
+          "emotion": "happy",
+          "evidence": "该段音量明显拔高，重音落在核心诉求处，语气夸张明快，情绪积极外放。",
+          "confidence": 0.85
+        },
+        {
+          "index": 3,
+          "emotion": "neutral",
+          "evidence": "该段音高回落至平稳区间，语速均匀无明显起伏，语气平实无强烈情绪波动。",
+          "confidence": 0.75
+        }
+      ]
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "raw_text": "{\"segments\": [{\"index\": 1, \"emotion\": \"happy\", \"evidence\": \"该段音高偏高，语调轻快上扬，音量适中，整体语气轻松愉悦。\", \"confidence\": 0.8}, {\"index\": 2, \"emotion\": \"happy\", \"evidence\": \"该段音量明显拔高，重音落在核心诉求处，语气夸张明快，情绪积极外放。\", \"confidence\": 0.85}, {\"index\": 3, \"emotion\": \"neutral\", \"evidence\": \"该段音高回落至平稳区间，语速均匀无明显起伏，语气平实无强烈情绪波动。\", \"confidence\": 0.75}]}",
+    "reasoning_content": "",
+    "http_status": 101,
+    "returned_model": "stepaudio-3-realtime",
+    "parameters": {
+      "modalities": [
+        "text"
+      ],
+      "instructions": "你是一名语音情绪识别评估员。本次提供一条由3个原始单情绪语音片段按时间顺序拼接的音频，片段之间有短静音。不同片段可能由不同说话人说出，相邻片段可以具有相同或不同的情绪。请按顺序分别识别每个原始片段的情绪，恰好输出3个结果；即使相邻情绪相同也不要合并。不要把说话人变化等同于情绪变化，不要把插入的静音单独识别为片段。仅依据可听见的声音表现，不能仅凭台词词义判断，不猜测人物真实心理。\n每段emotion只能为anger、disgust、fear、happy、neutral、sad之一。evidence使用一至两句中文，描述该段实际音高、音量、语速、停顿、重音或声音质量依据；不编造可听线索。不确定时保留最有依据的判断并降低confidence。confidence为0到1的数字，代表自评把握。\n只输出一个标准JSON对象，顶层恰好为segments；segments是长度为3的数组。每个元素恰好包含index、emotion、evidence、confidence四个字段。index为从1开始连续递增的整数，严格对应音频中的原片段顺序；不输出时间戳。不输出Markdown、额外字段或JSON以外的文字。",
+      "input_audio_format": "pcm16",
+      "turn_detection": null,
+      "temperature": 0.6,
+      "max_response_output_tokens": 1536
+    },
+    "usage": {
+      "total_tokens": 561,
+      "input_tokens": 410,
+      "output_tokens": 151,
+      "input_token_details": {
+        "cached_tokens": 256,
+        "text_tokens": 410,
+        "audio_tokens": 0,
+        "cached_tokens_details": {
+          "text_tokens": 256,
+          "audio_tokens": 0
+        }
+      },
+      "output_token_details": {
+        "text_tokens": 151,
+        "audio_tokens": 0
+      }
+    },
+    "response_status": "completed"
+  },
+  "m_fd095f7c8851cf8c": {
+    "sample_id": "m_fd095f7c8851cf8c",
+    "model": "stepaudio-3-realtime",
+    "stage": "multi3",
+    "started_at": "2026-11-28T04:51:22.474186+00:00",
+    "finished_at": "2026-11-28T04:51:26.954077+00:00",
+    "latency_seconds": 4.4798,
+    "attempt_number": 1,
+    "prompt_sha256": "aed5ee111456f28f49d8cafb843adc7a390913477f1a3602a401e78b13eb352f",
+    "audio_sha256": [
+      "d4c012f655527debc691d08c7231419defd3884084cb5353ea5505ebd9a68628"
+    ],
+    "parsed": {
+      "segments": [
+        {
+          "index": 1,
+          "emotion": "neutral",
+          "evidence": "该段男性说话人声线平稳，音量适中，语速平缓，无明显情绪起伏，呈现日常陈述状态。",
+          "confidence": 0.95
+        },
+        {
+          "index": 2,
+          "emotion": "neutral",
+          "evidence": "该段女性说话人语气温和舒缓，音量平稳，是日常提醒的自然表述状态。",
+          "confidence": 0.93
+        },
+        {
+          "index": 3,
+          "emotion": "happy",
+          "evidence": "该段女性说话人音调明显升高，语速偏快，语气轻快上扬，传递出积极愉悦的状态。",
+          "confidence": 0.92
+        }
+      ]
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "raw_text": "{\"segments\": [{\"index\": 1, \"emotion\": \"neutral\", \"evidence\": \"该段男性说话人声线平稳，音量适中，语速平缓，无明显情绪起伏，呈现日常陈述状态。\", \"confidence\": 0.95}, {\"index\": 2, \"emotion\": \"neutral\", \"evidence\": \"该段女性说话人语气温和舒缓，音量平稳，是日常提醒的自然表述状态。\", \"confidence\": 0.93}, {\"index\": 3, \"emotion\": \"happy\", \"evidence\": \"该段女性说话人音调明显升高，语速偏快，语气轻快上扬，传递出积极愉悦的状态。\", \"confidence\": 0.92}]}",
+    "reasoning_content": "",
+    "http_status": 101,
+    "returned_model": "stepaudio-3-realtime",
+    "parameters": {
+      "modalities": [
+        "text"
+      ],
+      "instructions": "你是一名语音情绪识别评估员。本次提供一条由3个原始单情绪语音片段按时间顺序拼接的音频，片段之间有短静音。不同片段可能由不同说话人说出，相邻片段可以具有相同或不同的情绪。请按顺序分别识别每个原始片段的情绪，恰好输出3个结果；即使相邻情绪相同也不要合并。不要把说话人变化等同于情绪变化，不要把插入的静音单独识别为片段。仅依据可听见的声音表现，不能仅凭台词词义判断，不猜测人物真实心理。\n每段emotion只能为anger、disgust、fear、happy、neutral、sad之一。evidence使用一至两句中文，描述该段实际音高、音量、语速、停顿、重音或声音质量依据；不编造可听线索。不确定时保留最有依据的判断并降低confidence。confidence为0到1的数字，代表自评把握。\n只输出一个标准JSON对象，顶层恰好为segments；segments是长度为3的数组。每个元素恰好包含index、emotion、evidence、confidence四个字段。index为从1开始连续递增的整数，严格对应音频中的原片段顺序；不输出时间戳。不输出Markdown、额外字段或JSON以外的文字。",
+      "input_audio_format": "pcm16",
+      "turn_detection": null,
+      "temperature": 0.6,
+      "max_response_output_tokens": 1536
+    },
+    "usage": {
+      "total_tokens": 546,
+      "input_tokens": 390,
+      "output_tokens": 156,
+      "input_token_details": {
+        "cached_tokens": 256,
+        "text_tokens": 390,
+        "audio_tokens": 0,
+        "cached_tokens_details": {
+          "text_tokens": 256,
+          "audio_tokens": 0
+        }
+      },
+      "output_token_details": {
+        "text_tokens": 156,
+        "audio_tokens": 0
+      }
+    },
+    "response_status": "completed"
+  },
+  "m_8bd0b12cc1134a3b": {
+    "sample_id": "m_8bd0b12cc1134a3b",
+    "model": "stepaudio-3-realtime",
+    "stage": "multi3",
+    "started_at": "2026-11-28T04:48:42.130663+00:00",
+    "finished_at": "2026-11-28T04:48:46.147041+00:00",
+    "latency_seconds": 4.0163,
+    "attempt_number": 1,
+    "prompt_sha256": "aed5ee111456f28f49d8cafb843adc7a390913477f1a3602a401e78b13eb352f",
+    "audio_sha256": [
+      "268bb9bd79c30d89f2e57aa779fa5ed3cfe2d07a33023eba4180d5cecf9f96e6"
+    ],
+    "parsed": {
+      "segments": [
+        {
+          "index": 1,
+          "emotion": "neutral",
+          "evidence": "成年男性说话音量平稳，语速无异常波动，语气无明显情绪偏向。",
+          "confidence": 0.9
+        },
+        {
+          "index": 2,
+          "emotion": "neutral",
+          "evidence": "成年女性音高适中，语调平缓，表述天气相关内容时无明显情绪起伏。",
+          "confidence": 0.92
+        },
+        {
+          "index": 3,
+          "emotion": "neutral",
+          "evidence": "成年女性语速均匀，语气平和，表达想要新闹钟的诉求时无强烈情绪表现。",
+          "confidence": 0.93
+        }
+      ]
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "raw_text": "{\"segments\": [{\"index\": 1, \"emotion\": \"neutral\", \"evidence\": \"成年男性说话音量平稳，语速无异常波动，语气无明显情绪偏向。\", \"confidence\": 0.9}, {\"index\": 2, \"emotion\": \"neutral\", \"evidence\": \"成年女性音高适中，语调平缓，表述天气相关内容时无明显情绪起伏。\", \"confidence\": 0.92}, {\"index\": 3, \"emotion\": \"neutral\", \"evidence\": \"成年女性语速均匀，语气平和，表达想要新闹钟的诉求时无强烈情绪表现。\", \"confidence\": 0.93}]}",
+    "reasoning_content": "",
+    "http_status": 101,
+    "returned_model": "stepaudio-3-realtime",
+    "parameters": {
+      "modalities": [
+        "text"
+      ],
+      "instructions": "你是一名语音情绪识别评估员。本次提供一条由3个原始单情绪语音片段按时间顺序拼接的音频，片段之间有短静音。不同片段可能由不同说话人说出，相邻片段可以具有相同或不同的情绪。请按顺序分别识别每个原始片段的情绪，恰好输出3个结果；即使相邻情绪相同也不要合并。不要把说话人变化等同于情绪变化，不要把插入的静音单独识别为片段。仅依据可听见的声音表现，不能仅凭台词词义判断，不猜测人物真实心理。\n每段emotion只能为anger、disgust、fear、happy、neutral、sad之一。evidence使用一至两句中文，描述该段实际音高、音量、语速、停顿、重音或声音质量依据；不编造可听线索。不确定时保留最有依据的判断并降低confidence。confidence为0到1的数字，代表自评把握。\n只输出一个标准JSON对象，顶层恰好为segments；segments是长度为3的数组。每个元素恰好包含index、emotion、evidence、confidence四个字段。index为从1开始连续递增的整数，严格对应音频中的原片段顺序；不输出时间戳。不输出Markdown、额外字段或JSON以外的文字。",
+      "input_audio_format": "pcm16",
+      "turn_detection": null,
+      "temperature": 0.6,
+      "max_response_output_tokens": 1536
+    },
+    "usage": {
+      "total_tokens": 520,
+      "input_tokens": 378,
+      "output_tokens": 142,
+      "input_token_details": {
+        "cached_tokens": 0,
+        "text_tokens": 378,
+        "audio_tokens": 0,
+        "cached_tokens_details": {
+          "text_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "output_token_details": {
+        "text_tokens": 142,
+        "audio_tokens": 0
+      }
+    },
+    "response_status": "completed"
+  },
+  "m_4664caf2ece1c888": {
+    "sample_id": "m_4664caf2ece1c888",
+    "model": "stepaudio-3-realtime",
+    "stage": "multi3",
+    "started_at": "2026-11-28T04:51:29.571500+00:00",
+    "finished_at": "2026-11-28T04:51:33.920189+00:00",
+    "latency_seconds": 4.3486,
+    "attempt_number": 1,
+    "prompt_sha256": "aed5ee111456f28f49d8cafb843adc7a390913477f1a3602a401e78b13eb352f",
+    "audio_sha256": [
+      "0583010b917e1f0046eb1604227cab65d22662e781eee306fe95fbe038fc87c3"
+    ],
+    "parsed": {
+      "segments": [
+        {
+          "index": 1,
+          "emotion": "neutral",
+          "evidence": "成年男性声线平稳，语速适中，音量无明显起伏，语气平实无强烈情绪波动",
+          "confidence": 0.9
+        },
+        {
+          "index": 2,
+          "emotion": "happy",
+          "evidence": "年轻女性音调偏高，语速偏快，语气轻快带着明显的愉悦感",
+          "confidence": 0.85
+        },
+        {
+          "index": 3,
+          "emotion": "sad",
+          "evidence": "成年男性声线略带疲惫感，语速偏缓，语气低落带着无奈的情绪",
+          "confidence": 0.8
+        }
+      ]
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "raw_text": "{\"segments\": [{\"index\": 1, \"emotion\": \"neutral\", \"evidence\": \"成年男性声线平稳，语速适中，音量无明显起伏，语气平实无强烈情绪波动\", \"confidence\": 0.9}, {\"index\": 2, \"emotion\": \"happy\", \"evidence\": \"年轻女性音调偏高，语速偏快，语气轻快带着明显的愉悦感\", \"confidence\": 0.85}, {\"index\": 3, \"emotion\": \"sad\", \"evidence\": \"成年男性声线略带疲惫感，语速偏缓，语气低落带着无奈的情绪\", \"confidence\": 0.8}]}",
+    "reasoning_content": "",
+    "http_status": 101,
+    "returned_model": "stepaudio-3-realtime",
+    "parameters": {
+      "modalities": [
+        "text"
+      ],
+      "instructions": "你是一名语音情绪识别评估员。本次提供一条由3个原始单情绪语音片段按时间顺序拼接的音频，片段之间有短静音。不同片段可能由不同说话人说出，相邻片段可以具有相同或不同的情绪。请按顺序分别识别每个原始片段的情绪，恰好输出3个结果；即使相邻情绪相同也不要合并。不要把说话人变化等同于情绪变化，不要把插入的静音单独识别为片段。仅依据可听见的声音表现，不能仅凭台词词义判断，不猜测人物真实心理。\n每段emotion只能为anger、disgust、fear、happy、neutral、sad之一。evidence使用一至两句中文，描述该段实际音高、音量、语速、停顿、重音或声音质量依据；不编造可听线索。不确定时保留最有依据的判断并降低confidence。confidence为0到1的数字，代表自评把握。\n只输出一个标准JSON对象，顶层恰好为segments；segments是长度为3的数组。每个元素恰好包含index、emotion、evidence、confidence四个字段。index为从1开始连续递增的整数，严格对应音频中的原片段顺序；不输出时间戳。不输出Markdown、额外字段或JSON以外的文字。",
+      "input_audio_format": "pcm16",
+      "turn_detection": null,
+      "temperature": 0.6,
+      "max_response_output_tokens": 1536
+    },
+    "usage": {
+      "total_tokens": 539,
+      "input_tokens": 396,
+      "output_tokens": 143,
+      "input_token_details": {
+        "cached_tokens": 256,
+        "text_tokens": 396,
+        "audio_tokens": 0,
+        "cached_tokens_details": {
+          "text_tokens": 256,
+          "audio_tokens": 0
+        }
+      },
+      "output_token_details": {
+        "text_tokens": 143,
+        "audio_tokens": 0
+      }
+    },
+    "response_status": "completed"
+  },
+  "m_abe7b8dacdb03d98": {
+    "sample_id": "m_abe7b8dacdb03d98",
+    "model": "stepaudio-3-realtime",
+    "stage": "multi3",
+    "started_at": "2026-11-28T04:51:31.866405+00:00",
+    "finished_at": "2026-11-28T04:51:36.461461+00:00",
+    "latency_seconds": 4.595,
+    "attempt_number": 1,
+    "prompt_sha256": "aed5ee111456f28f49d8cafb843adc7a390913477f1a3602a401e78b13eb352f",
+    "audio_sha256": [
+      "6e6df320015dac9f2850e1a1e845eefd1d4b041e7d012e5f8ca386079ae5cdb0"
+    ],
+    "parsed": {
+      "segments": [
+        {
+          "index": 1,
+          "emotion": "anger",
+          "evidence": "该段说话人音量大幅拔高，咬字重且语气强硬，带有明显的激动愤怒感。",
+          "confidence": 0.9
+        },
+        {
+          "index": 2,
+          "emotion": "disgust",
+          "evidence": "该段说话人语调下沉，重音刻意落在描述湿滑的词组上，带有明显的嫌弃反感情绪。",
+          "confidence": 0.85
+        },
+        {
+          "index": 3,
+          "emotion": "neutral",
+          "evidence": "该段说话人语速平缓，音量适中，无明显情绪起伏，属于客观陈述状态。",
+          "confidence": 0.95
+        }
+      ]
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "raw_text": "{\"segments\": [{\"index\": 1, \"emotion\": \"anger\", \"evidence\": \"该段说话人音量大幅拔高，咬字重且语气强硬，带有明显的激动愤怒感。\", \"confidence\": 0.9}, {\"index\": 2, \"emotion\": \"disgust\", \"evidence\": \"该段说话人语调下沉，重音刻意落在描述湿滑的词组上，带有明显的嫌弃反感情绪。\", \"confidence\": 0.85}, {\"index\": 3, \"emotion\": \"neutral\", \"evidence\": \"该段说话人语速平缓，音量适中，无明显情绪起伏，属于客观陈述状态。\", \"confidence\": 0.95}]}",
+    "reasoning_content": "",
+    "http_status": 101,
+    "returned_model": "stepaudio-3-realtime",
+    "parameters": {
+      "modalities": [
+        "text"
+      ],
+      "instructions": "你是一名语音情绪识别评估员。本次提供一条由3个原始单情绪语音片段按时间顺序拼接的音频，片段之间有短静音。不同片段可能由不同说话人说出，相邻片段可以具有相同或不同的情绪。请按顺序分别识别每个原始片段的情绪，恰好输出3个结果；即使相邻情绪相同也不要合并。不要把说话人变化等同于情绪变化，不要把插入的静音单独识别为片段。仅依据可听见的声音表现，不能仅凭台词词义判断，不猜测人物真实心理。\n每段emotion只能为anger、disgust、fear、happy、neutral、sad之一。evidence使用一至两句中文，描述该段实际音高、音量、语速、停顿、重音或声音质量依据；不编造可听线索。不确定时保留最有依据的判断并降低confidence。confidence为0到1的数字，代表自评把握。\n只输出一个标准JSON对象，顶层恰好为segments；segments是长度为3的数组。每个元素恰好包含index、emotion、evidence、confidence四个字段。index为从1开始连续递增的整数，严格对应音频中的原片段顺序；不输出时间戳。不输出Markdown、额外字段或JSON以外的文字。",
+      "input_audio_format": "pcm16",
+      "turn_detection": null,
+      "temperature": 0.6,
+      "max_response_output_tokens": 1536
+    },
+    "usage": {
+      "total_tokens": 564,
+      "input_tokens": 411,
+      "output_tokens": 153,
+      "input_token_details": {
+        "cached_tokens": 256,
+        "text_tokens": 411,
+        "audio_tokens": 0,
+        "cached_tokens_details": {
+          "text_tokens": 256,
+          "audio_tokens": 0
+        }
+      },
+      "output_token_details": {
+        "text_tokens": 153,
+        "audio_tokens": 0
+      }
+    },
+    "response_status": "completed"
+  },
+  "m_3f48bbe715945f9d": {
+    "sample_id": "m_3f48bbe715945f9d",
+    "model": "stepaudio-3-realtime",
+    "stage": "multi3",
+    "started_at": "2026-11-28T04:51:30.703363+00:00",
+    "finished_at": "2026-11-28T04:51:34.910026+00:00",
+    "latency_seconds": 4.2066,
+    "attempt_number": 1,
+    "prompt_sha256": "aed5ee111456f28f49d8cafb843adc7a390913477f1a3602a401e78b13eb352f",
+    "audio_sha256": [
+      "d4ab0887c613ecae42d72f45fb4a6898d3c5d2b7796324bf51b0ff8b30879015"
+    ],
+    "parsed": {
+      "segments": [
+        {
+          "index": 1,
+          "emotion": "happy",
+          "evidence": "该段音量明显拔高，语调上扬，语气充满迫切的期待感，声线明亮有活力。",
+          "confidence": 0.9
+        },
+        {
+          "index": 2,
+          "emotion": "neutral",
+          "evidence": "该段语速平缓，音量回落至正常水平，语调起伏极小，仅带有轻微的恍然感。",
+          "confidence": 0.85
+        },
+        {
+          "index": 3,
+          "emotion": "neutral",
+          "evidence": "该段语速平稳，音高无明显波动，语气笃定平实，没有强烈的情绪外放表现。",
+          "confidence": 0.92
+        }
+      ]
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "raw_text": "{\"segments\": [{\"index\": 1, \"emotion\": \"happy\", \"evidence\": \"该段音量明显拔高，语调上扬，语气充满迫切的期待感，声线明亮有活力。\", \"confidence\": 0.9}, {\"index\": 2, \"emotion\": \"neutral\", \"evidence\": \"该段语速平缓，音量回落至正常水平，语调起伏极小，仅带有轻微的恍然感。\", \"confidence\": 0.85}, {\"index\": 3, \"emotion\": \"neutral\", \"evidence\": \"该段语速平稳，音高无明显波动，语气笃定平实，没有强烈的情绪外放表现。\", \"confidence\": 0.92}]}",
+    "reasoning_content": "",
+    "http_status": 101,
+    "returned_model": "stepaudio-3-realtime",
+    "parameters": {
+      "modalities": [
+        "text"
+      ],
+      "instructions": "你是一名语音情绪识别评估员。本次提供一条由3个原始单情绪语音片段按时间顺序拼接的音频，片段之间有短静音。不同片段可能由不同说话人说出，相邻片段可以具有相同或不同的情绪。请按顺序分别识别每个原始片段的情绪，恰好输出3个结果；即使相邻情绪相同也不要合并。不要把说话人变化等同于情绪变化，不要把插入的静音单独识别为片段。仅依据可听见的声音表现，不能仅凭台词词义判断，不猜测人物真实心理。\n每段emotion只能为anger、disgust、fear、happy、neutral、sad之一。evidence使用一至两句中文，描述该段实际音高、音量、语速、停顿、重音或声音质量依据；不编造可听线索。不确定时保留最有依据的判断并降低confidence。confidence为0到1的数字，代表自评把握。\n只输出一个标准JSON对象，顶层恰好为segments；segments是长度为3的数组。每个元素恰好包含index、emotion、evidence、confidence四个字段。index为从1开始连续递增的整数，严格对应音频中的原片段顺序；不输出时间戳。不输出Markdown、额外字段或JSON以外的文字。",
+      "input_audio_format": "pcm16",
+      "turn_detection": null,
+      "temperature": 0.6,
+      "max_response_output_tokens": 1536
+    },
+    "usage": {
+      "total_tokens": 560,
+      "input_tokens": 404,
+      "output_tokens": 156,
+      "input_token_details": {
+        "cached_tokens": 256,
+        "text_tokens": 404,
+        "audio_tokens": 0,
+        "cached_tokens_details": {
+          "text_tokens": 256,
+          "audio_tokens": 0
+        }
+      },
+      "output_token_details": {
+        "text_tokens": 156,
+        "audio_tokens": 0
+      }
+    },
+    "response_status": "completed"
+  },
+  "m_d164542feb14c09a": {
+    "sample_id": "m_d164542feb14c09a",
+    "model": "stepaudio-3-realtime",
+    "stage": "multi3",
+    "started_at": "2026-11-28T04:51:27.693550+00:00",
+    "finished_at": "2026-11-28T04:51:31.864421+00:00",
+    "latency_seconds": 4.1708,
+    "attempt_number": 1,
+    "prompt_sha256": "aed5ee111456f28f49d8cafb843adc7a390913477f1a3602a401e78b13eb352f",
+    "audio_sha256": [
+      "9ef44ecf61021e1fda7429c64c0b32146037f11af7fd1bc415f5702b9ffc9ee8"
+    ],
+    "parsed": {
+      "segments": [
+        {
+          "index": 1,
+          "emotion": "neutral",
+          "evidence": "该段为女性清亮声线，语速偏快，音量平稳无明显起伏，无强烈情绪外露特征",
+          "confidence": 0.85
+        },
+        {
+          "index": 2,
+          "emotion": "fear",
+          "evidence": "该段女性声线压低、音量偏弱，语速放缓，语气带有谨慎警惕的质感",
+          "confidence": 0.8
+        },
+        {
+          "index": 3,
+          "emotion": "neutral",
+          "evidence": "该段男性声线低沉平稳，语速适中，无明显的音量、音高剧烈波动",
+          "confidence": 0.9
+        }
+      ]
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "raw_text": "{\"segments\": [{\"index\": 1, \"emotion\": \"neutral\", \"evidence\": \"该段为女性清亮声线，语速偏快，音量平稳无明显起伏，无强烈情绪外露特征\", \"confidence\": 0.85}, {\"index\": 2, \"emotion\": \"fear\", \"evidence\": \"该段女性声线压低、音量偏弱，语速放缓，语气带有谨慎警惕的质感\", \"confidence\": 0.8}, {\"index\": 3, \"emotion\": \"neutral\", \"evidence\": \"该段男性声线低沉平稳，语速适中，无明显的音量、音高剧烈波动\", \"confidence\": 0.9}]}",
+    "reasoning_content": "",
+    "http_status": 101,
+    "returned_model": "stepaudio-3-realtime",
+    "parameters": {
+      "modalities": [
+        "text"
+      ],
+      "instructions": "你是一名语音情绪识别评估员。本次提供一条由3个原始单情绪语音片段按时间顺序拼接的音频，片段之间有短静音。不同片段可能由不同说话人说出，相邻片段可以具有相同或不同的情绪。请按顺序分别识别每个原始片段的情绪，恰好输出3个结果；即使相邻情绪相同也不要合并。不要把说话人变化等同于情绪变化，不要把插入的静音单独识别为片段。仅依据可听见的声音表现，不能仅凭台词词义判断，不猜测人物真实心理。\n每段emotion只能为anger、disgust、fear、happy、neutral、sad之一。evidence使用一至两句中文，描述该段实际音高、音量、语速、停顿、重音或声音质量依据；不编造可听线索。不确定时保留最有依据的判断并降低confidence。confidence为0到1的数字，代表自评把握。\n只输出一个标准JSON对象，顶层恰好为segments；segments是长度为3的数组。每个元素恰好包含index、emotion、evidence、confidence四个字段。index为从1开始连续递增的整数，严格对应音频中的原片段顺序；不输出时间戳。不输出Markdown、额外字段或JSON以外的文字。",
+      "input_audio_format": "pcm16",
+      "turn_detection": null,
+      "temperature": 0.6,
+      "max_response_output_tokens": 1536
+    },
+    "usage": {
+      "total_tokens": 524,
+      "input_tokens": 372,
+      "output_tokens": 152,
+      "input_token_details": {
+        "cached_tokens": 256,
+        "text_tokens": 372,
+        "audio_tokens": 0,
+        "cached_tokens_details": {
+          "text_tokens": 256,
+          "audio_tokens": 0
+        }
+      },
+      "output_token_details": {
+        "text_tokens": 152,
+        "audio_tokens": 0
+      }
+    },
+    "response_status": "completed"
+  },
+  "m_a3c7a3792f2a5f95": {
+    "sample_id": "m_a3c7a3792f2a5f95",
+    "model": "stepaudio-3-realtime",
+    "stage": "multi3",
+    "started_at": "2026-11-28T04:51:28.003582+00:00",
+    "finished_at": "2026-11-28T04:51:32.043235+00:00",
+    "latency_seconds": 4.0396,
+    "attempt_number": 1,
+    "prompt_sha256": "aed5ee111456f28f49d8cafb843adc7a390913477f1a3602a401e78b13eb352f",
+    "audio_sha256": [
+      "b8a0eb7815c79ec461e977749d75446a30a3e7232c3ec0ff64db3a36698cde36"
+    ],
+    "parsed": {
+      "segments": [
+        {
+          "index": 1,
+          "emotion": "anger",
+          "evidence": "该段音量明显拔高，重音突出，语气强硬带着强烈的不满情绪。",
+          "confidence": 0.9
+        },
+        {
+          "index": 2,
+          "emotion": "anger",
+          "evidence": "该段语速偏快，咬字用力，语气激动笃定，带有强烈的情绪张力。",
+          "confidence": 0.88
+        },
+        {
+          "index": 3,
+          "emotion": "neutral",
+          "evidence": "该段音量回落至正常区间，语调平缓无明显起伏，无强烈情绪外露。",
+          "confidence": 0.92
+        }
+      ]
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "raw_text": "{\"segments\": [{\"index\": 1, \"emotion\": \"anger\", \"evidence\": \"该段音量明显拔高，重音突出，语气强硬带着强烈的不满情绪。\", \"confidence\": 0.9}, {\"index\": 2, \"emotion\": \"anger\", \"evidence\": \"该段语速偏快，咬字用力，语气激动笃定，带有强烈的情绪张力。\", \"confidence\": 0.88}, {\"index\": 3, \"emotion\": \"neutral\", \"evidence\": \"该段音量回落至正常区间，语调平缓无明显起伏，无强烈情绪外露。\", \"confidence\": 0.92}]}",
+    "reasoning_content": "",
+    "http_status": 101,
+    "returned_model": "stepaudio-3-realtime",
+    "parameters": {
+      "modalities": [
+        "text"
+      ],
+      "instructions": "你是一名语音情绪识别评估员。本次提供一条由3个原始单情绪语音片段按时间顺序拼接的音频，片段之间有短静音。不同片段可能由不同说话人说出，相邻片段可以具有相同或不同的情绪。请按顺序分别识别每个原始片段的情绪，恰好输出3个结果；即使相邻情绪相同也不要合并。不要把说话人变化等同于情绪变化，不要把插入的静音单独识别为片段。仅依据可听见的声音表现，不能仅凭台词词义判断，不猜测人物真实心理。\n每段emotion只能为anger、disgust、fear、happy、neutral、sad之一。evidence使用一至两句中文，描述该段实际音高、音量、语速、停顿、重音或声音质量依据；不编造可听线索。不确定时保留最有依据的判断并降低confidence。confidence为0到1的数字，代表自评把握。\n只输出一个标准JSON对象，顶层恰好为segments；segments是长度为3的数组。每个元素恰好包含index、emotion、evidence、confidence四个字段。index为从1开始连续递增的整数，严格对应音频中的原片段顺序；不输出时间戳。不输出Markdown、额外字段或JSON以外的文字。",
+      "input_audio_format": "pcm16",
+      "turn_detection": null,
+      "temperature": 0.6,
+      "max_response_output_tokens": 1536
+    },
+    "usage": {
+      "total_tokens": 523,
+      "input_tokens": 379,
+      "output_tokens": 144,
+      "input_token_details": {
+        "cached_tokens": 256,
+        "text_tokens": 379,
+        "audio_tokens": 0,
+        "cached_tokens_details": {
+          "text_tokens": 256,
+          "audio_tokens": 0
+        }
+      },
+      "output_token_details": {
+        "text_tokens": 144,
+        "audio_tokens": 0
+      }
+    },
+    "response_status": "completed"
+  },
+  "m_64a6055d106acfb9": {
+    "sample_id": "m_64a6055d106acfb9",
+    "model": "stepaudio-3-realtime",
+    "stage": "multi3",
+    "started_at": "2026-11-28T04:51:28.338928+00:00",
+    "finished_at": "2026-11-28T04:51:32.584844+00:00",
+    "latency_seconds": 4.2459,
+    "attempt_number": 1,
+    "prompt_sha256": "aed5ee111456f28f49d8cafb843adc7a390913477f1a3602a401e78b13eb352f",
+    "audio_sha256": [
+      "1cd3eefc6c6eb81c63c6a8292b073bdcef85f584c4b2bb5c4b1b85ba771b5d76"
+    ],
+    "parsed": {
+      "segments": [
+        {
+          "index": 1,
+          "emotion": "neutral",
+          "evidence": "该段语速平稳，音量适中，语气客观冷静，无明显情绪起伏",
+          "confidence": 0.9
+        },
+        {
+          "index": 2,
+          "emotion": "neutral",
+          "evidence": "该段为日常叮嘱表述，音高音量均处于正常区间，无强烈情绪外露特征",
+          "confidence": 0.85
+        },
+        {
+          "index": 3,
+          "emotion": "happy",
+          "evidence": "该段说话人刻意抬高音调、放大音量，重音突出核心名词，语气充满期待感",
+          "confidence": 0.8
+        }
+      ]
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "raw_text": "{\"segments\": [{\"index\": 1, \"emotion\": \"neutral\", \"evidence\": \"该段语速平稳，音量适中，语气客观冷静，无明显情绪起伏\", \"confidence\": 0.9}, {\"index\": 2, \"emotion\": \"neutral\", \"evidence\": \"该段为日常叮嘱表述，音高音量均处于正常区间，无强烈情绪外露特征\", \"confidence\": 0.85}, {\"index\": 3, \"emotion\": \"happy\", \"evidence\": \"该段说话人刻意抬高音调、放大音量，重音突出核心名词，语气充满期待感\", \"confidence\": 0.8}]}",
+    "reasoning_content": "",
+    "http_status": 101,
+    "returned_model": "stepaudio-3-realtime",
+    "parameters": {
+      "modalities": [
+        "text"
+      ],
+      "instructions": "你是一名语音情绪识别评估员。本次提供一条由3个原始单情绪语音片段按时间顺序拼接的音频，片段之间有短静音。不同片段可能由不同说话人说出，相邻片段可以具有相同或不同的情绪。请按顺序分别识别每个原始片段的情绪，恰好输出3个结果；即使相邻情绪相同也不要合并。不要把说话人变化等同于情绪变化，不要把插入的静音单独识别为片段。仅依据可听见的声音表现，不能仅凭台词词义判断，不猜测人物真实心理。\n每段emotion只能为anger、disgust、fear、happy、neutral、sad之一。evidence使用一至两句中文，描述该段实际音高、音量、语速、停顿、重音或声音质量依据；不编造可听线索。不确定时保留最有依据的判断并降低confidence。confidence为0到1的数字，代表自评把握。\n只输出一个标准JSON对象，顶层恰好为segments；segments是长度为3的数组。每个元素恰好包含index、emotion、evidence、confidence四个字段。index为从1开始连续递增的整数，严格对应音频中的原片段顺序；不输出时间戳。不输出Markdown、额外字段或JSON以外的文字。",
+      "input_audio_format": "pcm16",
+      "turn_detection": null,
+      "temperature": 0.6,
+      "max_response_output_tokens": 1536
+    },
+    "usage": {
+      "total_tokens": 528,
+      "input_tokens": 384,
+      "output_tokens": 144,
+      "input_token_details": {
+        "cached_tokens": 256,
+        "text_tokens": 384,
+        "audio_tokens": 0,
+        "cached_tokens_details": {
+          "text_tokens": 256,
+          "audio_tokens": 0
+        }
+      },
+      "output_token_details": {
+        "text_tokens": 144,
+        "audio_tokens": 0
+      }
+    },
+    "response_status": "completed"
+  },
+  "m_d8148423396c8080": {
+    "sample_id": "m_d8148423396c8080",
+    "model": "stepaudio-3-realtime",
+    "stage": "multi3",
+    "started_at": "2026-11-28T04:51:26.957581+00:00",
+    "finished_at": "2026-11-28T04:51:30.701294+00:00",
+    "latency_seconds": 3.7437,
+    "attempt_number": 1,
+    "prompt_sha256": "aed5ee111456f28f49d8cafb843adc7a390913477f1a3602a401e78b13eb352f",
+    "audio_sha256": [
+      "5745b9b4f3a5f4e6ce7a4994ffbfdd100087545033c883ef7ae8cb861bfca21e"
+    ],
+    "parsed": {
+      "segments": [
+        {
+          "index": 1,
+          "emotion": "neutral",
+          "evidence": "该段说话人音量平稳，语速适中，无明显情绪起伏，为客观陈述语气。",
+          "confidence": 0.95
+        },
+        {
+          "index": 2,
+          "emotion": "anger",
+          "evidence": "该段音量骤然大幅拔高，以嘶吼方式发声，重音突出，充满强烈的愤怒情绪。",
+          "confidence": 0.97
+        },
+        {
+          "index": 3,
+          "emotion": "surprise",
+          "evidence": "该段音调明显上扬，语气带着疑惑的好奇感，传递出意外不解的情绪。",
+          "confidence": 0.92
+        }
+      ]
+    },
+    "json_valid": true,
+    "schema_valid": false,
+    "raw_text": "{\"segments\": [{\"index\": 1, \"emotion\": \"neutral\", \"evidence\": \"该段说话人音量平稳，语速适中，无明显情绪起伏，为客观陈述语气。\", \"confidence\": 0.95}, {\"index\": 2, \"emotion\": \"anger\", \"evidence\": \"该段音量骤然大幅拔高，以嘶吼方式发声，重音突出，充满强烈的愤怒情绪。\", \"confidence\": 0.97}, {\"index\": 3, \"emotion\": \"surprise\", \"evidence\": \"该段音调明显上扬，语气带着疑惑的好奇感，传递出意外不解的情绪。\", \"confidence\": 0.92}]}",
+    "reasoning_content": "",
+    "http_status": 101,
+    "returned_model": "stepaudio-3-realtime",
+    "parameters": {
+      "modalities": [
+        "text"
+      ],
+      "instructions": "你是一名语音情绪识别评估员。本次提供一条由3个原始单情绪语音片段按时间顺序拼接的音频，片段之间有短静音。不同片段可能由不同说话人说出，相邻片段可以具有相同或不同的情绪。请按顺序分别识别每个原始片段的情绪，恰好输出3个结果；即使相邻情绪相同也不要合并。不要把说话人变化等同于情绪变化，不要把插入的静音单独识别为片段。仅依据可听见的声音表现，不能仅凭台词词义判断，不猜测人物真实心理。\n每段emotion只能为anger、disgust、fear、happy、neutral、sad之一。evidence使用一至两句中文，描述该段实际音高、音量、语速、停顿、重音或声音质量依据；不编造可听线索。不确定时保留最有依据的判断并降低confidence。confidence为0到1的数字，代表自评把握。\n只输出一个标准JSON对象，顶层恰好为segments；segments是长度为3的数组。每个元素恰好包含index、emotion、evidence、confidence四个字段。index为从1开始连续递增的整数，严格对应音频中的原片段顺序；不输出时间戳。不输出Markdown、额外字段或JSON以外的文字。",
+      "input_audio_format": "pcm16",
+      "turn_detection": null,
+      "temperature": 0.6,
+      "max_response_output_tokens": 1536
+    },
+    "usage": {
+      "total_tokens": 541,
+      "input_tokens": 393,
+      "output_tokens": 148,
+      "input_token_details": {
+        "cached_tokens": 256,
+        "text_tokens": 393,
+        "audio_tokens": 0,
+        "cached_tokens_details": {
+          "text_tokens": 256,
+          "audio_tokens": 0
+        }
+      },
+      "output_token_details": {
+        "text_tokens": 148,
+        "audio_tokens": 0
+      }
+    },
+    "response_status": "completed",
+    "error": "invalid_schema"
+  },
+  "m_16edf53ef560de8b": {
+    "sample_id": "m_16edf53ef560de8b",
+    "model": "stepaudio-3-realtime",
+    "stage": "multi3",
+    "started_at": "2026-11-28T04:51:24.011736+00:00",
+    "finished_at": "2026-11-28T04:51:28.738714+00:00",
+    "latency_seconds": 4.7269,
+    "attempt_number": 1,
+    "prompt_sha256": "aed5ee111456f28f49d8cafb843adc7a390913477f1a3602a401e78b13eb352f",
+    "audio_sha256": [
+      "f7f9a42c8ad7f79dc69d0209778ec9520f0d2a07c4be88f199f9312aff0cdb38"
+    ],
+    "parsed": {
+      "segments": [
+        {
+          "index": 1,
+          "emotion": "anger",
+          "evidence": "该段音量大幅拔高，重音突出，语气急促尖锐，带有强烈的情绪爆发感。",
+          "confidence": 0.95
+        },
+        {
+          "index": 2,
+          "emotion": "fear",
+          "evidence": "该段语速偏快，音调偏高且带有慌乱感，整体语气透着不安。",
+          "confidence": 0.85
+        },
+        {
+          "index": 3,
+          "emotion": "sad",
+          "evidence": "该段语速平缓偏低沉，音量轻柔，语气带着明显的失落无奈感。",
+          "confidence": 0.88
+        }
+      ]
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "raw_text": "{\"segments\": [{\"index\": 1, \"emotion\": \"anger\", \"evidence\": \"该段音量大幅拔高，重音突出，语气急促尖锐，带有强烈的情绪爆发感。\", \"confidence\": 0.95}, {\"index\": 2, \"emotion\": \"fear\", \"evidence\": \"该段语速偏快，音调偏高且带有慌乱感，整体语气透着不安。\", \"confidence\": 0.85}, {\"index\": 3, \"emotion\": \"sad\", \"evidence\": \"该段语速平缓偏低沉，音量轻柔，语气带着明显的失落无奈感。\", \"confidence\": 0.88}]}",
+    "reasoning_content": "",
+    "http_status": 101,
+    "returned_model": "stepaudio-3-realtime",
+    "parameters": {
+      "modalities": [
+        "text"
+      ],
+      "instructions": "你是一名语音情绪识别评估员。本次提供一条由3个原始单情绪语音片段按时间顺序拼接的音频，片段之间有短静音。不同片段可能由不同说话人说出，相邻片段可以具有相同或不同的情绪。请按顺序分别识别每个原始片段的情绪，恰好输出3个结果；即使相邻情绪相同也不要合并。不要把说话人变化等同于情绪变化，不要把插入的静音单独识别为片段。仅依据可听见的声音表现，不能仅凭台词词义判断，不猜测人物真实心理。\n每段emotion只能为anger、disgust、fear、happy、neutral、sad之一。evidence使用一至两句中文，描述该段实际音高、音量、语速、停顿、重音或声音质量依据；不编造可听线索。不确定时保留最有依据的判断并降低confidence。confidence为0到1的数字，代表自评把握。\n只输出一个标准JSON对象，顶层恰好为segments；segments是长度为3的数组。每个元素恰好包含index、emotion、evidence、confidence四个字段。index为从1开始连续递增的整数，严格对应音频中的原片段顺序；不输出时间戳。不输出Markdown、额外字段或JSON以外的文字。",
+      "input_audio_format": "pcm16",
+      "turn_detection": null,
+      "temperature": 0.6,
+      "max_response_output_tokens": 1536
+    },
+    "usage": {
+      "total_tokens": 542,
+      "input_tokens": 395,
+      "output_tokens": 147,
+      "input_token_details": {
+        "cached_tokens": 256,
+        "text_tokens": 395,
+        "audio_tokens": 0,
+        "cached_tokens_details": {
+          "text_tokens": 256,
+          "audio_tokens": 0
+        }
+      },
+      "output_token_details": {
+        "text_tokens": 147,
+        "audio_tokens": 0
+      }
+    },
+    "response_status": "completed"
+  },
+  "m_4943f744f88d81fc": {
+    "sample_id": "m_4943f744f88d81fc",
+    "model": "stepaudio-3-realtime",
+    "stage": "multi3",
+    "started_at": "2026-11-28T04:51:28.951456+00:00",
+    "finished_at": "2026-11-28T04:51:33.040422+00:00",
+    "latency_seconds": 4.0889,
+    "attempt_number": 1,
+    "prompt_sha256": "aed5ee111456f28f49d8cafb843adc7a390913477f1a3602a401e78b13eb352f",
+    "audio_sha256": [
+      "2a414cb13034c84c3485d1ebedb7e91d44fbead13b2aca4d1a4f5cbe010eeb9a"
+    ],
+    "parsed": {
+      "segments": [
+        {
+          "index": 1,
+          "emotion": "happy",
+          "evidence": "该段音高明显上扬，音量偏大，语气明快有活力，传递出轻松愉悦的状态。",
+          "confidence": 0.8
+        },
+        {
+          "index": 2,
+          "emotion": "neutral",
+          "evidence": "该段音高回落至日常区间，语速平缓，无明显的音量起伏或情绪性重音，表达状态平和。",
+          "confidence": 0.85
+        },
+        {
+          "index": 3,
+          "emotion": "neutral",
+          "evidence": "该段为成年男性发声，语速适中平稳，语调无明显波动，没有可感知的情绪偏向。",
+          "confidence": 0.9
+        }
+      ]
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "raw_text": "{\"segments\": [{\"index\": 1, \"emotion\": \"happy\", \"evidence\": \"该段音高明显上扬，音量偏大，语气明快有活力，传递出轻松愉悦的状态。\", \"confidence\": 0.8}, {\"index\": 2, \"emotion\": \"neutral\", \"evidence\": \"该段音高回落至日常区间，语速平缓，无明显的音量起伏或情绪性重音，表达状态平和。\", \"confidence\": 0.85}, {\"index\": 3, \"emotion\": \"neutral\", \"evidence\": \"该段为成年男性发声，语速适中平稳，语调无明显波动，没有可感知的情绪偏向。\", \"confidence\": 0.9}]}",
+    "reasoning_content": "",
+    "http_status": 101,
+    "returned_model": "stepaudio-3-realtime",
+    "parameters": {
+      "modalities": [
+        "text"
+      ],
+      "instructions": "你是一名语音情绪识别评估员。本次提供一条由3个原始单情绪语音片段按时间顺序拼接的音频，片段之间有短静音。不同片段可能由不同说话人说出，相邻片段可以具有相同或不同的情绪。请按顺序分别识别每个原始片段的情绪，恰好输出3个结果；即使相邻情绪相同也不要合并。不要把说话人变化等同于情绪变化，不要把插入的静音单独识别为片段。仅依据可听见的声音表现，不能仅凭台词词义判断，不猜测人物真实心理。\n每段emotion只能为anger、disgust、fear、happy、neutral、sad之一。evidence使用一至两句中文，描述该段实际音高、音量、语速、停顿、重音或声音质量依据；不编造可听线索。不确定时保留最有依据的判断并降低confidence。confidence为0到1的数字，代表自评把握。\n只输出一个标准JSON对象，顶层恰好为segments；segments是长度为3的数组。每个元素恰好包含index、emotion、evidence、confidence四个字段。index为从1开始连续递增的整数，严格对应音频中的原片段顺序；不输出时间戳。不输出Markdown、额外字段或JSON以外的文字。",
+      "input_audio_format": "pcm16",
+      "turn_detection": null,
+      "temperature": 0.6,
+      "max_response_output_tokens": 1536
+    },
+    "usage": {
+      "total_tokens": 520,
+      "input_tokens": 362,
+      "output_tokens": 158,
+      "input_token_details": {
+        "cached_tokens": 256,
+        "text_tokens": 362,
+        "audio_tokens": 0,
+        "cached_tokens_details": {
+          "text_tokens": 256,
+          "audio_tokens": 0
+        }
+      },
+      "output_token_details": {
+        "text_tokens": 158,
+        "audio_tokens": 0
+      }
+    },
+    "response_status": "completed"
+  },
+  "m_c80c376df289bc34": {
+    "sample_id": "m_c80c376df289bc34",
+    "model": "stepaudio-3-realtime",
+    "stage": "multi3",
+    "started_at": "2026-11-28T04:51:32.587502+00:00",
+    "finished_at": "2026-11-28T04:51:36.773770+00:00",
+    "latency_seconds": 4.1862,
+    "attempt_number": 1,
+    "prompt_sha256": "aed5ee111456f28f49d8cafb843adc7a390913477f1a3602a401e78b13eb352f",
+    "audio_sha256": [
+      "bb697f183020133dba4999d6164d71335d44df2635a136e838cddfc6e3bdd1f1"
+    ],
+    "parsed": {
+      "segments": [
+        {
+          "index": 1,
+          "emotion": "neutral",
+          "evidence": "该段女性说话人语调平稳，音量适中，语速正常，无明显情绪起伏，为普通陈述语气。",
+          "confidence": 0.95
+        },
+        {
+          "index": 2,
+          "emotion": "neutral",
+          "evidence": "该段男性说话人声线沉稳，语速平缓，语气客观肯定，无明显情绪偏向。",
+          "confidence": 0.93
+        },
+        {
+          "index": 3,
+          "emotion": "happy",
+          "evidence": "该段说话人音高明显抬升，语调轻快上扬，带有恍然大悟的愉悦感。",
+          "confidence": 0.87
+        }
+      ]
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "raw_text": "{\"segments\": [{\"index\": 1, \"emotion\": \"neutral\", \"evidence\": \"该段女性说话人语调平稳，音量适中，语速正常，无明显情绪起伏，为普通陈述语气。\", \"confidence\": 0.95}, {\"index\": 2, \"emotion\": \"neutral\", \"evidence\": \"该段男性说话人声线沉稳，语速平缓，语气客观肯定，无明显情绪偏向。\", \"confidence\": 0.93}, {\"index\": 3, \"emotion\": \"happy\", \"evidence\": \"该段说话人音高明显抬升，语调轻快上扬，带有恍然大悟的愉悦感。\", \"confidence\": 0.87}]}",
+    "reasoning_content": "",
+    "http_status": 101,
+    "returned_model": "stepaudio-3-realtime",
+    "parameters": {
+      "modalities": [
+        "text"
+      ],
+      "instructions": "你是一名语音情绪识别评估员。本次提供一条由3个原始单情绪语音片段按时间顺序拼接的音频，片段之间有短静音。不同片段可能由不同说话人说出，相邻片段可以具有相同或不同的情绪。请按顺序分别识别每个原始片段的情绪，恰好输出3个结果；即使相邻情绪相同也不要合并。不要把说话人变化等同于情绪变化，不要把插入的静音单独识别为片段。仅依据可听见的声音表现，不能仅凭台词词义判断，不猜测人物真实心理。\n每段emotion只能为anger、disgust、fear、happy、neutral、sad之一。evidence使用一至两句中文，描述该段实际音高、音量、语速、停顿、重音或声音质量依据；不编造可听线索。不确定时保留最有依据的判断并降低confidence。confidence为0到1的数字，代表自评把握。\n只输出一个标准JSON对象，顶层恰好为segments；segments是长度为3的数组。每个元素恰好包含index、emotion、evidence、confidence四个字段。index为从1开始连续递增的整数，严格对应音频中的原片段顺序；不输出时间戳。不输出Markdown、额外字段或JSON以外的文字。",
+      "input_audio_format": "pcm16",
+      "turn_detection": null,
+      "temperature": 0.6,
+      "max_response_output_tokens": 1536
+    },
+    "usage": {
+      "total_tokens": 550,
+      "input_tokens": 398,
+      "output_tokens": 152,
+      "input_token_details": {
+        "cached_tokens": 256,
+        "text_tokens": 398,
+        "audio_tokens": 0,
+        "cached_tokens_details": {
+          "text_tokens": 256,
+          "audio_tokens": 0
+        }
+      },
+      "output_token_details": {
+        "text_tokens": 152,
+        "audio_tokens": 0
+      }
+    },
+    "response_status": "completed"
+  },
+  "m_c187b0495bdf68d5": {
+    "sample_id": "m_c187b0495bdf68d5",
+    "model": "stepaudio-3-realtime",
+    "stage": "multi3",
+    "started_at": "2026-11-28T04:51:22.784212+00:00",
+    "finished_at": "2026-11-28T04:51:27.691491+00:00",
+    "latency_seconds": 4.9072,
+    "attempt_number": 1,
+    "prompt_sha256": "aed5ee111456f28f49d8cafb843adc7a390913477f1a3602a401e78b13eb352f",
+    "audio_sha256": [
+      "4a94fe3056cee149bf1b241d107ca543dc891ace65a3b2511f59551c428e3dec"
+    ],
+    "parsed": {
+      "segments": [
+        {
+          "index": 1,
+          "emotion": "neutral",
+          "evidence": "该段语速平稳，音高音量均无明显起伏，语气平淡客观。",
+          "confidence": 0.95
+        },
+        {
+          "index": 2,
+          "emotion": "fear",
+          "evidence": "该段音高明显抬升，音量增大，发声带有紧绷的紧张感。",
+          "confidence": 0.9
+        },
+        {
+          "index": 3,
+          "emotion": "sad",
+          "evidence": "该段语速缓慢，声音带有明显哭腔与颤抖感，整体情绪低落。",
+          "confidence": 0.9
+        }
+      ]
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "raw_text": "{\"segments\": [{\"index\": 1, \"emotion\": \"neutral\", \"evidence\": \"该段语速平稳，音高音量均无明显起伏，语气平淡客观。\", \"confidence\": 0.95}, {\"index\": 2, \"emotion\": \"fear\", \"evidence\": \"该段音高明显抬升，音量增大，发声带有紧绷的紧张感。\", \"confidence\": 0.9}, {\"index\": 3, \"emotion\": \"sad\", \"evidence\": \"该段语速缓慢，声音带有明显哭腔与颤抖感，整体情绪低落。\", \"confidence\": 0.9}]}",
+    "reasoning_content": "",
+    "http_status": 101,
+    "returned_model": "stepaudio-3-realtime",
+    "parameters": {
+      "modalities": [
+        "text"
+      ],
+      "instructions": "你是一名语音情绪识别评估员。本次提供一条由3个原始单情绪语音片段按时间顺序拼接的音频，片段之间有短静音。不同片段可能由不同说话人说出，相邻片段可以具有相同或不同的情绪。请按顺序分别识别每个原始片段的情绪，恰好输出3个结果；即使相邻情绪相同也不要合并。不要把说话人变化等同于情绪变化，不要把插入的静音单独识别为片段。仅依据可听见的声音表现，不能仅凭台词词义判断，不猜测人物真实心理。\n每段emotion只能为anger、disgust、fear、happy、neutral、sad之一。evidence使用一至两句中文，描述该段实际音高、音量、语速、停顿、重音或声音质量依据；不编造可听线索。不确定时保留最有依据的判断并降低confidence。confidence为0到1的数字，代表自评把握。\n只输出一个标准JSON对象，顶层恰好为segments；segments是长度为3的数组。每个元素恰好包含index、emotion、evidence、confidence四个字段。index为从1开始连续递增的整数，严格对应音频中的原片段顺序；不输出时间戳。不输出Markdown、额外字段或JSON以外的文字。",
+      "input_audio_format": "pcm16",
+      "turn_detection": null,
+      "temperature": 0.6,
+      "max_response_output_tokens": 1536
+    },
+    "usage": {
+      "total_tokens": 539,
+      "input_tokens": 398,
+      "output_tokens": 141,
+      "input_token_details": {
+        "cached_tokens": 256,
+        "text_tokens": 398,
+        "audio_tokens": 0,
+        "cached_tokens_details": {
+          "text_tokens": 256,
+          "audio_tokens": 0
+        }
+      },
+      "output_token_details": {
+        "text_tokens": 141,
+        "audio_tokens": 0
+      }
+    },
+    "response_status": "completed"
+  },
+  "m_fd87c794f201598e": {
+    "sample_id": "m_fd87c794f201598e",
+    "model": "stepaudio-3-realtime",
+    "stage": "multi3",
+    "started_at": "2026-11-28T04:51:28.641438+00:00",
+    "finished_at": "2026-11-28T04:51:32.652678+00:00",
+    "latency_seconds": 4.0112,
+    "attempt_number": 1,
+    "prompt_sha256": "aed5ee111456f28f49d8cafb843adc7a390913477f1a3602a401e78b13eb352f",
+    "audio_sha256": [
+      "6b5a63e5eebeb4fcb7ec33abde3f3fbb4241c59853c5a0ef452cf21e926bb786"
+    ],
+    "parsed": {
+      "segments": [
+        {
+          "index": 1,
+          "emotion": "neutral",
+          "evidence": "该段男性说话人音量平稳，语速适中，无明显情绪起伏，为普通陈述语气。",
+          "confidence": 0.95
+        },
+        {
+          "index": 2,
+          "emotion": "anger",
+          "evidence": "该段女性说话人音量大幅拔高，咬字重且用力，带有明显的恼怒感。",
+          "confidence": 0.9
+        },
+        {
+          "index": 3,
+          "emotion": "neutral",
+          "evidence": "该段男性说话人语气平缓松弛，音量适中，是日常提醒的平和状态。",
+          "confidence": 0.95
+        }
+      ]
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "raw_text": "{\"segments\": [{\"index\": 1, \"emotion\": \"neutral\", \"evidence\": \"该段男性说话人音量平稳，语速适中，无明显情绪起伏，为普通陈述语气。\", \"confidence\": 0.95}, {\"index\": 2, \"emotion\": \"anger\", \"evidence\": \"该段女性说话人音量大幅拔高，咬字重且用力，带有明显的恼怒感。\", \"confidence\": 0.9}, {\"index\": 3, \"emotion\": \"neutral\", \"evidence\": \"该段男性说话人语气平缓松弛，音量适中，是日常提醒的平和状态。\", \"confidence\": 0.95}]}",
+    "reasoning_content": "",
+    "http_status": 101,
+    "returned_model": "stepaudio-3-realtime",
+    "parameters": {
+      "modalities": [
+        "text"
+      ],
+      "instructions": "你是一名语音情绪识别评估员。本次提供一条由3个原始单情绪语音片段按时间顺序拼接的音频，片段之间有短静音。不同片段可能由不同说话人说出，相邻片段可以具有相同或不同的情绪。请按顺序分别识别每个原始片段的情绪，恰好输出3个结果；即使相邻情绪相同也不要合并。不要把说话人变化等同于情绪变化，不要把插入的静音单独识别为片段。仅依据可听见的声音表现，不能仅凭台词词义判断，不猜测人物真实心理。\n每段emotion只能为anger、disgust、fear、happy、neutral、sad之一。evidence使用一至两句中文，描述该段实际音高、音量、语速、停顿、重音或声音质量依据；不编造可听线索。不确定时保留最有依据的判断并降低confidence。confidence为0到1的数字，代表自评把握。\n只输出一个标准JSON对象，顶层恰好为segments；segments是长度为3的数组。每个元素恰好包含index、emotion、evidence、confidence四个字段。index为从1开始连续递增的整数，严格对应音频中的原片段顺序；不输出时间戳。不输出Markdown、额外字段或JSON以外的文字。",
+      "input_audio_format": "pcm16",
+      "turn_detection": null,
+      "temperature": 0.6,
+      "max_response_output_tokens": 1536
+    },
+    "usage": {
+      "total_tokens": 517,
+      "input_tokens": 370,
+      "output_tokens": 147,
+      "input_token_details": {
+        "cached_tokens": 256,
+        "text_tokens": 370,
+        "audio_tokens": 0,
+        "cached_tokens_details": {
+          "text_tokens": 256,
+          "audio_tokens": 0
+        }
+      },
+      "output_token_details": {
+        "text_tokens": 147,
+        "audio_tokens": 0
+      }
+    },
+    "response_status": "completed"
+  },
+  "m_386e40610111db70": {
+    "sample_id": "m_386e40610111db70",
+    "model": "stepaudio-3-realtime",
+    "stage": "multi3",
+    "started_at": "2026-11-28T04:51:23.094230+00:00",
+    "finished_at": "2026-11-28T04:51:27.847385+00:00",
+    "latency_seconds": 4.7531,
+    "attempt_number": 1,
+    "prompt_sha256": "aed5ee111456f28f49d8cafb843adc7a390913477f1a3602a401e78b13eb352f",
+    "audio_sha256": [
+      "427a90c61957a74a0b5c170c0d4613ddd1c768a296eb6c7dc276172ade26d023"
+    ],
+    "parsed": {
+      "segments": [
+        {
+          "index": 1,
+          "emotion": "anger",
+          "evidence": "该段男性说话音量偏高，语气带着明显不耐烦，重音突出，传递出恼怒的情绪。",
+          "confidence": 0.9
+        },
+        {
+          "index": 2,
+          "emotion": "anger",
+          "evidence": "该段音高大幅拔高，音量骤增近乎嘶吼，情绪激动外放，呈现出强烈的愤怒状态。",
+          "confidence": 0.95
+        },
+        {
+          "index": 3,
+          "emotion": "neutral",
+          "evidence": "该段语速平缓，音高回落至正常区间，音量适中无明显起伏，语气平淡无强烈情绪波动。",
+          "confidence": 0.92
+        }
+      ]
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "raw_text": "{\"segments\": [{\"index\": 1, \"emotion\": \"anger\", \"evidence\": \"该段男性说话音量偏高，语气带着明显不耐烦，重音突出，传递出恼怒的情绪。\", \"confidence\": 0.9}, {\"index\": 2, \"emotion\": \"anger\", \"evidence\": \"该段音高大幅拔高，音量骤增近乎嘶吼，情绪激动外放，呈现出强烈的愤怒状态。\", \"confidence\": 0.95}, {\"index\": 3, \"emotion\": \"neutral\", \"evidence\": \"该段语速平缓，音高回落至正常区间，音量适中无明显起伏，语气平淡无强烈情绪波动。\", \"confidence\": 0.92}]}",
+    "reasoning_content": "",
+    "http_status": 101,
+    "returned_model": "stepaudio-3-realtime",
+    "parameters": {
+      "modalities": [
+        "text"
+      ],
+      "instructions": "你是一名语音情绪识别评估员。本次提供一条由3个原始单情绪语音片段按时间顺序拼接的音频，片段之间有短静音。不同片段可能由不同说话人说出，相邻片段可以具有相同或不同的情绪。请按顺序分别识别每个原始片段的情绪，恰好输出3个结果；即使相邻情绪相同也不要合并。不要把说话人变化等同于情绪变化，不要把插入的静音单独识别为片段。仅依据可听见的声音表现，不能仅凭台词词义判断，不猜测人物真实心理。\n每段emotion只能为anger、disgust、fear、happy、neutral、sad之一。evidence使用一至两句中文，描述该段实际音高、音量、语速、停顿、重音或声音质量依据；不编造可听线索。不确定时保留最有依据的判断并降低confidence。confidence为0到1的数字，代表自评把握。\n只输出一个标准JSON对象，顶层恰好为segments；segments是长度为3的数组。每个元素恰好包含index、emotion、evidence、confidence四个字段。index为从1开始连续递增的整数，严格对应音频中的原片段顺序；不输出时间戳。不输出Markdown、额外字段或JSON以外的文字。",
+      "input_audio_format": "pcm16",
+      "turn_detection": null,
+      "temperature": 0.6,
+      "max_response_output_tokens": 1536
+    },
+    "usage": {
+      "total_tokens": 544,
+      "input_tokens": 387,
+      "output_tokens": 157,
+      "input_token_details": {
+        "cached_tokens": 256,
+        "text_tokens": 387,
+        "audio_tokens": 0,
+        "cached_tokens_details": {
+          "text_tokens": 256,
+          "audio_tokens": 0
+        }
+      },
+      "output_token_details": {
+        "text_tokens": 157,
+        "audio_tokens": 0
+      }
+    },
+    "response_status": "completed"
+  }
+}

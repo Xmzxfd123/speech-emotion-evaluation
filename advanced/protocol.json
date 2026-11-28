@@ -1,0 +1,53 @@
+{
+  "seed": 20261128,
+  "population": 7442,
+  "rating_source": "CREMA-D tabulatedVotes.csv, queryType=1 (audio-only)",
+  "rating_sha256": "774d9d759cb5caf2542758a39eca8c0f1d2777f9987ff5d5adf8066d192f377b",
+  "criterion": "Every audio-only voter chose the dataset target emotion; no threshold relaxation.",
+  "eligible": 274,
+  "eligible_per_class": {
+    "anger": 87,
+    "disgust": 2,
+    "fear": 23,
+    "happy": 17,
+    "neutral": 139,
+    "sad": 6
+  },
+  "selected_per_class": {
+    "neutral": 40,
+    "happy": 17,
+    "anger": 40,
+    "sad": 6,
+    "fear": 23,
+    "disgust": 2
+  },
+  "speakers": 86,
+  "sentences": 12,
+  "intensities": {
+    "XX": 103,
+    "HI": 19,
+    "MD": 5,
+    "LO": 1
+  },
+  "reference": "Same speaker, dataset neutral, independent file outside the selected targets. Prefer unanimous neutral, then strict-majority neutral, then same sentence, then highest neutral vote fraction. Reference may be reused across targets.",
+  "reference_unanimous_count": 81,
+  "mixtures": {
+    "two_part": 31,
+    "three_part": 22,
+    "source_occurrences": 128,
+    "unique_sources": 128,
+    "gap_seconds": 0.35,
+    "gain_normalization": false,
+    "known_part_count_in_prompt": true,
+    "boundaries_sent_to_model": false,
+    "same_emotion_adjacencies": 12
+  },
+  "inference": "Non-thinking settings retained for task 2 per explicit user reply; all three APIs and MOSS.",
+  "limitations": [
+    "Unanimous subset is selected for perceptual clarity and is not representative of all CREMA-D.",
+    "Classes are imbalanced because only 2 disgust and 6 sad clips meet unanimity.",
+    "Audience agreement uses a finite number of raters and is not an objective emotional truth.",
+    "Random concatenation can change speaker and lexical context; known part count and inserted silence simplify segmentation.",
+    "No new human ratings exist for the concatenated full audio."
+  ]
+}
