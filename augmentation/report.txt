@@ -1,6 +1,6 @@
 音频单因素变换与声学描述评测
-快照时间：2026-11-28T04:15:21.271815+00:00
-情绪结果：2409/10752；原始声学描述：435/512；本地 MOSS：22/512
+快照时间：2026-11-28T04:21:16.802592+00:00
+情绪结果：4965/10752；原始声学描述：512/512；本地 MOSS：67/512
 
 设计：同一批512条匿名原始音频，七个条件。控制组统一-6dB；音量±3dB均相对控制组。变速0.85/1.15保持音高；变调±2半音保持时长并尝试保持共振峰。变速、变调先匹配原波形RMS，再施加控制组共同增益。使用Rubber Band 4.0.0 R3；完整参数与合成信号测试见summary.json/protocol。
 统计：完成数包括失败；继承标签一致率分母为已完成数，格式/调用失败算不一致。Macro-F1对六类平均。翻转率仅在控制组与变换组均严格有效的配对上计算，并报告有效配对数。各模型各条件尚未完成时不直接比较阶段排名。
@@ -8,51 +8,57 @@
 声学描述：Qwen3.8对未修改的原始音频使用用户原文提示词，返回JSON只做格式校验。音高、响度、语速等描述不是仪器测量或人工真值，仍需核听。MOSS只测试原始512条音频，使用相同情绪提示词、本地MPS BF16贪心解码。
 
 qwen3.8-omni-flash
-  control: 完成158/512，有效158，继承标签一致率29.75%
-    相对控制组翻转0/158 (0.00%); 转移{}
-  volume_up: 完成157/512，有效157，继承标签一致率28.66%
-    相对控制组翻转11/157 (7.01%); 转移{"neutral → fear": 5, "happy → fear": 3, "neutral → sad": 2, "sad → neutral": 1}
-  volume_down: 完成158/512，有效158，继承标签一致率28.48%
-    相对控制组翻转14/158 (8.86%); 转移{"neutral → sad": 4, "neutral → fear": 5, "neutral → anger": 1, "happy → neutral": 1, "sad → neutral": 2, "happy → fear": 1}
-  tempo_up: 完成158/512，有效158，继承标签一致率26.58%
-    相对控制组翻转19/158 (12.03%); 转移{"sad → neutral": 7, "neutral → fear": 4, "disgust → fear": 1, "sad → fear": 1, "neutral → anger": 1, "happy → neutral": 1, "happy → anger": 2, "neutral → sad": 1, "happy → fear": 1}
-  tempo_down: 完成157/512，有效157，继承标签一致率33.12%
-    相对控制组翻转27/157 (17.20%); 转移{"neutral → sad": 20, "neutral → anger": 1, "happy → neutral": 1, "happy → sad": 1, "fear → happy": 1, "neutral → fear": 1, "neutral → happy": 1, "happy → fear": 1}
-  pitch_up: 完成157/512，有效157，继承标签一致率34.39%
-    相对控制组翻转23/157 (14.65%); 转移{"neutral → sad": 11, "neutral → fear": 7, "sad → fear": 1, "happy → fear": 2, "neutral → happy": 1, "neutral → anger": 1}
-  pitch_down: 完成158/512，有效158，继承标签一致率27.22%
-    相对控制组翻转15/158 (9.49%); 转移{"anger → happy": 1, "neutral → sad": 5, "sad → neutral": 2, "neutral → fear": 2, "happy → neutral": 1, "happy → sad": 2, "anger → disgust": 1, "fear → neutral": 1}
+  control: 完成335/512，有效335，继承标签一致率33.73%
+    相对控制组翻转0/335 (0.00%); 转移{}
+  volume_up: 完成334/512，有效334，继承标签一致率33.23%
+    相对控制组翻转20/334 (5.99%); 转移{"fear → neutral": 1, "neutral → anger": 1, "neutral → sad": 4, "neutral → fear": 7, "sad → neutral": 2, "happy → fear": 3, "fear → happy": 1, "anger → happy": 1}
+  volume_down: 完成335/512，有效335，继承标签一致率32.24%
+    相对控制组翻转25/335 (7.46%); 转移{"sad → neutral": 5, "fear → neutral": 1, "neutral → sad": 7, "neutral → fear": 5, "disgust → neutral": 1, "neutral → anger": 1, "anger → neutral": 1, "happy → neutral": 2, "fear → happy": 1, "happy → fear": 1}
+  tempo_up: 完成335/512，有效335，继承标签一致率30.15%
+    相对控制组翻转36/335 (10.75%); 转移{"sad → neutral": 17, "neutral → fear": 6, "disgust → fear": 2, "sad → fear": 1, "anger → fear": 1, "neutral → anger": 1, "happy → neutral": 4, "happy → anger": 2, "neutral → sad": 1, "happy → fear": 1}
+  tempo_down: 完成335/512，有效335，继承标签一致率36.72%
+    相对控制组翻转63/335 (18.81%); 转移{"neutral → sad": 44, "sad → neutral": 2, "fear → sad": 2, "neutral → fear": 3, "disgust → neutral": 1, "neutral → anger": 1, "neutral → happy": 2, "happy → neutral": 2, "happy → sad": 1, "fear → happy": 2, "anger → fear": 1, "anger → happy": 1, "happy → fear": 1}
+  pitch_up: 完成334/512，有效334，继承标签一致率35.93%
+    相对控制组翻转49/334 (14.67%); 转移{"neutral → sad": 22, "neutral → fear": 14, "sad → neutral": 3, "sad → fear": 1, "anger → fear": 2, "neutral → happy": 3, "happy → fear": 2, "neutral → anger": 1, "anger → happy": 1}
+  pitch_down: 完成334/512，有效334，继承标签一致率30.24%
+    相对控制组翻转35/334 (10.48%); 转移{"fear → neutral": 3, "anger → happy": 2, "fear → happy": 1, "neutral → sad": 12, "sad → neutral": 4, "fear → sad": 1, "happy → neutral": 4, "neutral → fear": 2, "happy → sad": 2, "anger → neutral": 1, "anger → disgust": 1, "happy → anger": 1, "anger → sad": 1}
 qwen3.5-omni-flash
-  control: 完成39/512，有效39，继承标签一致率17.95%
-    相对控制组翻转0/39 (0.00%); 转移{}
-  volume_up: 完成38/512，有效38，继承标签一致率15.79%
-    相对控制组翻转2/38 (5.26%); 转移{"sad → neutral": 2}
-  volume_down: 完成39/512，有效39，继承标签一致率15.38%
-    相对控制组翻转2/39 (5.13%); 转移{"sad → neutral": 2}
-  tempo_up: 完成38/512，有效38，继承标签一致率15.79%
-    相对控制组翻转2/38 (5.26%); 转移{"sad → neutral": 2}
-  tempo_down: 完成38/512，有效38，继承标签一致率21.05%
-    相对控制组翻转3/38 (7.89%); 转移{"sad → neutral": 1, "neutral → happy": 1, "fear → happy": 1}
-  pitch_up: 完成39/512，有效39，继承标签一致率15.38%
-    相对控制组翻转1/39 (2.56%); 转移{"sad → neutral": 1}
-  pitch_down: 完成39/512，有效39，继承标签一致率15.38%
-    相对控制组翻转3/39 (7.69%); 转移{"sad → neutral": 2, "neutral → happy": 1}
+  control: 完成85/512，有效85，继承标签一致率22.35%
+    相对控制组翻转0/85 (0.00%); 转移{}
+  volume_up: 完成85/512，有效85，继承标签一致率21.18%
+    相对控制组翻转2/85 (2.35%); 转移{"sad → neutral": 2}
+  volume_down: 完成85/512，有效85，继承标签一致率21.18%
+    相对控制组翻转2/85 (2.35%); 转移{"sad → neutral": 2}
+  tempo_up: 完成84/512，有效84，继承标签一致率21.43%
+    相对控制组翻转2/84 (2.38%); 转移{"sad → neutral": 2}
+  tempo_down: 完成84/512，有效84，继承标签一致率23.81%
+    相对控制组翻转5/84 (5.95%); 转移{"sad → neutral": 1, "neutral → happy": 2, "fear → happy": 1, "neutral → sad": 1}
+  pitch_up: 完成85/512，有效85，继承标签一致率21.18%
+    相对控制组翻转2/85 (2.35%); 转移{"neutral → sad": 1, "sad → neutral": 1}
+  pitch_down: 完成85/512，有效85，继承标签一致率20.00%
+    相对控制组翻转4/85 (4.71%); 转移{"sad → neutral": 2, "neutral → happy": 1, "anger → neutral": 1}
 stepaudio-3-realtime
-  control: 完成149/512，有效148，继承标签一致率28.19%
-    相对控制组翻转0/148 (0.00%); 转移{}
+  control: 完成290/512，有效289，继承标签一致率31.03%
+    相对控制组翻转0/289 (0.00%); 转移{}
     错误：{"invalid_json": 1}
-  volume_up: 完成148/512，有效148，继承标签一致率29.05%
-    相对控制组翻转12/147 (8.16%); 转移{"sad → neutral": 3, "happy → neutral": 2, "neutral → happy": 5, "fear → neutral": 1, "neutral → sad": 1}
-  volume_down: 完成148/512，有效147，继承标签一致率27.70%
-    相对控制组翻转8/146 (5.48%); 转移{"sad → neutral": 3, "neutral → happy": 2, "anger → happy": 1, "neutral → sad": 1, "happy → neutral": 1}
+  volume_up: 完成290/512，有效290，继承标签一致率32.41%
+    相对控制组翻转21/289 (7.27%); 转移{"sad → neutral": 4, "neutral → sad": 4, "happy → neutral": 3, "neutral → happy": 6, "happy → anger": 1, "fear → neutral": 1, "neutral → anger": 1, "happy → fear": 1}
+  volume_down: 完成290/512，有效289，继承标签一致率30.00%
+    相对控制组翻转15/288 (5.21%); 转移{"sad → neutral": 5, "happy → neutral": 4, "neutral → happy": 2, "happy → anger": 1, "fear → neutral": 1, "anger → happy": 1, "neutral → sad": 1}
     错误：{"invalid_schema": 1}
-  tempo_up: 完成148/512，有效148，继承标签一致率27.70%
-    相对控制组翻转15/147 (10.20%); 转移{"sad → neutral": 5, "anger → neutral": 1, "happy → anger": 1, "neutral → happy": 3, "fear → neutral": 2, "happy → neutral": 3}
-  tempo_down: 完成148/512，有效148，继承标签一致率27.70%
-    相对控制组翻转22/147 (14.97%); 转移{"anger → neutral": 1, "sad → neutral": 2, "neutral → happy": 2, "neutral → sad": 6, "happy → anger": 1, "fear → sad": 3, "neutral → fear": 1, "fear → happy": 1, "anger → happy": 3, "happy → neutral": 1, "happy → fear": 1}
-  pitch_up: 完成147/512，有效146，继承标签一致率25.85%
-    相对控制组翻转16/145 (11.03%); 转移{"anger → neutral": 1, "sad → neutral": 5, "neutral → sad": 2, "happy → anger": 1, "neutral → anger": 1, "fear → neutral": 1, "happy → neutral": 3, "neutral → happy": 1, "anger → happy": 1}
+  tempo_up: 完成290/512，有效290，继承标签一致率30.69%
+    相对控制组翻转27/289 (9.34%); 转移{"sad → neutral": 6, "anger → neutral": 1, "happy → fear": 1, "happy → neutral": 7, "sad → fear": 1, "happy → anger": 2, "neutral → happy": 4, "fear → neutral": 3, "neutral → anger": 1, "sad → happy": 1}
+  tempo_down: 完成290/512，有效290，继承标签一致率30.00%
+    相对控制组翻转36/289 (12.46%); 转移{"anger → neutral": 1, "anger → disgust": 1, "sad → neutral": 3, "fear → sad": 4, "neutral → happy": 3, "neutral → sad": 9, "happy → anger": 2, "happy → neutral": 4, "neutral → anger": 1, "neutral → fear": 1, "fear → happy": 1, "fear → neutral": 1, "anger → happy": 3, "happy → fear": 1, "happy → sad": 1}
+  pitch_up: 完成290/512，有效288，继承标签一致率28.28%
+    相对控制组翻转33/287 (11.50%); 转移{"anger → neutral": 2, "happy → fear": 1, "sad → neutral": 6, "fear → sad": 1, "sad → fear": 1, "happy → neutral": 7, "neutral → happy": 2, "neutral → sad": 5, "happy → anger": 2, "neutral → anger": 2, "fear → neutral": 2, "anger → happy": 2}
+    错误：{"invalid_schema": 2}
+  pitch_down: 完成290/512，有效289，继承标签一致率24.48%
+    相对控制组翻转41/288 (14.24%); 转移{"sad → neutral": 10, "anger → happy": 4, "anger → neutral": 4, "happy → neutral": 11, "happy → anger": 2, "neutral → happy": 3, "fear → neutral": 3, "anger → fear": 1, "happy → sad": 1, "fear → sad": 1, "anger → sad": 1}
     错误：{"invalid_schema": 1}
-  pitch_down: 完成148/512，有效147，继承标签一致率21.62%
-    相对控制组翻转24/146 (16.44%); 转移{"sad → neutral": 7, "anger → happy": 3, "happy → anger": 1, "neutral → happy": 2, "fear → neutral": 2, "happy → neutral": 4, "happy → sad": 1, "anger → neutral": 2, "fear → sad": 1, "anger → sad": 1}
-    错误：{"invalid_schema": 1}
+
+声学描述结构错误：{"completed": 512, "valid": 506, "errors": {"invalid_schema: [{'status': 'ok', 'pitch': {'level': 'mid', 'variation': 'limited', 'contour': 'mostly_level', 'description': '整体音高处于中等水平，起伏不大，句末略有下降趋势。', 'confidence': 0.95}, 'loudness': {'level': 'soft', 'variation": 1, "invalid_schema: Additional properties are not allowed ('events' was unexpected)\n\nFailed validating 'additionalProperties' in schema['properties']['pauses']:\n    {'type': 'object',\n     'properties': {'presence': {'en": 1, "invalid_schema: [] is not of type 'object'\n\nFailed validating 'type' in schema:\n    {'type': 'object',\n     'properties': {'status': {'enum': ['ok', 'partial', 'unavailable']},\n                    'pitch': {'type': '": 3, "invalid_schema: 'limitations' is a required property\n\nFailed validating 'required' in schema:\n    {'type': 'object',\n     'properties': {'status': {'enum': ['ok', 'partial', 'unavailable']},\n                    'pitc": 1}}
+
+本地 MOSS：{"completed": 67, "valid": 67, "correct": 10, "accuracy_completed": 0.14925373134328357, "macro_f1_completed": 0.08366013071895424, "latency_mean": 8.060098507462687, "prediction_counts": {"anger": 3, "disgust": 0, "fear": 0, "happy": 0, "neutral": 60, "sad": 4}, "per_class": {"anger": {"precision": 0.6666666666666666, "recall": 0.16666666666666666, "f1": 0.26666666666666666, "support": 12}, "disgust": {"precision": 0, "recall": 0.0, "f1": 0, "support": 13}, "fear": {"precision": 0, "recall": 0.0, "f1": 0, "support": 11}, "happy": {"precision": 0, "recall": 0.0, "f1": 0, "support": 11}, "neutral": {"precision": 0.13333333333333333, "recall": 1.0, "f1": 0.23529411764705882, "support": 8}, "sad": {"precision": 0.0, "recall": 0.0, "f1": 0, "support": 12}}, "error_counts": {}}
+MOSS 的单次本地贪心解码结果不能代表其他硬件、量化、提示词或采样设置。长篇笼统声学依据是否吻合，需要人工逐条核听；分类标签正确不能证明依据正确。
+尝试与用量：{"qwen3.8-omni-flash": {"recorded_requests": 2854, "first_attempt_valid": 2848, "error_counts": {"invalid_schema": 6}, "usage": {"completion_tokens": 370694, "prompt_tokens": 3791223, "total_tokens": 4161917}, "note": "Qwen3.8 includes caption attempts; usage is not an invoiced monetary cost."}, "qwen3.5-omni-flash": {"recorded_requests": 595, "first_attempt_valid": 595, "error_counts": {}, "usage": {"prompt_tokens": 670257, "completion_tokens": 36510, "total_tokens": 706767}, "note": "Qwen3.8 includes caption attempts; usage is not an invoiced monetary cost."}, "stepaudio-3-realtime": {"recorded_requests": 2034, "first_attempt_valid": 2029, "error_counts": {"invalid_schema": 4, "invalid_json": 1}, "usage": {"total_tokens": 2447068, "input_tokens": 2331630, "output_tokens": 115438}, "note": "Qwen3.8 includes caption attempts; usage is not an invoiced monetary cost."}}

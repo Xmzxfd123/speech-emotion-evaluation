@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T04:15:22.421130+00:00",
+  "updated_at": "2026-11-28T04:21:20.160884+00:00",
   "sampling": {
     "seed": 20261128,
     "population": 7442,
@@ -2806,32 +2806,32 @@
       "http_429_attempts": 0
     },
     "MOSS-Audio-4B-Instruct": {
-      "completed": 22,
-      "valid": 22,
-      "correct": 1,
-      "pending": 490,
-      "accuracy_completed": 0.045454545454545456,
-      "accuracy_all_lower_bound": 0.001953125,
-      "macro_f1_completed": 0.015873015873015872,
+      "completed": 67,
+      "valid": 67,
+      "correct": 10,
+      "pending": 445,
+      "accuracy_completed": 0.14925373134328357,
+      "accuracy_all_lower_bound": 0.01953125,
+      "macro_f1_completed": 0.08366013071895424,
       "json_valid_rate": 1.0,
       "schema_valid_rate": 1.0,
-      "latency_mean": 8.343513636363637,
-      "latency_p95": 9.7715,
+      "latency_mean": 8.060098507462687,
+      "latency_p95": 8.912,
       "prediction_counts": {
-        "anger": 1,
+        "anger": 3,
         "disgust": 0,
         "fear": 0,
         "happy": 0,
-        "neutral": 20,
-        "sad": 1
+        "neutral": 60,
+        "sad": 4
       },
       "confusion": {
         "anger": {
-          "anger": 0,
+          "anger": 2,
           "disgust": 0,
           "fear": 0,
           "happy": 0,
-          "neutral": 4,
+          "neutral": 9,
           "sad": 1,
           "invalid": 0
         },
@@ -2840,8 +2840,8 @@
           "disgust": 0,
           "fear": 0,
           "happy": 0,
-          "neutral": 4,
-          "sad": 0,
+          "neutral": 12,
+          "sad": 1,
           "invalid": 0
         },
         "fear": {
@@ -2849,8 +2849,8 @@
           "disgust": 0,
           "fear": 0,
           "happy": 0,
-          "neutral": 3,
-          "sad": 0,
+          "neutral": 8,
+          "sad": 2,
           "invalid": 0
         },
         "happy": {
@@ -2858,7 +2858,7 @@
           "disgust": 0,
           "fear": 0,
           "happy": 0,
-          "neutral": 4,
+          "neutral": 11,
           "sad": 0,
           "invalid": 0
         },
@@ -2867,7 +2867,7 @@
           "disgust": 0,
           "fear": 0,
           "happy": 0,
-          "neutral": 1,
+          "neutral": 8,
           "sad": 0,
           "invalid": 0
         },
@@ -2876,104 +2876,104 @@
           "disgust": 0,
           "fear": 0,
           "happy": 0,
-          "neutral": 4,
+          "neutral": 12,
           "sad": 0,
           "invalid": 0
         }
       },
       "per_class": {
         "anger": {
-          "precision": 0.0,
-          "recall": 0.0,
-          "f1": 0,
-          "support": 5
+          "precision": 0.6666666666666666,
+          "recall": 0.16666666666666666,
+          "f1": 0.26666666666666666,
+          "support": 12
         },
         "disgust": {
           "precision": 0,
           "recall": 0.0,
           "f1": 0,
-          "support": 4
+          "support": 13
         },
         "fear": {
           "precision": 0,
           "recall": 0.0,
           "f1": 0,
-          "support": 4
+          "support": 11
         },
         "happy": {
           "precision": 0,
           "recall": 0.0,
           "f1": 0,
-          "support": 4
+          "support": 11
         },
         "neutral": {
-          "precision": 0.05,
+          "precision": 0.13333333333333333,
           "recall": 1.0,
-          "f1": 0.09523809523809523,
-          "support": 1
+          "f1": 0.23529411764705882,
+          "support": 8
         },
         "sad": {
           "precision": 0.0,
           "recall": 0.0,
           "f1": 0,
-          "support": 4
+          "support": 12
         }
       },
       "top_confusions": [
         {
-          "truth": "anger",
-          "prediction": "neutral",
-          "count": 4
-        },
-        {
           "truth": "disgust",
           "prediction": "neutral",
-          "count": 4
-        },
-        {
-          "truth": "happy",
-          "prediction": "neutral",
-          "count": 4
+          "count": 12
         },
         {
           "truth": "sad",
           "prediction": "neutral",
-          "count": 4
+          "count": 12
+        },
+        {
+          "truth": "happy",
+          "prediction": "neutral",
+          "count": 11
+        },
+        {
+          "truth": "anger",
+          "prediction": "neutral",
+          "count": 9
         },
         {
           "truth": "fear",
           "prediction": "neutral",
-          "count": 3
+          "count": 8
         }
       ],
       "error_counts": {},
       "first_attempt": {
-        "completed": 22,
-        "valid": 22,
-        "correct": 1,
-        "pending": 490,
-        "accuracy_completed": 0.045454545454545456,
-        "accuracy_all_lower_bound": 0.001953125,
-        "macro_f1_completed": 0.015873015873015872,
+        "completed": 67,
+        "valid": 67,
+        "correct": 10,
+        "pending": 445,
+        "accuracy_completed": 0.14925373134328357,
+        "accuracy_all_lower_bound": 0.01953125,
+        "macro_f1_completed": 0.08366013071895424,
         "json_valid_rate": 1.0,
         "schema_valid_rate": 1.0,
-        "latency_mean": 8.343513636363637,
-        "latency_p95": 9.7715,
+        "latency_mean": 8.060098507462687,
+        "latency_p95": 8.912,
         "prediction_counts": {
-          "anger": 1,
+          "anger": 3,
           "disgust": 0,
           "fear": 0,
           "happy": 0,
-          "neutral": 20,
-          "sad": 1
+          "neutral": 60,
+          "sad": 4
         },
         "confusion": {
           "anger": {
-            "anger": 0,
+            "anger": 2,
             "disgust": 0,
             "fear": 0,
             "happy": 0,
-            "neutral": 4,
+            "neutral": 9,
             "sad": 1,
             "invalid": 0
           },
@@ -2982,8 +2982,8 @@
             "disgust": 0,
             "fear": 0,
             "happy": 0,
-            "neutral": 4,
-            "sad": 0,
+            "neutral": 12,
+            "sad": 1,
             "invalid": 0
           },
           "fear": {
@@ -2991,8 +2991,8 @@
             "disgust": 0,
             "fear": 0,
             "happy": 0,
-            "neutral": 3,
-            "sad": 0,
+            "neutral": 8,
+            "sad": 2,
             "invalid": 0
           },
           "happy": {
@@ -3000,7 +3000,7 @@
             "disgust": 0,
             "fear": 0,
             "happy": 0,
-            "neutral": 4,
+            "neutral": 11,
             "sad": 0,
             "invalid": 0
           },
@@ -3009,7 +3009,7 @@
             "disgust": 0,
             "fear": 0,
             "happy": 0,
-            "neutral": 1,
+            "neutral": 8,
             "sad": 0,
             "invalid": 0
           },
@@ -3018,119 +3018,101 @@
             "disgust": 0,
             "fear": 0,
             "happy": 0,
-            "neutral": 4,
+            "neutral": 12,
             "sad": 0,
             "invalid": 0
           }
         },
         "per_class": {
           "anger": {
-            "precision": 0.0,
-            "recall": 0.0,
-            "f1": 0,
-            "support": 5
+            "precision": 0.6666666666666666,
+            "recall": 0.16666666666666666,
+            "f1": 0.26666666666666666,
+            "support": 12
           },
           "disgust": {
             "precision": 0,
             "recall": 0.0,
             "f1": 0,
-            "support": 4
+            "support": 13
           },
           "fear": {
             "precision": 0,
             "recall": 0.0,
             "f1": 0,
-            "support": 4
+            "support": 11
           },
           "happy": {
             "precision": 0,
             "recall": 0.0,
             "f1": 0,
-            "support": 4
+            "support": 11
           },
           "neutral": {
-            "precision": 0.05,
+            "precision": 0.13333333333333333,
             "recall": 1.0,
-            "f1": 0.09523809523809523,
-            "support": 1
+            "f1": 0.23529411764705882,
+            "support": 8
           },
           "sad": {
             "precision": 0.0,
             "recall": 0.0,
             "f1": 0,
-            "support": 4
+            "support": 12
           }
         },
         "top_confusions": [
           {
-            "truth": "anger",
-            "prediction": "neutral",
-            "count": 4
-          },
-          {
             "truth": "disgust",
             "prediction": "neutral",
-            "count": 4
-          },
-          {
-            "truth": "happy",
-            "prediction": "neutral",
-            "count": 4
+            "count": 12
           },
           {
             "truth": "sad",
             "prediction": "neutral",
-            "count": 4
+            "count": 12
+          },
+          {
+            "truth": "happy",
+            "prediction": "neutral",
+            "count": 11
+          },
+          {
+            "truth": "anger",
+            "prediction": "neutral",
+            "count": 9
           },
           {
             "truth": "fear",
             "prediction": "neutral",
-            "count": 3
+            "count": 8
           }
         ],
         "error_counts": {}
       },
       "by_intensity": {
         "LO": {
-          "completed": 1,
-          "valid": 1,
+          "completed": 10,
+          "valid": 10,
           "correct": 0,
-          "pending": 59,
+          "pending": 50,
           "accuracy_completed": 0.0,
           "accuracy_all_lower_bound": 0.0,
           "macro_f1_completed": 0.0,
           "json_valid_rate": 1.0,
           "schema_valid_rate": 1.0,
-          "latency_mean": 7.1466,
-          "latency_p95": 7.1466,
+          "latency_mean": 7.96093,
+          "latency_p95": 9.059,
           "prediction_counts": {
             "anger": 0,
             "disgust": 0,
             "fear": 0,
             "happy": 0,
-            "neutral": 1,
+            "neutral": 10,
             "sad": 0
           },
           "confusion": {
             "anger": {
-              "anger": 0,
-              "disgust": 0,
-              "fear": 0,
-              "happy": 0,
-              "neutral": 0,
-              "sad": 0,
-              "invalid": 0
-            },
-            "disgust": {
-              "anger": 0,
-              "disgust": 0,
-              "fear": 0,
-              "happy": 0,
-              "neutral": 0,
-              "sad": 0,
-              "invalid": 0
-            },
-            "fear": {
               "anger": 0,
               "disgust": 0,
               "fear": 0,
@@ -3139,103 +3121,34 @@
               "sad": 0,
               "invalid": 0
             },
-            "happy": {
-              "anger": 0,
-              "disgust": 0,
-              "fear": 0,
-              "happy": 0,
-              "neutral": 0,
-              "sad": 0,
-              "invalid": 0
-            },
-            "neutral": {
-              "anger": 0,
-              "disgust": 0,
-              "fear": 0,
-              "happy": 0,
-              "neutral": 0,
-              "sad": 0,
-              "invalid": 0
-            },
-            "sad": {
-              "anger": 0,
-              "disgust": 0,
-              "fear": 0,
-              "happy": 0,
-              "neutral": 0,
-              "sad": 0,
-              "invalid": 0
-            }
-          },
-          "per_class": {
-            "anger": {
-              "precision": 0,
-              "recall": 0,
-              "f1": 0,
-              "support": 0
-            },
             "disgust": {
-              "precision": 0,
-              "recall": 0,
-              "f1": 0,
-              "support": 0
+              "anger": 0,
+              "disgust": 0,
+              "fear": 0,
+              "happy": 0,
+              "neutral": 1,
+              "sad": 0,
+              "invalid": 0
             },
             "fear": {
-              "precision": 0,
-              "recall": 0.0,
-              "f1": 0,
-              "support": 1
+              "anger": 0,
+              "disgust": 0,
+              "fear": 0,
+              "happy": 0,
+              "neutral": 3,
+              "sad": 0,
+              "invalid": 0
             },
             "happy": {
-              "precision": 0,
-              "recall": 0,
-              "f1": 0,
-              "support": 0
+              "anger": 0,
+              "disgust": 0,
+              "fear": 0,
+              "happy": 0,
+              "neutral": 3,
+              "sad": 0,
+              "invalid": 0
             },
             "neutral": {
-              "precision": 0.0,
-              "recall": 0,
-              "f1": 0,
-              "support": 0
-            },
-            "sad": {
-              "precision": 0,
-              "recall": 0,
-              "f1": 0,
-              "support": 0
-            }
-          },
-          "top_confusions": [
-            {
-              "truth": "fear",
-              "prediction": "neutral",
-              "count": 1
-            }
-          ],
-          "error_counts": {}
-        },
-        "MD": {
-          "completed": 3,
-          "valid": 3,
-          "correct": 0,
-          "pending": 57,
-          "accuracy_completed": 0.0,
-          "accuracy_all_lower_bound": 0.0,
-          "macro_f1_completed": 0.0,
-          "json_valid_rate": 1.0,
-          "schema_valid_rate": 1.0,
-          "latency_mean": 9.387566666666666,
-          "latency_p95": 14.1579,
-          "prediction_counts": {
-            "anger": 0,
-            "disgust": 0,
-            "fear": 0,
-            "happy": 0,
-            "neutral": 3,
-            "sad": 0
-          },
-          "confusion": {
-            "anger": {
               "anger": 0,
               "disgust": 0,
               "fear": 0,
@@ -3244,7 +3157,7 @@
               "sad": 0,
               "invalid": 0
             },
-            "disgust": {
+            "sad": {
               "anger": 0,
               "disgust": 0,
               "fear": 0,
@@ -3252,13 +3165,120 @@
               "neutral": 2,
               "sad": 0,
               "invalid": 0
+            }
+          },
+          "per_class": {
+            "anger": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 1
+            },
+            "disgust": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 1
+            },
+            "fear": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 3
+            },
+            "happy": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 3
+            },
+            "neutral": {
+              "precision": 0.0,
+              "recall": 0,
+              "f1": 0,
+              "support": 0
+            },
+            "sad": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 2
+            }
+          },
+          "top_confusions": [
+            {
+              "truth": "fear",
+              "prediction": "neutral",
+              "count": 3
+            },
+            {
+              "truth": "happy",
+              "prediction": "neutral",
+              "count": 3
+            },
+            {
+              "truth": "sad",
+              "prediction": "neutral",
+              "count": 2
+            },
+            {
+              "truth": "anger",
+              "prediction": "neutral",
+              "count": 1
+            },
+            {
+              "truth": "disgust",
+              "prediction": "neutral",
+              "count": 1
+            }
+          ],
+          "error_counts": {}
+        },
+        "MD": {
+          "completed": 10,
+          "valid": 10,
+          "correct": 1,
+          "pending": 50,
+          "accuracy_completed": 0.1,
+          "accuracy_all_lower_bound": 0.016666666666666666,
+          "macro_f1_completed": 0.16666666666666666,
+          "json_valid_rate": 1.0,
+          "schema_valid_rate": 1.0,
+          "latency_mean": 8.33983,
+          "latency_p95": 14.1579,
+          "prediction_counts": {
+            "anger": 1,
+            "disgust": 0,
+            "fear": 0,
+            "happy": 0,
+            "neutral": 9,
+            "sad": 0
+          },
+          "confusion": {
+            "anger": {
+              "anger": 1,
+              "disgust": 0,
+              "fear": 0,
+              "happy": 0,
+              "neutral": 0,
+              "sad": 0,
+              "invalid": 0
+            },
+            "disgust": {
+              "anger": 0,
+              "disgust": 0,
+              "fear": 0,
+              "happy": 0,
+              "neutral": 5,
+              "sad": 0,
+              "invalid": 0
             },
             "fear": {
               "anger": 0,
               "disgust": 0,
               "fear": 0,
               "happy": 0,
-              "neutral": 0,
+              "neutral": 1,
               "sad": 0,
               "invalid": 0
             },
@@ -3267,7 +3287,7 @@
               "disgust": 0,
               "fear": 0,
               "happy": 0,
-              "neutral": 1,
+              "neutral": 3,
               "sad": 0,
               "invalid": 0
             },
@@ -3292,28 +3312,28 @@
           },
           "per_class": {
             "anger": {
-              "precision": 0,
-              "recall": 0,
-              "f1": 0,
-              "support": 0
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
             },
             "disgust": {
               "precision": 0,
               "recall": 0.0,
               "f1": 0,
-              "support": 2
+              "support": 5
             },
             "fear": {
               "precision": 0,
-              "recall": 0,
+              "recall": 0.0,
               "f1": 0,
-              "support": 0
+              "support": 1
             },
             "happy": {
               "precision": 0,
               "recall": 0.0,
               "f1": 0,
-              "support": 1
+              "support": 3
             },
             "neutral": {
               "precision": 0.0,
@@ -3332,10 +3352,15 @@
             {
               "truth": "disgust",
               "prediction": "neutral",
-              "count": 2
+              "count": 5
             },
             {
               "truth": "happy",
+              "prediction": "neutral",
+              "count": 3
+            },
+            {
+              "truth": "fear",
               "prediction": "neutral",
               "count": 1
             }
@@ -3343,23 +3368,23 @@
           "error_counts": {}
         },
         "HI": {
-          "completed": 3,
-          "valid": 3,
+          "completed": 5,
+          "valid": 5,
           "correct": 0,
-          "pending": 57,
+          "pending": 55,
           "accuracy_completed": 0.0,
           "accuracy_all_lower_bound": 0.0,
           "macro_f1_completed": 0.0,
           "json_valid_rate": 1.0,
           "schema_valid_rate": 1.0,
-          "latency_mean": 8.580666666666668,
+          "latency_mean": 8.39458,
           "latency_p95": 8.5846,
           "prediction_counts": {
             "anger": 0,
             "disgust": 0,
             "fear": 0,
             "happy": 0,
-            "neutral": 3,
+            "neutral": 5,
             "sad": 0
           },
           "confusion": {
@@ -3413,7 +3438,7 @@
               "disgust": 0,
               "fear": 0,
               "happy": 0,
-              "neutral": 1,
+              "neutral": 3,
               "sad": 0,
               "invalid": 0
             }
@@ -3453,10 +3478,15 @@
               "precision": 0,
               "recall": 0.0,
               "f1": 0,
-              "support": 1
+              "support": 3
             }
           },
           "top_confusions": [
+            {
+              "truth": "sad",
+              "prediction": "neutral",
+              "count": 3
+            },
             {
               "truth": "disgust",
               "prediction": "neutral",
@@ -3466,42 +3496,37 @@
               "truth": "fear",
               "prediction": "neutral",
               "count": 1
-            },
-            {
-              "truth": "sad",
-              "prediction": "neutral",
-              "count": 1
             }
           ],
           "error_counts": {}
         },
         "XX": {
-          "completed": 15,
-          "valid": 15,
-          "correct": 1,
-          "pending": 317,
-          "accuracy_completed": 0.06666666666666667,
-          "accuracy_all_lower_bound": 0.0030120481927710845,
-          "macro_f1_completed": 0.02380952380952381,
+          "completed": 42,
+          "valid": 42,
+          "correct": 9,
+          "pending": 290,
+          "accuracy_completed": 0.21428571428571427,
+          "accuracy_all_lower_bound": 0.02710843373493976,
+          "macro_f1_completed": 0.08838383838383838,
           "json_valid_rate": 1.0,
           "schema_valid_rate": 1.0,
-          "latency_mean": 8.167066666666667,
-          "latency_p95": 9.7715,
+          "latency_mean": 7.977288095238095,
+          "latency_p95": 8.7877,
           "prediction_counts": {
-            "anger": 1,
+            "anger": 2,
             "disgust": 0,
             "fear": 0,
             "happy": 0,
-            "neutral": 13,
-            "sad": 1
+            "neutral": 36,
+            "sad": 4
           },
           "confusion": {
             "anger": {
-              "anger": 0,
+              "anger": 1,
               "disgust": 0,
               "fear": 0,
               "happy": 0,
-              "neutral": 4,
+              "neutral": 8,
               "sad": 1,
               "invalid": 0
             },
@@ -3510,8 +3535,8 @@
               "disgust": 0,
               "fear": 0,
               "happy": 0,
-              "neutral": 1,
-              "sad": 0,
+              "neutral": 5,
+              "sad": 1,
               "invalid": 0
             },
             "fear": {
@@ -3519,8 +3544,8 @@
               "disgust": 0,
               "fear": 0,
               "happy": 0,
-              "neutral": 1,
-              "sad": 0,
+              "neutral": 3,
+              "sad": 2,
               "invalid": 0
             },
             "happy": {
@@ -3528,7 +3553,7 @@
               "disgust": 0,
               "fear": 0,
               "happy": 0,
-              "neutral": 3,
+              "neutral": 5,
               "sad": 0,
               "invalid": 0
             },
@@ -3537,7 +3562,7 @@
               "disgust": 0,
               "fear": 0,
               "happy": 0,
-              "neutral": 1,
+              "neutral": 8,
               "sad": 0,
               "invalid": 0
             },
@@ -3546,83 +3571,83 @@
               "disgust": 0,
               "fear": 0,
               "happy": 0,
-              "neutral": 3,
+              "neutral": 7,
               "sad": 0,
               "invalid": 0
             }
           },
           "per_class": {
             "anger": {
-              "precision": 0.0,
-              "recall": 0.0,
-              "f1": 0,
-              "support": 5
+              "precision": 0.5,
+              "recall": 0.1,
+              "f1": 0.16666666666666669,
+              "support": 10
             },
             "disgust": {
               "precision": 0,
               "recall": 0.0,
               "f1": 0,
-              "support": 1
+              "support": 6
             },
             "fear": {
               "precision": 0,
               "recall": 0.0,
               "f1": 0,
-              "support": 2
+              "support": 6
             },
             "happy": {
               "precision": 0,
               "recall": 0.0,
               "f1": 0,
-              "support": 3
+              "support": 5
             },
             "neutral": {
-              "precision": 0.07692307692307693,
+              "precision": 0.2222222222222222,
               "recall": 1.0,
-              "f1": 0.14285714285714288,
-              "support": 1
+              "f1": 0.3636363636363636,
+              "support": 8
             },
             "sad": {
               "precision": 0.0,
               "recall": 0.0,
               "f1": 0,
-              "support": 3
+              "support": 7
             }
           },
           "top_confusions": [
             {
               "truth": "anger",
               "prediction": "neutral",
-              "count": 4
-            },
-            {
-              "truth": "happy",
-              "prediction": "neutral",
-              "count": 3
+              "count": 8
             },
             {
               "truth": "sad",
               "prediction": "neutral",
-              "count": 3
-            },
-            {
-              "truth": "anger",
-              "prediction": "sad",
-              "count": 1
+              "count": 7
             },
             {
               "truth": "disgust",
               "prediction": "neutral",
-              "count": 1
+              "count": 5
+            },
+            {
+              "truth": "happy",
+              "prediction": "neutral",
+              "count": 5
+            },
+            {
+              "truth": "fear",
+              "prediction": "neutral",
+              "count": 3
             }
           ],
           "error_counts": {}
         }
       },
       "usage": {
-        "output_tokens": 1090
+        "output_tokens": 3377
       },
-      "recorded_attempts": 22,
+      "recorded_attempts": 67,
       "http_429_attempts": 0
     }
   },
@@ -12756,6 +12781,28 @@
         },
         "returned_model": "stepaudio-3-realtime",
         "http_status": 101
+      },
+      "MOSS-Audio-4B-Instruct": {
+        "sample_id": "s_031570a74ffce796",
+        "model": "MOSS-Audio-4B-Instruct",
+        "task": "emotion",
+        "started_at": "2026-11-28T04:15:21.305023+00:00",
+        "finished_at": "2026-11-28T04:15:29.504977+00:00",
+        "latency_seconds": 8.1999,
+        "raw_text": "{\"emotion\": \"neutral\", \"evidence\": \"整体语调平稳，无明显音高或音量变化，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足\", \"confidence\": 0.6}",
+        "parsed": {
+          "emotion": "neutral",
+          "evidence": "整体语调平稳，无明显音高或音量变化，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足",
+          "confidence": 0.6
+        },
+        "json_valid": true,
+        "schema_valid": true,
+        "error": null,
+        "usage": {
+          "output_tokens": 53
+        },
+        "audio_sha256": "ba1e6f7159ae8f24aa9d986ee2f5103f5c416cca9ac6a9d9e849a14c5eae8c19",
+        "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09"
       }
     },
     "s_9c9565240463a4ce": {
@@ -12864,6 +12911,28 @@
         },
         "returned_model": "stepaudio-3-realtime",
         "http_status": 101
+      },
+      "MOSS-Audio-4B-Instruct": {
+        "sample_id": "s_9c9565240463a4ce",
+        "model": "MOSS-Audio-4B-Instruct",
+        "task": "emotion",
+        "started_at": "2026-11-28T04:15:29.516866+00:00",
+        "finished_at": "2026-11-28T04:15:37.611678+00:00",
+        "latency_seconds": 8.0948,
+        "raw_text": "{\"emotion\": \"neutral\", \"evidence\": \"整体语调平稳，无明显音高或音量变化，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足\", \"confidence\": 0.6}",
+        "parsed": {
+          "emotion": "neutral",
+          "evidence": "整体语调平稳，无明显音高或音量变化，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足",
+          "confidence": 0.6
+        },
+        "json_valid": true,
+        "schema_valid": true,
+        "error": null,
+        "usage": {
+          "output_tokens": 53
+        },
+        "audio_sha256": "19f2e5eb20f033fa5cc244705eaf075f3553f280315a21098ca9f57fd8dfc2e2",
+        "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09"
       }
     },
     "s_c83847fef0734c7f": {
@@ -12972,6 +13041,28 @@
         },
         "returned_model": "stepaudio-3-realtime",
         "http_status": 101
+      },
+      "MOSS-Audio-4B-Instruct": {
+        "sample_id": "s_c83847fef0734c7f",
+        "model": "MOSS-Audio-4B-Instruct",
+        "task": "emotion",
+        "started_at": "2026-11-28T04:15:37.624390+00:00",
+        "finished_at": "2026-11-28T04:15:45.789815+00:00",
+        "latency_seconds": 8.1654,
+        "raw_text": "{\"emotion\": \"neutral\", \"evidence\": \"整体语调平稳，无明显音高或音量波动，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足\", \"confidence\": 0.6}",
+        "parsed": {
+          "emotion": "neutral",
+          "evidence": "整体语调平稳，无明显音高或音量波动，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足",
+          "confidence": 0.6
+        },
+        "json_valid": true,
+        "schema_valid": true,
+        "error": null,
+        "usage": {
+          "output_tokens": 53
+        },
+        "audio_sha256": "4a9f0b9bad6e7bff1e657b7a964c8ac5752e0a26aec423016f93a3bbc7afa9fe",
+        "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09"
       }
     },
     "s_7715851114725aaf": {
@@ -13080,6 +13171,28 @@
         },
         "returned_model": "stepaudio-3-realtime",
         "http_status": 101
+      },
+      "MOSS-Audio-4B-Instruct": {
+        "sample_id": "s_7715851114725aaf",
+        "model": "MOSS-Audio-4B-Instruct",
+        "task": "emotion",
+        "started_at": "2026-11-28T04:15:45.802766+00:00",
+        "finished_at": "2026-11-28T04:15:53.927919+00:00",
+        "latency_seconds": 8.1251,
+        "raw_text": "{\"emotion\": \"neutral\", \"evidence\": \"整体语调平稳，无明显音高或音量波动，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足\", \"confidence\": 0.6}",
+        "parsed": {
+          "emotion": "neutral",
+          "evidence": "整体语调平稳，无明显音高或音量波动，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足",
+          "confidence": 0.6
+        },
+        "json_valid": true,
+        "schema_valid": true,
+        "error": null,
+        "usage": {
+          "output_tokens": 53
+        },
+        "audio_sha256": "50ca5251c16edf3928f938f2a7683032703678550e048cd433f58f047a473dba",
+        "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09"
       }
     },
     "s_149abedfb4bd6006": {
@@ -13188,6 +13301,28 @@
         },
         "returned_model": "stepaudio-3-realtime",
         "http_status": 101
+      },
+      "MOSS-Audio-4B-Instruct": {
+        "sample_id": "s_149abedfb4bd6006",
+        "model": "MOSS-Audio-4B-Instruct",
+        "task": "emotion",
+        "started_at": "2026-11-28T04:15:53.941544+00:00",
+        "finished_at": "2026-11-28T04:16:02.085696+00:00",
+        "latency_seconds": 8.1441,
+        "raw_text": "{\"emotion\": \"neutral\", \"evidence\": \"整体语调平稳，无明显音高或音量变化，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足\", \"confidence\": 0.3}",
+        "parsed": {
+          "emotion": "neutral",
+          "evidence": "整体语调平稳，无明显音高或音量变化，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足",
+          "confidence": 0.3
+        },
+        "json_valid": true,
+        "schema_valid": true,
+        "error": null,
+        "usage": {
+          "output_tokens": 53
+        },
+        "audio_sha256": "fc79008cf4cbb7d1b2d45f86ce143ef4938da50a9e0c18af37cec234ea3cf2b1",
+        "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09"
       }
     },
     "s_150c521681abb095": {
@@ -13296,6 +13431,28 @@
         },
         "returned_model": "stepaudio-3-realtime",
         "http_status": 101
+      },
+      "MOSS-Audio-4B-Instruct": {
+        "sample_id": "s_150c521681abb095",
+        "model": "MOSS-Audio-4B-Instruct",
+        "task": "emotion",
+        "started_at": "2026-11-28T04:16:02.099768+00:00",
+        "finished_at": "2026-11-28T04:16:08.650500+00:00",
+        "latency_seconds": 6.5507,
+        "raw_text": "{\"emotion\": \"neutral\", \"evidence\": \"语调平稳，音量适中，无明显情绪波动迹象，整体表达冷静客观。\", \"confidence\": 0.8}",
+        "parsed": {
+          "emotion": "neutral",
+          "evidence": "语调平稳，音量适中，无明显情绪波动迹象，整体表达冷静客观。",
+          "confidence": 0.8
+        },
+        "json_valid": true,
+        "schema_valid": true,
+        "error": null,
+        "usage": {
+          "output_tokens": 41
+        },
+        "audio_sha256": "8f644ddbbed9bc45db4e2537d9e16245bfb958c0d21c990c77bdfe93e83bcc2d",
+        "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09"
       }
     },
     "s_5f1a6725a8684941": {
@@ -13404,6 +13561,28 @@
         },
         "returned_model": "stepaudio-3-realtime",
         "http_status": 101
+      },
+      "MOSS-Audio-4B-Instruct": {
+        "sample_id": "s_5f1a6725a8684941",
+        "model": "MOSS-Audio-4B-Instruct",
+        "task": "emotion",
+        "started_at": "2026-11-28T04:16:08.663699+00:00",
+        "finished_at": "2026-11-28T04:16:16.753555+00:00",
+        "latency_seconds": 8.0898,
+        "raw_text": "{\"emotion\": \"neutral\", \"evidence\": \"整体语调平稳，无明显音高或音量变化，未呈现愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足\", \"confidence\": 0.6}",
+        "parsed": {
+          "emotion": "neutral",
+          "evidence": "整体语调平稳，无明显音高或音量变化，未呈现愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足",
+          "confidence": 0.6
+        },
+        "json_valid": true,
+        "schema_valid": true,
+        "error": null,
+        "usage": {
+          "output_tokens": 53
+        },
+        "audio_sha256": "bdcd92336f3b5050b466f0848b0366820508dc67a2e4930ad6130c5d2653447e",
+        "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09"
       }
     },
     "s_e152cd49365c1cdd": {
@@ -13512,6 +13691,28 @@
         },
         "returned_model": "stepaudio-3-realtime",
         "http_status": 101
+      },
+      "MOSS-Audio-4B-Instruct": {
+        "sample_id": "s_e152cd49365c1cdd",
+        "model": "MOSS-Audio-4B-Instruct",
+        "task": "emotion",
+        "started_at": "2026-11-28T04:16:16.768185+00:00",
+        "finished_at": "2026-11-28T04:16:24.865578+00:00",
+        "latency_seconds": 8.0973,
+        "raw_text": "{\"emotion\": \"neutral\", \"evidence\": \"整体语调平稳，无明显音高或音量波动，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足\", \"confidence\": 0.6}",
+        "parsed": {
+          "emotion": "neutral",
+          "evidence": "整体语调平稳，无明显音高或音量波动，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足",
+          "confidence": 0.6
+        },
+        "json_valid": true,
+        "schema_valid": true,
+        "error": null,
+        "usage": {
+          "output_tokens": 53
+        },
+        "audio_sha256": "7abccfbf906ec4ed17c06d0c21c0f9c5573ac74235a28e58e6347cda1b306b0f",
+        "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09"
       }
     },
     "s_8f87321ff196b75e": {
@@ -13620,6 +13821,28 @@
         },
         "returned_model": "stepaudio-3-realtime",
         "http_status": 101
+      },
+      "MOSS-Audio-4B-Instruct": {
+        "sample_id": "s_8f87321ff196b75e",
+        "model": "MOSS-Audio-4B-Instruct",
+        "task": "emotion",
+        "started_at": "2026-11-28T04:16:24.891108+00:00",
+        "finished_at": "2026-11-28T04:16:32.983156+00:00",
+        "latency_seconds": 8.092,
+        "raw_text": "{\"emotion\": \"neutral\", \"evidence\": \"整体语调平稳，无明显音高或音量变化，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足\", \"confidence\": 0.6}",
+        "parsed": {
+          "emotion": "neutral",
+          "evidence": "整体语调平稳，无明显音高或音量变化，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足",
+          "confidence": 0.6
+        },
+        "json_valid": true,
+        "schema_valid": true,
+        "error": null,
+        "usage": {
+          "output_tokens": 53
+        },
+        "audio_sha256": "b35fbf081a86e590be7ce7f01bdfec391e2a88e6b93f685624957760d126c8dd",
+        "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09"
       }
     },
     "s_88222c2f0d968bd6": {
@@ -13728,6 +13951,28 @@
         },
         "returned_model": "stepaudio-3-realtime",
         "http_status": 101
+      },
+      "MOSS-Audio-4B-Instruct": {
+        "sample_id": "s_88222c2f0d968bd6",
+        "model": "MOSS-Audio-4B-Instruct",
+        "task": "emotion",
+        "started_at": "2026-11-28T04:16:32.997854+00:00",
+        "finished_at": "2026-11-28T04:16:41.075130+00:00",
+        "latency_seconds": 8.0772,
+        "raw_text": "{\"emotion\": \"neutral\", \"evidence\": \"整体语调平稳，无明显音高或音量波动，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足\", \"confidence\": 0.6}",
+        "parsed": {
+          "emotion": "neutral",
+          "evidence": "整体语调平稳，无明显音高或音量波动，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足",
+          "confidence": 0.6
+        },
+        "json_valid": true,
+        "schema_valid": true,
+        "error": null,
+        "usage": {
+          "output_tokens": 53
+        },
+        "audio_sha256": "554ed16dd47a1dbe91f49cd477b940d33799f6cb17efe33fb7b6776f7188391b",
+        "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09"
       }
     },
     "s_e8bcaebfefa5f781": {
@@ -13836,6 +14081,28 @@
         },
         "returned_model": "stepaudio-3-realtime",
         "http_status": 101
+      },
+      "MOSS-Audio-4B-Instruct": {
+        "sample_id": "s_e8bcaebfefa5f781",
+        "model": "MOSS-Audio-4B-Instruct",
+        "task": "emotion",
+        "started_at": "2026-11-28T04:16:41.087805+00:00",
+        "finished_at": "2026-11-28T04:16:50.146864+00:00",
+        "latency_seconds": 9.059,
+        "raw_text": "{\"emotion\": \"neutral\", \"evidence\": \"整体语调平稳，无明显音高或音量变化，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足\", \"confidence\": 0.3}",
+        "parsed": {
+          "emotion": "neutral",
+          "evidence": "整体语调平稳，无明显音高或音量变化，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足",
+          "confidence": 0.3
+        },
+        "json_valid": true,
+        "schema_valid": true,
+        "error": null,
+        "usage": {
+          "output_tokens": 53
+        },
+        "audio_sha256": "3e73e6538f398103fcb8263e229c03ba94175d4ea19c7073a9f0749294420fe4",
+        "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09"
       }
     },
     "s_df634dbba95bc482": {
@@ -13944,6 +14211,28 @@
         },
         "returned_model": "stepaudio-3-realtime",
         "http_status": 101
+      },
+      "MOSS-Audio-4B-Instruct": {
+        "sample_id": "s_df634dbba95bc482",
+        "model": "MOSS-Audio-4B-Instruct",
+        "task": "emotion",
+        "started_at": "2026-11-28T04:16:50.159107+00:00",
+        "finished_at": "2026-11-28T04:16:58.163375+00:00",
+        "latency_seconds": 8.0042,
+        "raw_text": "{\"emotion\": \"neutral\", \"evidence\": \"整体语调平稳，无明显音高或音量变化，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足\", \"confidence\": 0.3}",
+        "parsed": {
+          "emotion": "neutral",
+          "evidence": "整体语调平稳，无明显音高或音量变化，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足",
+          "confidence": 0.3
+        },
+        "json_valid": true,
+        "schema_valid": true,
+        "error": null,
+        "usage": {
+          "output_tokens": 53
+        },
+        "audio_sha256": "56bd612953c0bfda559034a9b7c3e08b06f12cb85806d3d1882a849e0041c39d",
+        "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09"
       }
     },
     "s_af38a8a8d0e991c4": {
@@ -14052,6 +14341,28 @@
         },
         "returned_model": "stepaudio-3-realtime",
         "http_status": 101
+      },
+      "MOSS-Audio-4B-Instruct": {
+        "sample_id": "s_af38a8a8d0e991c4",
+        "model": "MOSS-Audio-4B-Instruct",
+        "task": "emotion",
+        "started_at": "2026-11-28T04:16:58.176592+00:00",
+        "finished_at": "2026-11-28T04:17:05.189750+00:00",
+        "latency_seconds": 7.0131,
+        "raw_text": "{\"emotion\": \"neutral\", \"evidence\": \"整体语调平稳，无明显音高或音量变化，未表现出情绪波动的声学特征。\", \"confidence\": 0.8}",
+        "parsed": {
+          "emotion": "neutral",
+          "evidence": "整体语调平稳，无明显音高或音量变化，未表现出情绪波动的声学特征。",
+          "confidence": 0.8
+        },
+        "json_valid": true,
+        "schema_valid": true,
+        "error": null,
+        "usage": {
+          "output_tokens": 44
+        },
+        "audio_sha256": "250660d97c217172e43f890faf6279863c6d0dcd8bef75a2593ea3685b1926de",
+        "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09"
       }
     },
     "s_b71485d5dd3ea533": {
@@ -14160,6 +14471,28 @@
         },
         "returned_model": "stepaudio-3-realtime",
         "http_status": 101
+      },
+      "MOSS-Audio-4B-Instruct": {
+        "sample_id": "s_b71485d5dd3ea533",
+        "model": "MOSS-Audio-4B-Instruct",
+        "task": "emotion",
+        "started_at": "2026-11-28T04:17:05.212756+00:00",
+        "finished_at": "2026-11-28T04:17:13.201794+00:00",
+        "latency_seconds": 7.989,
+        "raw_text": "{\"emotion\": \"neutral\", \"evidence\": \"整体语调平稳，无明显音高或音量波动，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足\", \"confidence\": 0.6}",
+        "parsed": {
+          "emotion": "neutral",
+          "evidence": "整体语调平稳，无明显音高或音量波动，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足",
+          "confidence": 0.6
+        },
+        "json_valid": true,
+        "schema_valid": true,
+        "error": null,
+        "usage": {
+          "output_tokens": 53
+        },
+        "audio_sha256": "0c7687261f5d76b6c33348dc257fef43eb38a8227d2ae58761e3da9d5b0ba96d",
+        "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09"
       }
     },
     "s_dd6d1f656c5bee23": {
@@ -14268,6 +14601,28 @@
         },
         "returned_model": "stepaudio-3-realtime",
         "http_status": 101
+      },
+      "MOSS-Audio-4B-Instruct": {
+        "sample_id": "s_dd6d1f656c5bee23",
+        "model": "MOSS-Audio-4B-Instruct",
+        "task": "emotion",
+        "started_at": "2026-11-28T04:17:13.214356+00:00",
+        "finished_at": "2026-11-28T04:17:21.266379+00:00",
+        "latency_seconds": 8.052,
+        "raw_text": "{\"emotion\": \"neutral\", \"evidence\": \"整体语调平稳，无明显音高或音量波动，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足\", \"confidence\": 0.6}",
+        "parsed": {
+          "emotion": "neutral",
+          "evidence": "整体语调平稳，无明显音高或音量波动，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足",
+          "confidence": 0.6
+        },
+        "json_valid": true,
+        "schema_valid": true,
+        "error": null,
+        "usage": {
+          "output_tokens": 53
+        },
+        "audio_sha256": "e2f648caeae5e975201f1335339adf53cf211f828814f35625bc5e7faa0f4ae0",
+        "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09"
       }
     },
     "s_165b0b8f6971db33": {
@@ -14376,6 +14731,28 @@
         },
         "returned_model": "stepaudio-3-realtime",
         "http_status": 101
+      },
+      "MOSS-Audio-4B-Instruct": {
+        "sample_id": "s_165b0b8f6971db33",
+        "model": "MOSS-Audio-4B-Instruct",
+        "task": "emotion",
+        "started_at": "2026-11-28T04:17:21.293047+00:00",
+        "finished_at": "2026-11-28T04:17:29.323549+00:00",
+        "latency_seconds": 8.0305,
+        "raw_text": "{\"emotion\": \"neutral\", \"evidence\": \"整体语调平稳，无明显音高或音量变化，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足\", \"confidence\": 0.6}",
+        "parsed": {
+          "emotion": "neutral",
+          "evidence": "整体语调平稳，无明显音高或音量变化，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足",
+          "confidence": 0.6
+        },
+        "json_valid": true,
+        "schema_valid": true,
+        "error": null,
+        "usage": {
+          "output_tokens": 53
+        },
+        "audio_sha256": "162a5e4de0397acba830c7530382a76212d74a875180a8e7e0d793989c9537b7",
+        "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09"
       }
     },
     "s_b35847f80eaf0782": {
@@ -14484,6 +14861,28 @@
         },
         "returned_model": "stepaudio-3-realtime",
         "http_status": 101
+      },
+      "MOSS-Audio-4B-Instruct": {
+        "sample_id": "s_b35847f80eaf0782",
+        "model": "MOSS-Audio-4B-Instruct",
+        "task": "emotion",
+        "started_at": "2026-11-28T04:17:29.336362+00:00",
+        "finished_at": "2026-11-28T04:17:35.994824+00:00",
+        "latency_seconds": 6.6584,
+        "raw_text": "{\"emotion\": \"anger\", \"evidence\": \"音高突然升高，音量显著增强，语速加快，表现出明显的激动和对抗性语气\", \"confidence\": 0.9}",
+        "parsed": {
+          "emotion": "anger",
+          "evidence": "音高突然升高，音量显著增强，语速加快，表现出明显的激动和对抗性语气",
+          "confidence": 0.9
+        },
+        "json_valid": true,
+        "schema_valid": true,
+        "error": null,
+        "usage": {
+          "output_tokens": 42
+        },
+        "audio_sha256": "e6b5ce725e4d7f9b172ffe4781ff1ca3e5eb50b5b27aeef716ed67ca67b0e240",
+        "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09"
       }
     },
     "s_14a3d3a7729a851d": {
@@ -14592,6 +14991,28 @@
         },
         "returned_model": "stepaudio-3-realtime",
         "http_status": 101
+      },
+      "MOSS-Audio-4B-Instruct": {
+        "sample_id": "s_14a3d3a7729a851d",
+        "model": "MOSS-Audio-4B-Instruct",
+        "task": "emotion",
+        "started_at": "2026-11-28T04:17:36.008558+00:00",
+        "finished_at": "2026-11-28T04:17:44.224461+00:00",
+        "latency_seconds": 8.2159,
+        "raw_text": "{\"emotion\": \"neutral\", \"evidence\": \"整体语调平稳，无明显音高或音量变化，未表现出愤怒、恐惧、喜悦或悲伤等情绪特征，可辨识声学线索不足\", \"confidence\": 0.3}",
+        "parsed": {
+          "emotion": "neutral",
+          "evidence": "整体语调平稳，无明显音高或音量变化，未表现出愤怒、恐惧、喜悦或悲伤等情绪特征，可辨识声学线索不足",
+          "confidence": 0.3
+        },
+        "json_valid": true,
+        "schema_valid": true,
+        "error": null,
+        "usage": {
+          "output_tokens": 55
+        },
+        "audio_sha256": "025d6be84efa33b118ce12d4f28e47100b052b5eccd79a201576df4e2e8e570e",
+        "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09"
       }
     },
     "s_2a94e9ec2d9bcb0f": {
@@ -14700,6 +15121,28 @@
         },
         "returned_model": "stepaudio-3-realtime",
         "http_status": 101
+      },
+      "MOSS-Audio-4B-Instruct": {
+        "sample_id": "s_2a94e9ec2d9bcb0f",
+        "model": "MOSS-Audio-4B-Instruct",
+        "task": "emotion",
+        "started_at": "2026-11-28T04:17:44.238129+00:00",
+        "finished_at": "2026-11-28T04:17:51.449394+00:00",
+        "latency_seconds": 7.2112,
+        "raw_text": "{\"emotion\": \"sad\", \"evidence\": \"音高偏低且带有轻微颤抖，语速缓慢，整体语气低沉，符合悲伤情绪的声学特征。\", \"confidence\": 0.8}",
+        "parsed": {
+          "emotion": "sad",
+          "evidence": "音高偏低且带有轻微颤抖，语速缓慢，整体语气低沉，符合悲伤情绪的声学特征。",
+          "confidence": 0.8
+        },
+        "json_valid": true,
+        "schema_valid": true,
+        "error": null,
+        "usage": {
+          "output_tokens": 46
+        },
+        "audio_sha256": "0fcc6603d1fa85fae6fd6fb45ae18c4b1d6a19110c9aa468cc45c42d849b1fa5",
+        "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09"
       }
     },
     "s_48e37ec95db9d44e": {
@@ -14808,6 +15251,28 @@
         },
         "returned_model": "stepaudio-3-realtime",
         "http_status": 101
+      },
+      "MOSS-Audio-4B-Instruct": {
+        "sample_id": "s_48e37ec95db9d44e",
+        "model": "MOSS-Audio-4B-Instruct",
+        "task": "emotion",
+        "started_at": "2026-11-28T04:17:51.462622+00:00",
+        "finished_at": "2026-11-28T04:17:58.458891+00:00",
+        "latency_seconds": 6.9962,
+        "raw_text": "{\"emotion\": \"neutral\", \"evidence\": \"整体语调平稳，无明显音高或音量变化，未表现出情绪波动的声学特征。\", \"confidence\": 0.8}",
+        "parsed": {
+          "emotion": "neutral",
+          "evidence": "整体语调平稳，无明显音高或音量变化，未表现出情绪波动的声学特征。",
+          "confidence": 0.8
+        },
+        "json_valid": true,
+        "schema_valid": true,
+        "error": null,
+        "usage": {
+          "output_tokens": 44
+        },
+        "audio_sha256": "0b7db151ab8d9548a9877e54db830dde1e6126f3a6d04005900486717edf1dfa",
+        "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09"
       }
     },
     "s_ddc3e88b43b4b4ad": {
@@ -14916,6 +15381,28 @@
         },
         "returned_model": "stepaudio-3-realtime",
         "http_status": 101
+      },
+      "MOSS-Audio-4B-Instruct": {
+        "sample_id": "s_ddc3e88b43b4b4ad",
+        "model": "MOSS-Audio-4B-Instruct",
+        "task": "emotion",
+        "started_at": "2026-11-28T04:17:58.472445+00:00",
+        "finished_at": "2026-11-28T04:18:06.581590+00:00",
+        "latency_seconds": 8.1091,
+        "raw_text": "{\"emotion\": \"neutral\", \"evidence\": \"整体语调平稳，无明显音高或音量变化，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足\", \"confidence\": 0.3}",
+        "parsed": {
+          "emotion": "neutral",
+          "evidence": "整体语调平稳，无明显音高或音量变化，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足",
+          "confidence": 0.3
+        },
+        "json_valid": true,
+        "schema_valid": true,
+        "error": null,
+        "usage": {
+          "output_tokens": 53
+        },
+        "audio_sha256": "974c924de3b8249fcfeed5489be2df6e59519f8cc87005c6d82685691105f15d",
+        "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09"
       }
     },
     "s_7c6d80d59a465732": {
@@ -15024,6 +15511,28 @@
         },
         "returned_model": "stepaudio-3-realtime",
         "http_status": 101
+      },
+      "MOSS-Audio-4B-Instruct": {
+        "sample_id": "s_7c6d80d59a465732",
+        "model": "MOSS-Audio-4B-Instruct",
+        "task": "emotion",
+        "started_at": "2026-11-28T04:18:06.593023+00:00",
+        "finished_at": "2026-11-28T04:18:14.659427+00:00",
+        "latency_seconds": 8.0664,
+        "raw_text": "{\"emotion\": \"neutral\", \"evidence\": \"整体语调平稳，无明显音高或音量波动，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足\", \"confidence\": 0.6}",
+        "parsed": {
+          "emotion": "neutral",
+          "evidence": "整体语调平稳，无明显音高或音量波动，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足",
+          "confidence": 0.6
+        },
+        "json_valid": true,
+        "schema_valid": true,
+        "error": null,
+        "usage": {
+          "output_tokens": 53
+        },
+        "audio_sha256": "435908f86388073d463a25f6dd20f62cdac0c2bec374048005c5cbbb1b7248a1",
+        "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09"
       }
     },
     "s_e68f18dc06cc221d": {
@@ -15132,6 +15641,28 @@
         },
         "returned_model": "stepaudio-3-realtime",
         "http_status": 101
+      },
+      "MOSS-Audio-4B-Instruct": {
+        "sample_id": "s_e68f18dc06cc221d",
+        "model": "MOSS-Audio-4B-Instruct",
+        "task": "emotion",
+        "started_at": "2026-11-28T04:18:14.686209+00:00",
+        "finished_at": "2026-11-28T04:18:22.807012+00:00",
+        "latency_seconds": 8.1207,
+        "raw_text": "{\"emotion\": \"neutral\", \"evidence\": \"整体语调平稳，无明显音高或音量变化，未表现出愤怒、悲伤或兴奋等情绪特征，仅有一句中性陈述。\", \"confidence\": 0.8}",
+        "parsed": {
+          "emotion": "neutral",
+          "evidence": "整体语调平稳，无明显音高或音量变化，未表现出愤怒、悲伤或兴奋等情绪特征，仅有一句中性陈述。",
+          "confidence": 0.8
+        },
+        "json_valid": true,
+        "schema_valid": true,
+        "error": null,
+        "usage": {
+          "output_tokens": 53
+        },
+        "audio_sha256": "ba6959d75d72e11eeec18942bd01e54f493912de9b71f7e24f1ee2b418894345",
+        "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09"
       }
     },
     "s_161191bb5fcdaeb8": {
@@ -15240,6 +15771,28 @@
         },
         "returned_model": "stepaudio-3-realtime",
         "http_status": 101
+      },
+      "MOSS-Audio-4B-Instruct": {
+        "sample_id": "s_161191bb5fcdaeb8",
+        "model": "MOSS-Audio-4B-Instruct",
+        "task": "emotion",
+        "started_at": "2026-11-28T04:18:22.820111+00:00",
+        "finished_at": "2026-11-28T04:18:29.704674+00:00",
+        "latency_seconds": 6.8845,
+        "raw_text": "{\"emotion\": \"neutral\", \"evidence\": \"整体语调平稳，无明显音高或音量变化，未表现出情绪波动的声学特征。\", \"confidence\": 0.8}",
+        "parsed": {
+          "emotion": "neutral",
+          "evidence": "整体语调平稳，无明显音高或音量变化，未表现出情绪波动的声学特征。",
+          "confidence": 0.8
+        },
+        "json_valid": true,
+        "schema_valid": true,
+        "error": null,
+        "usage": {
+          "output_tokens": 44
+        },
+        "audio_sha256": "751c190eb077079243e3d6314150facbd10788bb2ca6fcec13581da524559969",
+        "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09"
       }
     },
     "s_0f1af3f72556e68a": {
@@ -15348,6 +15901,28 @@
         },
         "returned_model": "stepaudio-3-realtime",
         "http_status": 101
+      },
+      "MOSS-Audio-4B-Instruct": {
+        "sample_id": "s_0f1af3f72556e68a",
+        "model": "MOSS-Audio-4B-Instruct",
+        "task": "emotion",
+        "started_at": "2026-11-28T04:18:29.718743+00:00",
+        "finished_at": "2026-11-28T04:18:36.043208+00:00",
+        "latency_seconds": 6.3244,
+        "raw_text": "{\"emotion\": \"anger\", \"evidence\": \"音高突然升高，音量显著增强，语速加快，表现出明显的愤怒情绪\", \"confidence\": 0.9}",
+        "parsed": {
+          "emotion": "anger",
+          "evidence": "音高突然升高，音量显著增强，语速加快，表现出明显的愤怒情绪",
+          "confidence": 0.9
+        },
+        "json_valid": true,
+        "schema_valid": true,
+        "error": null,
+        "usage": {
+          "output_tokens": 39
+        },
+        "audio_sha256": "20b7f2d2d2ad4772b6e651f92ff1b3390e6905884b1ed87aa3f51bd038071890",
+        "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09"
       }
     },
     "s_71bacbae846e10ae": {
@@ -15456,6 +16031,28 @@
         },
         "returned_model": "stepaudio-3-realtime",
         "http_status": 101
+      },
+      "MOSS-Audio-4B-Instruct": {
+        "sample_id": "s_71bacbae846e10ae",
+        "model": "MOSS-Audio-4B-Instruct",
+        "task": "emotion",
+        "started_at": "2026-11-28T04:18:36.054858+00:00",
+        "finished_at": "2026-11-28T04:18:44.138589+00:00",
+        "latency_seconds": 8.0837,
+        "raw_text": "{\"emotion\": \"neutral\", \"evidence\": \"整体语调平稳，无明显音高或音量变化，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足\", \"confidence\": 0.6}",
+        "parsed": {
+          "emotion": "neutral",
+          "evidence": "整体语调平稳，无明显音高或音量变化，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足",
+          "confidence": 0.6
+        },
+        "json_valid": true,
+        "schema_valid": true,
+        "error": null,
+        "usage": {
+          "output_tokens": 53
+        },
+        "audio_sha256": "c2d76343e3f7969a6d8e722e03f5e027d1be7e152a5f589cb76f9d188ed9ce1c",
+        "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09"
       }
     },
     "s_c2ad05e81da672b9": {
@@ -15564,6 +16161,28 @@
         },
         "returned_model": "stepaudio-3-realtime",
         "http_status": 101
+      },
+      "MOSS-Audio-4B-Instruct": {
+        "sample_id": "s_c2ad05e81da672b9",
+        "model": "MOSS-Audio-4B-Instruct",
+        "task": "emotion",
+        "started_at": "2026-11-28T04:18:44.152402+00:00",
+        "finished_at": "2026-11-28T04:18:52.225784+00:00",
+        "latency_seconds": 8.0733,
+        "raw_text": "{\"emotion\": \"neutral\", \"evidence\": \"整体语调平稳，无明显音高或音量变化，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足\", \"confidence\": 0.6}",
+        "parsed": {
+          "emotion": "neutral",
+          "evidence": "整体语调平稳，无明显音高或音量变化，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足",
+          "confidence": 0.6
+        },
+        "json_valid": true,
+        "schema_valid": true,
+        "error": null,
+        "usage": {
+          "output_tokens": 53
+        },
+        "audio_sha256": "4abf65cc8c0e1ce664b2a1e635d3e8c2bf4a1df467cc5dbea07c60238cea31b1",
+        "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09"
       }
     },
     "s_649bd0d714bdc778": {
@@ -15672,6 +16291,28 @@
         },
         "returned_model": "stepaudio-3-realtime",
         "http_status": 101
+      },
+      "MOSS-Audio-4B-Instruct": {
+        "sample_id": "s_649bd0d714bdc778",
+        "model": "MOSS-Audio-4B-Instruct",
+        "task": "emotion",
+        "started_at": "2026-11-28T04:18:52.237905+00:00",
+        "finished_at": "2026-11-28T04:19:00.421406+00:00",
+        "latency_seconds": 8.1834,
+        "raw_text": "{\"emotion\": \"neutral\", \"evidence\": \"整体语调平稳，无明显音高或音量变化，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足\", \"confidence\": 0.6}",
+        "parsed": {
+          "emotion": "neutral",
+          "evidence": "整体语调平稳，无明显音高或音量变化，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足",
+          "confidence": 0.6
+        },
+        "json_valid": true,
+        "schema_valid": true,
+        "error": null,
+        "usage": {
+          "output_tokens": 53
+        },
+        "audio_sha256": "306346567fd0390556f711f63071410936ec29dd1717722c9a88d8d1ff77be59",
+        "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09"
       }
     },
     "s_fe312602279719b1": {
@@ -15780,6 +16421,28 @@
         },
         "returned_model": "stepaudio-3-realtime",
         "http_status": 101
+      },
+      "MOSS-Audio-4B-Instruct": {
+        "sample_id": "s_fe312602279719b1",
+        "model": "MOSS-Audio-4B-Instruct",
+        "task": "emotion",
+        "started_at": "2026-11-28T04:19:00.435170+00:00",
+        "finished_at": "2026-11-28T04:19:08.496080+00:00",
+        "latency_seconds": 8.0609,
+        "raw_text": "{\"emotion\": \"neutral\", \"evidence\": \"整体语调平稳，无明显音高或音量变化，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足\", \"confidence\": 0.6}",
+        "parsed": {
+          "emotion": "neutral",
+          "evidence": "整体语调平稳，无明显音高或音量变化，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足",
+          "confidence": 0.6
+        },
+        "json_valid": true,
+        "schema_valid": true,
+        "error": null,
+        "usage": {
+          "output_tokens": 53
+        },
+        "audio_sha256": "6ce28803cd40599fab9e700ea78a979f192d49ba277f391715f5afff6395dbcc",
+        "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09"
       }
     },
     "s_4ee40f8024782942": {
@@ -15888,6 +16551,28 @@
         },
         "returned_model": "stepaudio-3-realtime",
         "http_status": 101
+      },
+      "MOSS-Audio-4B-Instruct": {
+        "sample_id": "s_4ee40f8024782942",
+        "model": "MOSS-Audio-4B-Instruct",
+        "task": "emotion",
+        "started_at": "2026-11-28T04:19:08.509975+00:00",
+        "finished_at": "2026-11-28T04:19:16.841613+00:00",
+        "latency_seconds": 8.3316,
+        "raw_text": "{\"emotion\": \"neutral\", \"evidence\": \"整体语调平稳，无明显音高或音量波动，未表现出愤怒、恐惧、喜悦或悲伤等情绪特征，可辨识声学线索不足\", \"confidence\": 0.3}",
+        "parsed": {
+          "emotion": "neutral",
+          "evidence": "整体语调平稳，无明显音高或音量波动，未表现出愤怒、恐惧、喜悦或悲伤等情绪特征，可辨识声学线索不足",
+          "confidence": 0.3
+        },
+        "json_valid": true,
+        "schema_valid": true,
+        "error": null,
+        "usage": {
+          "output_tokens": 55
+        },
+        "audio_sha256": "d749588cc6aa51d53f3d061aaae81bf2f3422fd404bd6528fb53cbd8bf3b308b",
+        "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09"
       }
     },
     "s_96763afb9a18aee7": {
@@ -15996,6 +16681,28 @@
         },
         "returned_model": "stepaudio-3-realtime",
         "http_status": 101
+      },
+      "MOSS-Audio-4B-Instruct": {
+        "sample_id": "s_96763afb9a18aee7",
+        "model": "MOSS-Audio-4B-Instruct",
+        "task": "emotion",
+        "started_at": "2026-11-28T04:19:16.853164+00:00",
+        "finished_at": "2026-11-28T04:19:25.017474+00:00",
+        "latency_seconds": 8.1643,
+        "raw_text": "{\"emotion\": \"neutral\", \"evidence\": \"整体语调平稳，无明显音高或音量变化，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足\", \"confidence\": 0.3}",
+        "parsed": {
+          "emotion": "neutral",
+          "evidence": "整体语调平稳，无明显音高或音量变化，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足",
+          "confidence": 0.3
+        },
+        "json_valid": true,
+        "schema_valid": true,
+        "error": null,
+        "usage": {
+          "output_tokens": 53
+        },
+        "audio_sha256": "1959a5f19b08322fec8baa95ef44da5de783ac41bfa57bb1fc73d3bc6acc8502",
+        "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09"
       }
     },
     "s_4f1e1810806b11d7": {
@@ -16104,6 +16811,28 @@
         },
         "returned_model": "stepaudio-3-realtime",
         "http_status": 101
+      },
+      "MOSS-Audio-4B-Instruct": {
+        "sample_id": "s_4f1e1810806b11d7",
+        "model": "MOSS-Audio-4B-Instruct",
+        "task": "emotion",
+        "started_at": "2026-11-28T04:19:25.028771+00:00",
+        "finished_at": "2026-11-28T04:19:33.178436+00:00",
+        "latency_seconds": 8.1496,
+        "raw_text": "{\"emotion\": \"neutral\", \"evidence\": \"整体语调平稳，无明显音高或音量波动，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足\", \"confidence\": 0.6}",
+        "parsed": {
+          "emotion": "neutral",
+          "evidence": "整体语调平稳，无明显音高或音量波动，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足",
+          "confidence": 0.6
+        },
+        "json_valid": true,
+        "schema_valid": true,
+        "error": null,
+        "usage": {
+          "output_tokens": 53
+        },
+        "audio_sha256": "bc7df39cf667b9cfb5639ab1b1a0923c3d2d99d00581699e75e4ad1ad90095a6",
+        "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09"
       }
     },
     "s_d304f2fd2fdf7611": {
@@ -16212,6 +16941,28 @@
         },
         "returned_model": "stepaudio-3-realtime",
         "http_status": 101
+      },
+      "MOSS-Audio-4B-Instruct": {
+        "sample_id": "s_d304f2fd2fdf7611",
+        "model": "MOSS-Audio-4B-Instruct",
+        "task": "emotion",
+        "started_at": "2026-11-28T04:19:33.191470+00:00",
+        "finished_at": "2026-11-28T04:19:41.415460+00:00",
+        "latency_seconds": 8.2239,
+        "raw_text": "{\"emotion\": \"neutral\", \"evidence\": \"整体语调平稳，无明显音高或音量波动，未呈现愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足\", \"confidence\": 0.6}",
+        "parsed": {
+          "emotion": "neutral",
+          "evidence": "整体语调平稳，无明显音高或音量波动，未呈现愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足",
+          "confidence": 0.6
+        },
+        "json_valid": true,
+        "schema_valid": true,
+        "error": null,
+        "usage": {
+          "output_tokens": 53
+        },
+        "audio_sha256": "e1d8d599f25dfd83e559fa654d9a0f6228cd76a01ba3f8856b1607dc4c01e09f",
+        "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09"
       }
     },
     "s_b13c5cc61224590d": {
@@ -16320,6 +17071,28 @@
         },
         "returned_model": "stepaudio-3-realtime",
         "http_status": 101
+      },
+      "MOSS-Audio-4B-Instruct": {
+        "sample_id": "s_b13c5cc61224590d",
+        "model": "MOSS-Audio-4B-Instruct",
+        "task": "emotion",
+        "started_at": "2026-11-28T04:19:41.428618+00:00",
+        "finished_at": "2026-11-28T04:19:49.728934+00:00",
+        "latency_seconds": 8.3003,
+        "raw_text": "{\"emotion\": \"neutral\", \"evidence\": \"整体语调平稳，无明显音高或音量变化，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足\", \"confidence\": 0.6}",
+        "parsed": {
+          "emotion": "neutral",
+          "evidence": "整体语调平稳，无明显音高或音量变化，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足",
+          "confidence": 0.6
+        },
+        "json_valid": true,
+        "schema_valid": true,
+        "error": null,
+        "usage": {
+          "output_tokens": 53
+        },
+        "audio_sha256": "72380836d83901a99ca8dc265ea66601439e26a26f148c9d78e2f2ceb72b447f",
+        "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09"
       }
     },
     "s_0d05c93f383bb4ca": {
@@ -16428,6 +17201,28 @@
         },
         "returned_model": "stepaudio-3-realtime",
         "http_status": 101
+      },
+      "MOSS-Audio-4B-Instruct": {
+        "sample_id": "s_0d05c93f383bb4ca",
+        "model": "MOSS-Audio-4B-Instruct",
+        "task": "emotion",
+        "started_at": "2026-11-28T04:19:49.742869+00:00",
+        "finished_at": "2026-11-28T04:19:58.023111+00:00",
+        "latency_seconds": 8.2802,
+        "raw_text": "{\"emotion\": \"neutral\", \"evidence\": \"整体语调平稳，无明显音高或音量波动，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足\", \"confidence\": 0.6}",
+        "parsed": {
+          "emotion": "neutral",
+          "evidence": "整体语调平稳，无明显音高或音量波动，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足",
+          "confidence": 0.6
+        },
+        "json_valid": true,
+        "schema_valid": true,
+        "error": null,
+        "usage": {
+          "output_tokens": 53
+        },
+        "audio_sha256": "8816566d27baabe31cd8c0b145b2c917b7f6ebcd2f5a07301b65e586e5ee9efb",
+        "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09"
       }
     },
     "s_77810867e807f23e": {
@@ -16536,6 +17331,28 @@
         },
         "returned_model": "stepaudio-3-realtime",
         "http_status": 101
+      },
+      "MOSS-Audio-4B-Instruct": {
+        "sample_id": "s_77810867e807f23e",
+        "model": "MOSS-Audio-4B-Instruct",
+        "task": "emotion",
+        "started_at": "2026-11-28T04:19:58.037725+00:00",
+        "finished_at": "2026-11-28T04:20:06.237274+00:00",
+        "latency_seconds": 8.1995,
+        "raw_text": "{\"emotion\": \"neutral\", \"evidence\": \"整体语调平稳，无明显音高或音量波动，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足\", \"confidence\": 0.6}",
+        "parsed": {
+          "emotion": "neutral",
+          "evidence": "整体语调平稳，无明显音高或音量波动，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足",
+          "confidence": 0.6
+        },
+        "json_valid": true,
+        "schema_valid": true,
+        "error": null,
+        "usage": {
+          "output_tokens": 53
+        },
+        "audio_sha256": "89e20154947a4e0fe931fa946ef98f4e33fedf9e59389e5d8487f775fe63fcc8",
+        "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09"
       }
     },
     "s_97a76ecc34d5746f": {
@@ -16644,6 +17461,28 @@
         },
         "returned_model": "stepaudio-3-realtime",
         "http_status": 101
+      },
+      "MOSS-Audio-4B-Instruct": {
+        "sample_id": "s_97a76ecc34d5746f",
+        "model": "MOSS-Audio-4B-Instruct",
+        "task": "emotion",
+        "started_at": "2026-11-28T04:20:06.251438+00:00",
+        "finished_at": "2026-11-28T04:20:14.329106+00:00",
+        "latency_seconds": 8.0776,
+        "raw_text": "{\"emotion\": \"neutral\", \"evidence\": \"整体语调平稳，无明显音高或音量变化，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足\", \"confidence\": 0.6}",
+        "parsed": {
+          "emotion": "neutral",
+          "evidence": "整体语调平稳，无明显音高或音量变化，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足",
+          "confidence": 0.6
+        },
+        "json_valid": true,
+        "schema_valid": true,
+        "error": null,
+        "usage": {
+          "output_tokens": 53
+        },
+        "audio_sha256": "2115abc789f66561c5372330bfa1ab0137d3da141eb5f9d841525a54e96dd142",
+        "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09"
       }
     },
     "s_1fe0475338ce6819": {
@@ -16752,6 +17591,28 @@
         },
         "returned_model": "stepaudio-3-realtime",
         "http_status": 101
+      },
+      "MOSS-Audio-4B-Instruct": {
+        "sample_id": "s_1fe0475338ce6819",
+        "model": "MOSS-Audio-4B-Instruct",
+        "task": "emotion",
+        "started_at": "2026-11-28T04:20:14.352559+00:00",
+        "finished_at": "2026-11-28T04:20:22.402454+00:00",
+        "latency_seconds": 8.0498,
+        "raw_text": "{\"emotion\": \"neutral\", \"evidence\": \"整体语调平稳，无明显音高或音量变化，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足\", \"confidence\": 0.3}",
+        "parsed": {
+          "emotion": "neutral",
+          "evidence": "整体语调平稳，无明显音高或音量变化，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足",
+          "confidence": 0.3
+        },
+        "json_valid": true,
+        "schema_valid": true,
+        "error": null,
+        "usage": {
+          "output_tokens": 53
+        },
+        "audio_sha256": "68c1c4795baa03ee2d6bc7dc147143cec03467a9036ea3484ad7814ed04f6395",
+        "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09"
       }
     },
     "s_754ea9e01d1e4320": {
@@ -16860,6 +17721,28 @@
         },
         "returned_model": "stepaudio-3-realtime",
         "http_status": 101
+      },
+      "MOSS-Audio-4B-Instruct": {
+        "sample_id": "s_754ea9e01d1e4320",
+        "model": "MOSS-Audio-4B-Instruct",
+        "task": "emotion",
+        "started_at": "2026-11-28T04:20:22.416370+00:00",
+        "finished_at": "2026-11-28T04:20:30.601872+00:00",
+        "latency_seconds": 8.1854,
+        "raw_text": "{\"emotion\": \"neutral\", \"evidence\": \"整体语调平稳，无明显音高或音量变化，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足\", \"confidence\": 0.6}",
+        "parsed": {
+          "emotion": "neutral",
+          "evidence": "整体语调平稳，无明显音高或音量变化，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足",
+          "confidence": 0.6
+        },
+        "json_valid": true,
+        "schema_valid": true,
+        "error": null,
+        "usage": {
+          "output_tokens": 53
+        },
+        "audio_sha256": "6d72e36fc11aea35d65df26843a47c52a0a65761e94ef52c73250806bb83fb15",
+        "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09"
       }
     },
     "s_ac2c0533683bfe6b": {
@@ -16968,6 +17851,28 @@
         },
         "returned_model": "stepaudio-3-realtime",
         "http_status": 101
+      },
+      "MOSS-Audio-4B-Instruct": {
+        "sample_id": "s_ac2c0533683bfe6b",
+        "model": "MOSS-Audio-4B-Instruct",
+        "task": "emotion",
+        "started_at": "2026-11-28T04:20:30.624053+00:00",
+        "finished_at": "2026-11-28T04:20:39.405086+00:00",
+        "latency_seconds": 8.781,
+        "raw_text": "{\"emotion\": \"sad\", \"evidence\": \"声音低沉、缓慢，带有轻微颤抖和气声，表现出一种压抑的悲伤情绪\", \"confidence\": 0.8}",
+        "parsed": {
+          "emotion": "sad",
+          "evidence": "声音低沉、缓慢，带有轻微颤抖和气声，表现出一种压抑的悲伤情绪",
+          "confidence": 0.8
+        },
+        "json_valid": true,
+        "schema_valid": true,
+        "error": null,
+        "usage": {
+          "output_tokens": 40
+        },
+        "audio_sha256": "e940630024f5852c8639278664701141165b24f2100d8aefc76a085483b31a69",
+        "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09"
       }
     },
     "s_fd3917bf8b4300fe": {
@@ -17076,6 +17981,28 @@
         },
         "returned_model": "stepaudio-3-realtime",
         "http_status": 101
+      },
+      "MOSS-Audio-4B-Instruct": {
+        "sample_id": "s_fd3917bf8b4300fe",
+        "model": "MOSS-Audio-4B-Instruct",
+        "task": "emotion",
+        "started_at": "2026-11-28T04:20:39.426956+00:00",
+        "finished_at": "2026-11-28T04:20:48.298628+00:00",
+        "latency_seconds": 8.8716,
+        "raw_text": "{\"emotion\": \"neutral\", \"evidence\": \"整体语调平稳，无明显音高或音量变化，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足\", \"confidence\": 0.6}",
+        "parsed": {
+          "emotion": "neutral",
+          "evidence": "整体语调平稳，无明显音高或音量变化，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足",
+          "confidence": 0.6
+        },
+        "json_valid": true,
+        "schema_valid": true,
+        "error": null,
+        "usage": {
+          "output_tokens": 53
+        },
+        "audio_sha256": "eed457c11d444c4c224bd9a702b380f7de1e2b626af98b655b07931922ae9192",
+        "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09"
       }
     },
     "s_f618805540c059c6": {
@@ -17184,6 +18111,28 @@
         },
         "returned_model": "stepaudio-3-realtime",
         "http_status": 101
+      },
+      "MOSS-Audio-4B-Instruct": {
+        "sample_id": "s_f618805540c059c6",
+        "model": "MOSS-Audio-4B-Instruct",
+        "task": "emotion",
+        "started_at": "2026-11-28T04:20:48.309851+00:00",
+        "finished_at": "2026-11-28T04:20:54.176142+00:00",
+        "latency_seconds": 5.8663,
+        "raw_text": "{\"emotion\": \"sad\", \"evidence\": \"语调低沉、缓慢，带有轻微颤抖，表现出悲伤的情绪\", \"confidence\": 0.8}",
+        "parsed": {
+          "emotion": "sad",
+          "evidence": "语调低沉、缓慢，带有轻微颤抖，表现出悲伤的情绪",
+          "confidence": 0.8
+        },
+        "json_valid": true,
+        "schema_valid": true,
+        "error": null,
+        "usage": {
+          "output_tokens": 35
+        },
+        "audio_sha256": "5a8c74470cdc717b26dd81cbf05aa5a454c32068c950ef344f51202bdcdcd76b",
+        "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09"
       }
     },
     "s_29c68cba45235431": {
@@ -17292,6 +18241,28 @@
         },
         "returned_model": "stepaudio-3-realtime",
         "http_status": 101
+      },
+      "MOSS-Audio-4B-Instruct": {
+        "sample_id": "s_29c68cba45235431",
+        "model": "MOSS-Audio-4B-Instruct",
+        "task": "emotion",
+        "started_at": "2026-11-28T04:20:54.187777+00:00",
+        "finished_at": "2026-11-28T04:21:02.226795+00:00",
+        "latency_seconds": 8.039,
+        "raw_text": "{\"emotion\": \"neutral\", \"evidence\": \"整体语调平稳，无明显音高或音量变化，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足\", \"confidence\": 0.6}",
+        "parsed": {
+          "emotion": "neutral",
+          "evidence": "整体语调平稳，无明显音高或音量变化，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足",
+          "confidence": 0.6
+        },
+        "json_valid": true,
+        "schema_valid": true,
+        "error": null,
+        "usage": {
+          "output_tokens": 53
+        },
+        "audio_sha256": "ed3871f48b6083e688f103ce3f95465f7dcd171bfbc59d203175ed2b03620bd8",
+        "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09"
       }
     },
     "s_c09de8ff4673c39f": {
@@ -17400,6 +18371,28 @@
         },
         "returned_model": "stepaudio-3-realtime",
         "http_status": 101
+      },
+      "MOSS-Audio-4B-Instruct": {
+        "sample_id": "s_c09de8ff4673c39f",
+        "model": "MOSS-Audio-4B-Instruct",
+        "task": "emotion",
+        "started_at": "2026-11-28T04:21:02.239159+00:00",
+        "finished_at": "2026-11-28T04:21:10.251733+00:00",
+        "latency_seconds": 8.0125,
+        "raw_text": "{\"emotion\": \"neutral\", \"evidence\": \"整体语调平稳，无明显音高或音量变化，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足\", \"confidence\": 0.6}",
+        "parsed": {
+          "emotion": "neutral",
+          "evidence": "整体语调平稳，无明显音高或音量变化，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足",
+          "confidence": 0.6
+        },
+        "json_valid": true,
+        "schema_valid": true,
+        "error": null,
+        "usage": {
+          "output_tokens": 53
+        },
+        "audio_sha256": "32b47649192a66f34565e8d1522de25d8571c771a6a13d6060697044e5e630f1",
+        "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09"
       }
     },
     "s_059f7513bdf4516c": {
@@ -17508,6 +18501,28 @@
         },
         "returned_model": "stepaudio-3-realtime",
         "http_status": 101
+      },
+      "MOSS-Audio-4B-Instruct": {
+        "sample_id": "s_059f7513bdf4516c",
+        "model": "MOSS-Audio-4B-Instruct",
+        "task": "emotion",
+        "started_at": "2026-11-28T04:21:10.263194+00:00",
+        "finished_at": "2026-11-28T04:21:18.427767+00:00",
+        "latency_seconds": 8.1645,
+        "raw_text": "{\"emotion\": \"neutral\", \"evidence\": \"整体语调平稳，无明显音高或音量变化，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足\", \"confidence\": 0.6}",
+        "parsed": {
+          "emotion": "neutral",
+          "evidence": "整体语调平稳，无明显音高或音量变化，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足",
+          "confidence": 0.6
+        },
+        "json_valid": true,
+        "schema_valid": true,
+        "error": null,
+        "usage": {
+          "output_tokens": 53
+        },
+        "audio_sha256": "3d74e87dbb18102269a3d703e024d00f654604068dffef004dfd5d2bf86872bd",
+        "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09"
       }
     },
     "s_74f45635f8799f5c": {

@@ -1,5 +1,5 @@
 """Publish partial or complete paired results without treating inherited labels as truth."""
-import collections,csv,json,shutil
+import collections,csv,json,shutil,gzip
 from datetime import datetime,timezone
 from pathlib import Path
 from run_augmentation import EXP,ROOT,MODELS,CONDITIONS,atomic
@@ -32,8 +32,19 @@ def export():
     summary['captions']={'completed':len(captions),'valid':sum(r['schema_valid'] for r in captions.values()),'errors':dict(collections.Counter(r.get('error') or 'none' for r in captions.values() if not r['schema_valid']))}
     atomic(PUBLIC/'captions.json',captions)
     summary['completed_emotion']=sum(m['completed'] for mm in summary['models'].values() for m in mm.values())
+    summary['attempts']={}
+    for model in MODELS:
+        paths=list((EXP/'attempts'/model).rglob('*.json'));errors=collections.Counter();usage=collections.Counter();first_valid=0
+        for p in paths:
+            r=read(p)
+            if r.get('error'):errors['http_'+str(r['http_status']) if r.get('http_status') not in [None,200,101] else r['error'].split(':')[0]]+=1
+            if p.stem=='01' and r['schema_valid']:first_valid+=1
+            for k,v in (r.get('usage') or {}).items():
+                if type(v) in [int,float]:usage[k]+=v
+        summary['attempts'][model]={'recorded_requests':len(paths),'first_attempt_valid':first_valid,'error_counts':dict(errors),'usage':dict(usage),'note':'Qwen3.8 includes caption attempts; usage is not an invoiced monetary cost.'}
     moss=[read(ROOT/'evaluation/results/MOSS-Audio-4B-Instruct'/(s['sample_id']+'.json')) for s in rows]
     summary['moss']=compute(rows,moss)
+    summary['moss']['by_intensity']={i:compute([s for s in rows if s['intensity']==i],[r for s,r in zip(rows,moss) if s['intensity']==i]) for i in ['LO','MD','HI','XX']}
     atomic(PUBLIC/'moss.json',{s['sample_id']:compact(r) for s,r in zip(rows,moss) if r})
     atomic(PUBLIC/'summary.json',summary);atomic(EXP/'summary.json',summary)
     with (PUBLIC/'predictions.csv').open('w',newline='') as f:
@@ -45,6 +56,12 @@ def export():
     for name in ['prepare_augmentation.py','run_augmentation.py','run_evaluation.py','run_moss_evaluation.py','export_augmentation.py','export_evaluation.py']:
         shutil.copyfile(ROOT/'scripts'/name,code/name)
     if (ROOT/'evaluation/moss_protocol.json').exists():shutil.copyfile(ROOT/'evaluation/moss_protocol.json',PUBLIC/'moss_protocol.json')
+    (code/'README.txt').write_text('复现目录布局：将脚本放在项目 scripts/ 下；原始匿名512条WAV及manifest.json放在 evaluation/ 下；acoustic_schema.json也放在 evaluation/。将两个提示词按 acoustic.txt / emotion.txt 放在 evaluation/augmentation/prompts/。为脚本配置本机Rubber Band路径，安装numpy、soundfile、requests、websocket-client、scipy、jsonschema。api-key.txt 仅存放本机且不要提交，使用 qwen: 与 step: 两行提供密钥。先运行 prepare_augmentation.py，再同时运行 run_augmentation.py --mode emotion 和 --mode caption。MOSS 使用独立环境、官方固定源码与本地权重，见 moss_protocol.json；通过 run_moss_evaluation.py 运行。export_augmentation.py还依赖原评测的models/sampling/protocol等清单。导出的原始返回保留JSON格式错误，不能将自动提取或修补后的内容当成原始有效输出。\n')
+    if summary['completed_emotion']==10752 and len(captions)==512 and summary['moss']['completed']==512:
+        archives=PUBLIC/'raw_attempts';archives.mkdir(exist_ok=True)
+        for model in MODELS:
+            with gzip.open(archives/(model+'.jsonl.gz'),'wt',encoding='utf-8') as f:
+                for p in sorted((EXP/'attempts'/model).rglob('*.json')):f.write(json.dumps(read(p),ensure_ascii=False)+'\n')
     original=export_original()
     original['samples']=[{**s,'audio':'https://media.githubusercontent.com/media/CheyneyComputerScience/CREMA-D/master/AudioWAV/'+s['original_filename']} for s in original['samples']]
     original['review_note']='证据待人工核听；新 Qwen3.8 声学描述与变换结果见 experiment.html。'
@@ -62,6 +79,10 @@ def export():
             lines.append(f"  {c}: 完成{m['completed']}/512，有效{m['valid']}，继承标签一致率{rate:.2%}" if rate is not None else f'  {c}: 尚无结果')
             if flip is not None:lines.append(f"    相对控制组翻转{m['paired']['flips']}/{m['paired']['valid_pairs']} ({flip:.2%}); 转移{json.dumps(m['paired']['transitions'],ensure_ascii=False)}")
             if m['error_counts']:lines.append('    错误：'+json.dumps(m['error_counts'],ensure_ascii=False))
+    lines.extend(['','声学描述结构错误：'+json.dumps(summary['captions'],ensure_ascii=False),'',
+        '本地 MOSS：'+json.dumps({k:v for k,v in summary['moss'].items() if k in ['completed','valid','correct','accuracy_completed','macro_f1_completed','prediction_counts','per_class','error_counts','latency_mean']},ensure_ascii=False),
+        'MOSS 的单次本地贪心解码结果不能代表其他硬件、量化、提示词或采样设置。长篇笼统声学依据是否吻合，需要人工逐条核听；分类标签正确不能证明依据正确。',
+        '尝试与用量：'+json.dumps(summary['attempts'],ensure_ascii=False)])
     (PUBLIC/'report.txt').write_text('\n'.join(lines)+'\n')
     print(json.dumps({'emotion':summary['completed_emotion'],'caption':len(captions),'moss':summary['moss']['completed']}),flush=True)
     return summary
