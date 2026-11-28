@@ -1,0 +1,33 @@
+{
+  "source_count": 512,
+  "random_seed": 2026112801,
+  "majority_seed": 2026112802,
+  "criterion": "Audio-only (queryType=1) target votes > 50% of all votes; strict majority, not unanimity. Explicitly selected by user.",
+  "random_method": "Uniform random sample without replacement from original 512.",
+  "majority_method": "Select within original 512; water-fill class quotas then random sampling within each class.",
+  "eligible_majority_count": 181,
+  "fallback_count": 0,
+  "class_counts": {
+    "random120": {
+      "disgust": 15,
+      "happy": 22,
+      "fear": 18,
+      "sad": 22,
+      "neutral": 25,
+      "anger": 18
+    },
+    "majority120": {
+      "anger": 27,
+      "neutral": 27,
+      "disgust": 15,
+      "happy": 21,
+      "fear": 22,
+      "sad": 8
+    }
+  },
+  "overlap_count": 34,
+  "unique_audio_count": 206,
+  "source_manifest_sha256": "d6dd4b0e1e2717c8b7a4edf4ac1eb32cac68331e224a0882c132121991494ebd",
+  "votes_sha256": "774d9d759cb5caf2542758a39eca8c0f1d2777f9987ff5d5adf8066d192f377b",
+  "qwen_audio_scope": "Only this union; shared samples inferred once, used in both cohort summaries. Old 128 and full 512 cancelled."
+}

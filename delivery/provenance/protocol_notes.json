@@ -1,0 +1,11 @@
+{
+  "model_aliases": {
+    "qwen3.8-omni": "qwen3.8-omni-flash",
+    "step-audio3-realtime": "stepaudio-3-realtime"
+  },
+  "sampling_override": "用户要求将原120条扩大到512条，并按新配置测试三种情绪模型。",
+  "captioner": "用户在预检404后明确取消。",
+  "retry_policy": "初始每模型8并发引发qwen3.5限流；改为每模型4并发，并对3.5限制24次/分钟、其余50次/分钟。重试仅针对HTTP429/5xx和网络失败，旧结果归档，首尝试与最终结果分开计算。",
+  "interruption": "首次执行为停止限流请求被终止，最多24个在途请求可能已到达服务端但未形成落盘记录；费用和调用量仅为可观测下界。未落盘项续跑，不宣称严格单次调用。",
+  "parameters": "Qwen temperature=0，enable_thinking=false，max_tokens=1536；Step temperature=0.6，text-only，turn_detection=null，max_response_output_tokens=1536；接口参数存在差异，不能视为完全控制的模型基准。"
+}

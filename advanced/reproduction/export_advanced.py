@@ -4,7 +4,7 @@ from pathlib import Path
 from datetime import datetime,timezone
 from run_augmentation import ROOT,atomic,MODELS
 from export_evaluation import compute,LABELS
-OUT=ROOT/'evaluation/advanced';PUBLIC=ROOT/'github-pages/advanced';ALL_MODELS=MODELS+['MOSS-Audio-4B-Instruct','Qwen2-Audio-7B-Instruct']
+OUT=ROOT/'evaluation/advanced';PUBLIC=ROOT/'github-pages/advanced';ALL_MODELS=MODELS
 def read(p):return json.loads(p.read_text()) if p.exists() else None
 def compact(r):return {k:v for k,v in r.items() if k not in ['events','acknowledged_session']} if r else None
 def pair(rows,a,b):
@@ -30,7 +30,7 @@ def multi_metrics(rows,rr):
         'error_counts':dict(collections.Counter(r.get('error','invalid').split(':')[0] for s,r in done if not r['schema_valid']))}
 def export():
     rows=read(OUT/'manifest.json');mixtures=read(OUT/'mixtures.json');original=read(ROOT/'evaluation/manifest.json')
-    summary={'updated_at':datetime.now(timezone.utc).isoformat(),'expected':1695,'protocol':read(OUT/'protocol.json'),'capabilities':read(OUT/'capabilities.json'),'models':{}}
+    summary={'updated_at':datetime.now(timezone.utc).isoformat(),'expected':1439,'protocol':read(OUT/'protocol.json'),'capabilities':read(OUT/'capabilities.json'),'models':{}}
     atomic(PUBLIC/'manifest.json',rows);atomic(PUBLIC/'mixtures.json',mixtures);atomic(PUBLIC/'original_manifest.json',original)
     total=0
     for model in ALL_MODELS:
@@ -55,7 +55,7 @@ def export():
     if (ROOT/'evaluation/qwen2_audio_protocol.json').exists():shutil.copyfile(ROOT/'evaluation/qwen2_audio_protocol.json',PUBLIC/'qwen2_audio_protocol.json')
     if (ROOT/'evaluation/qwen2_audio_artifact_hashes.json').exists():shutil.copyfile(ROOT/'evaluation/qwen2_audio_artifact_hashes.json',reproduce/'qwen2_audio_artifact_hashes.json')
     atomic(PUBLIC/'audience_votes_selected.json',{s['sample_id']:{'filename':s['original_filename'],'target':s['audience'],'reference_filename':s['reference']['original_filename'],'reference':s['reference']['audience']} for s in rows})
-    lines=['中等思考、一致样本、中性参考与多情绪评测','公开快照：'+summary['updated_at'],f'完成 {total}/1695 条；其中Qwen3.8思考512条，三个API各309条，MOSS及Qwen2-Audio各仅128条单音频。MOSS原始512条结果另见主评测页；用户已取消Qwen2-Audio原始512条评测。','',
+    lines=['中等思考、一致样本、中性参考与多情绪评测','公开快照：'+summary['updated_at'],f'完成 {total}/1439 条；其中Qwen3.8思考512条，三个API各309条。MOSS旧128任务已取消，已有部分结果保留；MOSS原始512已完成。Qwen2-Audio仅评测新的随机120及严格多数一致120集合（去重206条），另见人工评分交付页。','',
         '思考设置：仅Qwen3.8，enable_thinking=true、reasoning_effort=medium，其余生成参数不传，使用服务端默认。Qwen3.5官方不支持思考；StepAudio中等强度无法确认，用户明确要求跳过其思考组。与历史非思考结果比较同时改变了其他参数设置，不能把差异只归因于思考。',
         '第2项按用户要求沿用旧非思考配置：Qwen temperature=0、enable_thinking=false、max_tokens=1536；Step沿用旧接口参数 temperature=0.6、max_response_output_tokens=1536（未确认独立思考开关）；MOSS本地MPS BF16贪心解码，max_new_tokens=1536。',
         '筛选：从全7442条中，按官方tabulatedVotes.csv的queryType=1纯音频评分筛出所有投票者均投数据集目标类别的274条；再选择128条，六类数量为anger40/disgust2/fear23/happy17/neutral40/sad6，覆盖86位说话人、12句台词。稀有类别样本极少，宏平均F1也受个别样本显著影响。',

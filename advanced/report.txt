@@ -1,6 +1,6 @@
 中等思考、一致样本、中性参考与多情绪评测
-公开快照：2026-11-28T05:34:40.942501+00:00
-完成 1492/1695 条；其中Qwen3.8思考512条，三个API各309条，MOSS及Qwen2-Audio各仅128条单音频。MOSS原始512条结果另见主评测页；用户已取消Qwen2-Audio原始512条评测。
+公开快照：2026-11-28T05:36:54.540828+00:00
+完成 1439/1439 条；其中Qwen3.8思考512条，三个API各309条。MOSS旧128任务已取消，已有部分结果保留；MOSS原始512已完成。Qwen2-Audio仅评测新的随机120及严格多数一致120集合（去重206条），另见人工评分交付页。
 
 思考设置：仅Qwen3.8，enable_thinking=true、reasoning_effort=medium，其余生成参数不传，使用服务端默认。Qwen3.5官方不支持思考；StepAudio中等强度无法确认，用户明确要求跳过其思考组。与历史非思考结果比较同时改变了其他参数设置，不能把差异只归因于思考。
 第2项按用户要求沿用旧非思考配置：Qwen temperature=0、enable_thinking=false、max_tokens=1536；Step沿用旧接口参数 temperature=0.6、max_response_output_tokens=1536（未确认独立思考开关）；MOSS本地MPS BF16贪心解码，max_new_tokens=1536。
@@ -51,8 +51,3 @@ stepaudio-3-realtime
   multi3: 完成22，有效21
     整序列准确率 27.27%；片段准确率 62.12%；片段Macro-F1 0.4871
     错误：{"invalid_schema": 1}
-MOSS-Audio-4B-Instruct
-  single: 完成53，有效53
-    准确率 60.38%；Macro-F1 0.4276；预测分布 {"anger": 11, "disgust": 0, "fear": 0, "happy": 3, "neutral": 36, "sad": 3}
-Qwen2-Audio-7B-Instruct
-  single: 完成0，有效0

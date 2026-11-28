@@ -1,0 +1,26 @@
+错误总结与模型局限（原始512条；格式错误计错）
+
+qwen3.8-omni-flash
+总计512；分类正确168；结构无效0。
+结构错误：{}
+最常见混淆：[(('sad', 'neutral'), 64), (('happy', 'neutral'), 60), (('disgust', 'neutral'), 57), (('fear', 'neutral'), 44), (('anger', 'neutral'), 41)]
+
+qwen3.5-omni-flash
+总计512；分类正确119；结构无效0。
+结构错误：{}
+最常见混淆：[(('disgust', 'neutral'), 83), (('sad', 'neutral'), 83), (('happy', 'neutral'), 74), (('fear', 'neutral'), 72), (('anger', 'neutral'), 71)]
+
+stepaudio-3-realtime
+总计512；分类正确163；结构无效3。
+结构错误：{'invalid_schema': 3}
+最常见混淆：[(('sad', 'neutral'), 75), (('disgust', 'neutral'), 71), (('fear', 'neutral'), 50), (('anger', 'neutral'), 48), (('happy', 'neutral'), 48)]
+
+MOSS-Audio-4B-Instruct
+总计512；分类正确108；结构无效0。
+结构错误：{}
+最常见混淆：[(('sad', 'neutral'), 82), (('disgust', 'neutral'), 79), (('happy', 'neutral'), 75), (('fear', 'neutral'), 72), (('anger', 'neutral'), 60)]
+
+这些结果显示模型对六类表演情绪的区分存在明显局限；不能把有效JSON或流畅理由视为正确声学证据。
+多数一致集经过人工可辨性筛选且类别分布改变，性能更高不等于模型获得改善；两组重叠34条，不能按独立实验比较。
+本次仅对分类和输出格式进行自动评测，音高、音量、语速和停顿描述的真实性待人工核听；未自动生成质量评分。
+具体错误见JSONL原始输出及逐模型混淆矩阵。原始音频来源为CREMA-D，不能直接外推至自然会话、其他语言或临床情绪判断。
