@@ -35,6 +35,9 @@ def export():
     summary['captions']['status_counts']=dict(collections.Counter(p['status'] for p in valid_captions))
     caption_first=[read(EXP/'attempts'/MODELS[0]/'caption'/s['sample_id']/'01.json') for s in rows]
     summary['captions']['first_attempt_valid']=sum(bool(r and r['schema_valid']) for r in caption_first)
+    first_failures={r['sample_id']:compact(r) for r in caption_first if r and not r['schema_valid']}
+    atomic(PUBLIC/'caption_first_failures.json',first_failures)
+    summary['captions']['first_attempt_errors']=dict(collections.Counter(r.get('error','unknown') for r in first_failures.values()))
     summary['captions']['retry_note']='Only structurally invalid captions are requested again with the identical prompt. First outputs are retained. Emotion schema errors are not retried.'
     atomic(PUBLIC/'captions.json',captions)
     summary['completed_emotion']=sum(m['completed'] for mm in summary['models'].values() for m in mm.values())
@@ -61,7 +64,7 @@ def export():
         shutil.copyfile(EXP/'prompts'/(name+'.txt'),PUBLIC/(name+'_prompt.txt'))
     shutil.copyfile(ROOT/'evaluation/acoustic_schema.json',PUBLIC/'acoustic_schema.json')
     code=PUBLIC/'reproduction';code.mkdir(exist_ok=True)
-    for name in ['prepare_augmentation.py','run_augmentation.py','run_evaluation.py','run_moss_evaluation.py','export_augmentation.py','export_evaluation.py']:
+    for name in ['prepare_augmentation.py','run_augmentation.py','run_evaluation.py','run_moss_evaluation.py','export_augmentation.py','export_evaluation.py','verify_experiment.py']:
         shutil.copyfile(ROOT/'scripts'/name,code/name)
     if (ROOT/'evaluation/moss_protocol.json').exists():shutil.copyfile(ROOT/'evaluation/moss_protocol.json',PUBLIC/'moss_protocol.json')
     if (ROOT/'evaluation/moss_artifact_hashes.json').exists():shutil.copyfile(ROOT/'evaluation/moss_artifact_hashes.json',code/'moss_artifact_hashes.json')

@@ -1,0 +1,5 @@
+数据来源：CREMA-D（Crowd-sourced Emotional Multimodal Actors Dataset）。作者：H. Cao、D. G. Cooper、M. K. Keutmann、R. C. Gur、A. Nenkova、R. Verma；IEEE Transactions on Affective Computing, 2014, 5(4), 377–390；DOI: 10.1109/TAFFC.2014.2336244。
+官方项目：https://github.com/CheyneyComputerScience/CREMA-D
+随下载数据提供的数据集卡标注许可为 ODbL；原卡保存在 CREMA-D-dataset-card.md。原始数据权利归原作者，适用原数据许可。本目录公开所选512条的映射及处理参数，audio目录是其七种处理条件的无损FLAC音频。
+处理方式：统一-6dB控制组，音量±3dB、语速×0.85/×1.15、音高±2半音；变速保持音高、变调保持时长并尝试保持共振峰，变速/变调后匹配RMS。详细参数、哈希、来源映射见manifest.json及summary.json。
+模型预测与声学描述是本次实验生成内容，不是CREMA-D原作者的标注或结论；变换后仍沿用的源标签没有经过新的人工情绪核验。
