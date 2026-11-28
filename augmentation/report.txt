@@ -1,6 +1,6 @@
 音频单因素变换与声学描述评测
-快照时间：2026-11-28T04:52:00.920020+00:00
-情绪结果：9465/10752；原始声学描述：512/512；本地 MOSS：306/512
+快照时间：2026-11-28T05:02:11.679057+00:00
+情绪结果：10028/10752；原始声学描述：512/512；本地 MOSS：388/512
 
 设计：同一批512条匿名原始音频，七个条件。控制组统一-6dB；音量±3dB均相对控制组。变速0.85/1.15保持音高；变调±2半音保持时长并尝试保持共振峰。变速、变调先匹配原波形RMS，再施加控制组共同增益。使用Rubber Band 4.0.0 R3；完整参数与合成信号测试见summary.json/protocol。
 统计：完成数包括失败；继承标签一致率分母为已完成数，格式/调用失败算不一致。Macro-F1对六类平均。翻转率仅在控制组与变换组均严格有效的配对上计算，并报告有效配对数。各模型各条件尚未完成时不直接比较阶段排名。
@@ -25,21 +25,21 @@ qwen3.8-omni-flash
   控制组最常预测 neutral：362/512；类别召回见summary.json，不能只看总体一致率。
   历史未变换原音频准确率 32.81%。控制组施加-6dB且在新时段重新调用，差值混合了增益、模型版本/时间与随机性影响。
 qwen3.5-omni-flash
-  control: 完成329/512，有效329，继承标签一致率21.88%
-    相对控制组翻转0/329 (0.00%); 转移{}
-  volume_up: 完成328/512，有效328，继承标签一致率23.17%
-    相对控制组翻转14/328 (4.27%); 转移{"neutral → sad": 3, "sad → neutral": 4, "sad → fear": 1, "neutral → happy": 3, "happy → fear": 1, "fear → anger": 1, "happy → anger": 1}
-  volume_down: 完成328/512，有效328，继承标签一致率22.56%
-    相对控制组翻转9/328 (2.74%); 转移{"sad → neutral": 3, "sad → fear": 1, "happy → fear": 2, "neutral → sad": 2, "neutral → happy": 1}
-  tempo_up: 完成328/512，有效328，继承标签一致率22.87%
-    相对控制组翻转12/328 (3.66%); 转移{"sad → neutral": 5, "happy → fear": 2, "neutral → anger": 2, "anger → neutral": 1, "happy → anger": 1, "neutral → happy": 1}
-  tempo_down: 完成328/512，有效328，继承标签一致率23.48%
-    相对控制组翻转17/328 (5.18%); 转移{"neutral → sad": 4, "sad → neutral": 1, "neutral → happy": 3, "happy → fear": 2, "anger → neutral": 1, "fear → anger": 1, "fear → neutral": 1, "neutral → anger": 2, "fear → happy": 1, "happy → neutral": 1}
-  pitch_up: 完成328/512，有效328，继承标签一致率22.87%
-    相对控制组翻转14/328 (4.27%); 转移{"neutral → sad": 3, "neutral → fear": 2, "anger → neutral": 2, "neutral → anger": 2, "happy → neutral": 1, "sad → neutral": 1, "neutral → happy": 1, "happy → fear": 1, "happy → anger": 1}
-  pitch_down: 完成328/512，有效328，继承标签一致率19.82%
-    相对控制组翻转17/328 (5.18%); 转移{"sad → neutral": 3, "neutral → happy": 1, "happy → fear": 1, "anger → neutral": 4, "neutral → anger": 1, "neutral → fear": 1, "happy → neutral": 4, "happy → sad": 1, "neutral → sad": 1}
-  控制组最常预测 neutral：299/329；类别召回见summary.json，不能只看总体一致率。
+  control: 完成409/512，有效409，继承标签一致率22.00%
+    相对控制组翻转0/409 (0.00%); 转移{}
+  volume_up: 完成408/512，有效408，继承标签一致率22.79%
+    相对控制组翻转15/408 (3.68%); 转移{"neutral → sad": 3, "sad → neutral": 5, "sad → fear": 1, "neutral → happy": 3, "happy → fear": 1, "fear → anger": 1, "happy → anger": 1}
+  volume_down: 完成408/512，有效408，继承标签一致率22.30%
+    相对控制组翻转12/408 (2.94%); 转移{"sad → neutral": 4, "sad → fear": 1, "happy → fear": 2, "neutral → sad": 3, "fear → neutral": 1, "neutral → happy": 1}
+  tempo_up: 完成408/512，有效408，继承标签一致率22.55%
+    相对控制组翻转13/408 (3.19%); 转移{"sad → neutral": 6, "happy → fear": 2, "neutral → anger": 2, "anger → neutral": 1, "happy → anger": 1, "neutral → happy": 1}
+  tempo_down: 完成409/512，有效409，继承标签一致率23.23%
+    相对控制组翻转17/409 (4.16%); 转移{"neutral → sad": 4, "sad → neutral": 1, "neutral → happy": 3, "happy → fear": 2, "anger → neutral": 1, "fear → anger": 1, "fear → neutral": 1, "neutral → anger": 2, "fear → happy": 1, "happy → neutral": 1}
+  pitch_up: 完成409/512，有效409，继承标签一致率22.74%
+    相对控制组翻转14/409 (3.42%); 转移{"neutral → sad": 3, "neutral → fear": 2, "anger → neutral": 2, "neutral → anger": 2, "happy → neutral": 1, "sad → neutral": 1, "neutral → happy": 1, "happy → fear": 1, "happy → anger": 1}
+  pitch_down: 完成409/512，有效409，继承标签一致率20.05%
+    相对控制组翻转19/409 (4.65%); 转移{"sad → neutral": 4, "neutral → happy": 1, "happy → fear": 1, "anger → neutral": 4, "neutral → anger": 1, "neutral → fear": 1, "happy → neutral": 4, "fear → neutral": 1, "happy → sad": 1, "neutral → sad": 1}
+  控制组最常预测 neutral：374/409；类别召回见summary.json，不能只看总体一致率。
   历史未变换原音频准确率 23.24%。控制组施加-6dB且在新时段重新调用，差值混合了增益、模型版本/时间与随机性影响。
 stepaudio-3-realtime
   control: 完成512/512，有效510，继承标签一致率30.47%
@@ -68,6 +68,6 @@ stepaudio-3-realtime
 
 声学描述结构错误：{"completed": 512, "valid": 512, "errors": {}, "distributions": {"pitch": {"mid": 262, "low": 161, "high": 89}, "loudness": {"soft": 243, "moderate": 225, "loud": 44}, "speaking_rate": {"slow": 375, "moderate": 76, "fast": 61}, "pauses": {"none": 465, "present": 47}, "rhythm_stress": {"even": 395, "drawn_out": 100, "uneven": 5, "staccato": 12}, "voice_quality": {"assessable": 512}}, "status_counts": {"ok": 505, "partial": 7}, "first_attempt_valid": 506, "first_attempt_errors": {"invalid_schema: [{'status': 'ok', 'pitch': {'level': 'mid', 'variation': 'limited', 'contour': 'mostly_level', 'description': '整体音高处于中等水平，起伏不大，句末略有下降趋势。', 'confidence': 0.95}, 'loudness': {'level': 'soft', 'variation": 1, "invalid_schema: Additional properties are not allowed ('events' was unexpected)\n\nFailed validating 'additionalProperties' in schema['properties']['pauses']:\n    {'type': 'object',\n     'properties': {'presence': {'en": 1, "invalid_schema: [] is not of type 'object'\n\nFailed validating 'type' in schema:\n    {'type': 'object',\n     'properties': {'status': {'enum': ['ok', 'partial', 'unavailable']},\n                    'pitch': {'type': '": 3, "invalid_schema: 'limitations' is a required property\n\nFailed validating 'required' in schema:\n    {'type': 'object',\n     'properties': {'status': {'enum': ['ok', 'partial', 'unavailable']},\n                    'pitc": 1}, "retry_note": "Only structurally invalid captions are requested again with the identical prompt. First outputs are retained. Emotion schema errors are not retried."}
 
-本地 MOSS：{"completed": 306, "valid": 306, "correct": 66, "accuracy_completed": 0.21568627450980393, "macro_f1_completed": 0.13029088050314466, "latency_mean": 7.771314379084967, "prediction_counts": {"anger": 23, "disgust": 0, "fear": 0, "happy": 2, "neutral": 267, "sad": 14}, "per_class": {"anger": {"precision": 0.6086956521739131, "recall": 0.2692307692307692, "f1": 0.37333333333333335, "support": 52}, "disgust": {"precision": 0, "recall": 0.0, "f1": 0, "support": 46}, "fear": {"precision": 0, "recall": 0.0, "f1": 0, "support": 56}, "happy": {"precision": 0.5, "recall": 0.0196078431372549, "f1": 0.03773584905660377, "support": 51}, "neutral": {"precision": 0.18352059925093633, "recall": 0.9607843137254902, "f1": 0.30817610062893086, "support": 51}, "sad": {"precision": 0.14285714285714285, "recall": 0.04, "f1": 0.0625, "support": 50}}, "error_counts": {}, "repeated_evidence": [{"evidence": "整体语调平稳，无明显音高或音量变化，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足", "count": 147}, {"evidence": "整体语调平稳，无明显音高或音量波动，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足", "count": 53}, {"evidence": "语调平稳，音量适中，无明显情绪波动迹象", "count": 12}, {"evidence": "整体语调平稳，无明显音高或音量变化，未表现出情绪波动的声学特征。", "count": 11}, {"evidence": "整体语调平稳，无明显音高或音量变化，未呈现愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足", "count": 11}, {"evidence": "整体语调平稳，无明显音高或音量变化，未表现出愤怒、恐惧、喜悦或悲伤等情绪特征，可辨识声学线索不足", "count": 11}, {"evidence": "音量突然升高，语调尖锐，表现出明显的愤怒情绪", "count": 5}, {"evidence": "整体语调平稳，无明显音高或音量波动，未呈现愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足", "count": 4}, {"evidence": "整体语调平稳，无明显音高或音量波动，未表现出情绪色彩", "count": 4}, {"evidence": "语调低沉、缓慢，带有轻微颤抖，表现出悲伤的情绪", "count": 3}]}
+本地 MOSS：{"completed": 388, "valid": 388, "correct": 86, "accuracy_completed": 0.22164948453608246, "macro_f1_completed": 0.13608632136357698, "latency_mean": 7.709679639175258, "prediction_counts": {"anger": 32, "disgust": 0, "fear": 0, "happy": 3, "neutral": 335, "sad": 18}, "per_class": {"anger": {"precision": 0.59375, "recall": 0.2923076923076923, "f1": 0.3917525773195876, "support": 65}, "disgust": {"precision": 0, "recall": 0.0, "f1": 0, "support": 61}, "fear": {"precision": 0, "recall": 0.0, "f1": 0, "support": 69}, "happy": {"precision": 0.6666666666666666, "recall": 0.03333333333333333, "f1": 0.06349206349206349, "support": 60}, "neutral": {"precision": 0.1880597014925373, "recall": 0.9545454545454546, "f1": 0.31421446384039897, "support": 66}, "sad": {"precision": 0.1111111111111111, "recall": 0.029850746268656716, "f1": 0.047058823529411764, "support": 67}}, "error_counts": {}, "repeated_evidence": [{"evidence": "整体语调平稳，无明显音高或音量变化，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足", "count": 172}, {"evidence": "整体语调平稳，无明显音高或音量波动，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足", "count": 68}, {"evidence": "整体语调平稳，无明显音高或音量变化，未表现出情绪波动的声学特征。", "count": 16}, {"evidence": "语调平稳，音量适中，无明显情绪波动迹象", "count": 15}, {"evidence": "整体语调平稳，无明显音高或音量变化，未呈现愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足", "count": 15}, {"evidence": "整体语调平稳，无明显音高或音量变化，未表现出愤怒、恐惧、喜悦或悲伤等情绪特征，可辨识声学线索不足", "count": 14}, {"evidence": "音量突然升高，语调尖锐，表现出明显的愤怒情绪", "count": 7}, {"evidence": "整体语调平稳，无明显音高或音量波动，未呈现愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足", "count": 5}, {"evidence": "整体语调平稳，无明显音高或音量波动，未表现出愤怒、恐惧、喜悦或悲伤等情绪特征，可辨识声学线索不足", "count": 5}, {"evidence": "语调平稳，音量正常，无明显情绪波动迹象", "count": 4}]}
 MOSS 的单次本地贪心解码结果不能代表其他硬件、量化、提示词或采样设置。长篇笼统声学依据是否吻合，需要人工逐条核听；分类标签正确不能证明依据正确。
-尝试与用量：{"qwen3.8-omni-flash": {"recorded_requests": 4102, "first_attempt_valid": 4090, "error_counts": {"invalid_schema": 6}, "usage": {"completion_tokens": 443986, "prompt_tokens": 5202379, "total_tokens": 5646365}, "note": "Qwen3.8 includes caption attempts; usage is not an invoiced monetary cost."}, "qwen3.5-omni-flash": {"recorded_requests": 2300, "first_attempt_valid": 2300, "error_counts": {}, "usage": {"prompt_tokens": 2590584, "completion_tokens": 141297, "total_tokens": 2731881}, "note": "Qwen3.8 includes caption attempts; usage is not an invoiced monetary cost."}, "stepaudio-3-realtime": {"recorded_requests": 3584, "first_attempt_valid": 3567, "error_counts": {"invalid_schema": 15, "invalid_json": 2}, "usage": {"total_tokens": 4310797, "input_tokens": 4107467, "output_tokens": 203330}, "note": "Qwen3.8 includes caption attempts; usage is not an invoiced monetary cost."}}
+尝试与用量：{"qwen3.8-omni-flash": {"recorded_requests": 4102, "first_attempt_valid": 4090, "error_counts": {"invalid_schema": 6}, "usage": {"completion_tokens": 443986, "prompt_tokens": 5202379, "total_tokens": 5646365}, "note": "Qwen3.8 includes caption attempts; usage is not an invoiced monetary cost."}, "qwen3.5-omni-flash": {"recorded_requests": 2863, "first_attempt_valid": 2863, "error_counts": {}, "usage": {"prompt_tokens": 3224473, "completion_tokens": 175816, "total_tokens": 3400289}, "note": "Qwen3.8 includes caption attempts; usage is not an invoiced monetary cost."}, "stepaudio-3-realtime": {"recorded_requests": 3584, "first_attempt_valid": 3567, "error_counts": {"invalid_schema": 15, "invalid_json": 2}, "usage": {"total_tokens": 4310797, "input_tokens": 4107467, "output_tokens": 203330}, "note": "Qwen3.8 includes caption attempts; usage is not an invoiced monetary cost."}}
