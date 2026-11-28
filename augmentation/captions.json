@@ -4143,79 +4143,78 @@
     "model": "qwen3.8-omni-flash",
     "condition": "caption",
     "task": "acoustic",
-    "started_at": "2026-11-28T04:09:09.438102+00:00",
-    "finished_at": "2026-11-28T04:09:14.857346+00:00",
-    "latency_seconds": 5.4192,
-    "attempt_number": 1,
+    "started_at": "2026-11-28T04:24:16.494924+00:00",
+    "finished_at": "2026-11-28T04:24:24.250083+00:00",
+    "latency_seconds": 7.755,
+    "attempt_number": 2,
     "prompt_sha256": "fff1a937e082ebd5d492ef0f1fb33ae509a07ffb3e7b905b99a3d3353d4e9d12",
     "audio_sha256": "0fcc6603d1fa85fae6fd6fb45ae18c4b1d6a19110c9aa468cc45c42d849b1fa5",
     "json_valid": true,
-    "schema_valid": false,
-    "parsed": [
-      {
-        "status": "ok",
-        "pitch": {
-          "level": "mid",
-          "variation": "limited",
-          "contour": "mostly_level",
-          "description": "整体音高处于中等水平，起伏不大，句末略有下降趋势。",
-          "confidence": 0.95
-        },
-        "loudness": {
-          "level": "soft",
-          "variation": "limited",
-          "trend": "mostly_stable",
-          "description": "音量较轻且平稳，未见明显的强弱波动。",
-          "confidence": 0.95
-        },
-        "speaking_rate": {
-          "level": "slow",
-          "trend": "mostly_stable",
-          "articulation": "clear",
-          "description": "语速缓慢，每个单词发音清晰，音节之间有轻微的拖长感。",
-          "confidence": 0.95
-        },
-        "pauses": {
-          "presence": "none",
-          "frequency": "none",
-          "distribution": "none",
-          "description": "句子连贯说出，中间没有可辨识的停顿。",
-          "confidence": 1.0
-        },
-        "rhythm_stress": {
-          "rhythm": "even",
-          "stress": "weak",
-          "description": "节奏均匀平缓，重音不明显，语调较为平淡。",
-          "confidence": 0.9
-        },
-        "voice_quality": {
-          "assessment": "assessable",
-          "features": [
-            "breathy"
-          ],
-          "description": "声音带有明显的气声质感，听起来比较轻柔。",
-          "confidence": 0.85
-        },
-        "events": [
-          {
-            "position": "throughout",
-            "dimensions": [
-              "voice_quality"
-            ],
-            "observation": "整个语句中都能听到伴随语音的气流声（breathiness）。",
-            "confidence": 0.85
-          }
+    "schema_valid": true,
+    "parsed": {
+      "status": "ok",
+      "pitch": {
+        "level": "mid",
+        "variation": "moderate",
+        "contour": "overall_falling",
+        "description": "整体音高处于中等范围，句首起音后呈现平缓下降的趋势。",
+        "confidence": 0.9
+      },
+      "loudness": {
+        "level": "soft",
+        "variation": "limited",
+        "trend": "mostly_stable",
+        "description": "音量较轻且平稳，未见明显的强弱起伏或突然增大的现象。",
+        "confidence": 0.85
+      },
+      "speaking_rate": {
+        "level": "slow",
+        "trend": "decelerating",
+        "articulation": "clear",
+        "description": "语速缓慢，句子后半部分的音节推进速度进一步减慢，发音清晰完整。",
+        "confidence": 0.9
+      },
+      "pauses": {
+        "presence": "none",
+        "frequency": "none",
+        "distribution": "none",
+        "description": "语句连贯流畅，未听到明显的内部停顿或呼吸中断。",
+        "confidence": 0.9
+      },
+      "rhythm_stress": {
+        "rhythm": "drawn_out",
+        "stress": "weak",
+        "description": "节奏舒缓拖长，重音对比不明显，末尾单词的元音有显著的时长拉伸。",
+        "confidence": 0.85
+      },
+      "voice_quality": {
+        "assessment": "assessable",
+        "features": [
+          "breathy"
         ],
-        "limitations": []
-      }
-    ],
+        "description": "声音带有明显的气声特质，音色柔和松弛，无粗糙或紧绷感。",
+        "confidence": 0.9
+      },
+      "events": [
+        {
+          "position": "ending",
+          "dimensions": [
+            "speaking_rate",
+            "rhythm_stress"
+          ],
+          "observation": "句尾最后一个词的发音时长被显著拉长，伴随音高的自然下行。",
+          "confidence": 0.9
+        }
+      ],
+      "limitations": []
+    },
     "transport_failed": false,
     "http_status": 200,
-    "raw_text": "[{\"status\":\"ok\",\"pitch\":{\"level\":\"mid\",\"variation\":\"limited\",\"contour\":\"mostly_level\",\"description\":\"整体音高处于中等水平，起伏不大，句末略有下降趋势。\",\"confidence\":0.95},\"loudness\":{\"level\":\"soft\",\"variation\":\"limited\",\"trend\":\"mostly_stable\",\"description\":\"音量较轻且平稳，未见明显的强弱波动。\",\"confidence\":0.95},\"speaking_rate\":{\"level\":\"slow\",\"trend\":\"mostly_stable\",\"articulation\":\"clear\",\"description\":\"语速缓慢，每个单词发音清晰，音节之间有轻微的拖长感。\",\"confidence\":0.95},\"pauses\":{\"presence\":\"none\",\"frequency\":\"none\",\"distribution\":\"none\",\"description\":\"句子连贯说出，中间没有可辨识的停顿。\",\"confidence\":1.0},\"rhythm_stress\":{\"rhythm\":\"even\",\"stress\":\"weak\",\"description\":\"节奏均匀平缓，重音不明显，语调较为平淡。\",\"confidence\":0.9},\"voice_quality\":{\"assessment\":\"assessable\",\"features\":[\"breathy\"],\"description\":\"声音带有明显的气声质感，听起来比较轻柔。\",\"confidence\":0.85},\"events\":[{\"position\":\"throughout\",\"dimensions\":[\"voice_quality\"],\"observation\":\"整个语句中都能听到伴随语音的气流声（breathiness）。\",\"confidence\":0.85}],\"limitations\":[]}]",
+    "raw_text": "{\n  \"status\": \"ok\",\n  \"pitch\": {\n    \"level\": \"mid\",\n    \"variation\": \"moderate\",\n    \"contour\": \"overall_falling\",\n    \"description\": \"整体音高处于中等范围，句首起音后呈现平缓下降的趋势。\",\n    \"confidence\": 0.9\n  },\n  \"loudness\": {\n    \"level\": \"soft\",\n    \"variation\": \"limited\",\n    \"trend\": \"mostly_stable\",\n    \"description\": \"音量较轻且平稳，未见明显的强弱起伏或突然增大的现象。\",\n    \"confidence\": 0.85\n  },\n  \"speaking_rate\": {\n    \"level\": \"slow\",\n    \"trend\": \"decelerating\",\n    \"articulation\": \"clear\",\n    \"description\": \"语速缓慢，句子后半部分的音节推进速度进一步减慢，发音清晰完整。\",\n    \"confidence\": 0.9\n  },\n  \"pauses\": {\n    \"presence\": \"none\",\n    \"frequency\": \"none\",\n    \"distribution\": \"none\",\n    \"description\": \"语句连贯流畅，未听到明显的内部停顿或呼吸中断。\",\n    \"confidence\": 0.9\n  },\n  \"rhythm_stress\": {\n    \"rhythm\": \"drawn_out\",\n    \"stress\": \"weak\",\n    \"description\": \"节奏舒缓拖长，重音对比不明显，末尾单词的元音有显著的时长拉伸。\",\n    \"confidence\": 0.85\n  },\n  \"voice_quality\": {\n    \"assessment\": \"assessable\",\n    \"features\": [\n      \"breathy\"\n    ],\n    \"description\": \"声音带有明显的气声特质，音色柔和松弛，无粗糙或紧绷感。\",\n    \"confidence\": 0.9\n  },\n  \"events\": [\n    {\n      \"position\": \"ending\",\n      \"dimensions\": [\"speaking_rate\", \"rhythm_stress\"],\n      \"observation\": \"句尾最后一个词的发音时长被显著拉长，伴随音高的自然下行。\",\n      \"confidence\": 0.9\n    }\n  ],\n  \"limitations\": []\n}",
     "usage": {
-      "completion_tokens": 278,
+      "completion_tokens": 498,
       "completion_tokens_details": {
-        "text_tokens": 278
+        "text_tokens": 498
       },
       "prompt_tokens": 2257,
       "prompt_tokens_details": {
@@ -4223,7 +4222,7 @@
         "cached_tokens": 0,
         "text_tokens": 2241
       },
-      "total_tokens": 2535
+      "total_tokens": 2755
     },
     "returned_model": "qwen3.8-omni-flash",
     "finish_reason": "stop",
@@ -4242,8 +4241,7 @@
       "response_format": {
         "type": "json_object"
       }
-    },
-    "error": "invalid_schema: [{'status': 'ok', 'pitch': {'level': 'mid', 'variation': 'limited', 'contour': 'mostly_level', 'description': '整体音高处于中等水平，起伏不大，句末略有下降趋势。', 'confidence': 0.95}, 'loudness': {'level': 'soft', 'variation"
+    }
   },
   "s_48e37ec95db9d44e": {
     "sample_id": "s_48e37ec95db9d44e",
@@ -15295,109 +15293,83 @@
     "model": "qwen3.8-omni-flash",
     "condition": "caption",
     "task": "acoustic",
-    "started_at": "2026-11-28T04:10:51.590915+00:00",
-    "finished_at": "2026-11-28T04:11:01.157256+00:00",
-    "latency_seconds": 9.5663,
-    "attempt_number": 1,
+    "started_at": "2026-11-28T04:24:16.746920+00:00",
+    "finished_at": "2026-11-28T04:24:23.939390+00:00",
+    "latency_seconds": 7.1924,
+    "attempt_number": 2,
     "prompt_sha256": "fff1a937e082ebd5d492ef0f1fb33ae509a07ffb3e7b905b99a3d3353d4e9d12",
     "audio_sha256": "4c449bfa82d980a94d28fed727ac617e55a293323b8bc384add58f382840f322",
     "json_valid": true,
-    "schema_valid": false,
+    "schema_valid": true,
     "parsed": {
       "status": "ok",
       "pitch": {
         "level": "mid",
         "variation": "limited",
         "contour": "mostly_level",
-        "description": "整体音高处于中等水平，起伏不大，句末有轻微下降。",
-        "confidence": 0.9
+        "description": "整体音高处于中等水平，起伏较小，句末呈现轻微下降趋势。",
+        "confidence": 0.95
       },
       "loudness": {
         "level": "moderate",
         "variation": "limited",
         "trend": "mostly_stable",
-        "description": "音量适中且稳定，没有明显的强弱变化。",
-        "confidence": 0.9
+        "description": "音量适中且保持稳定，未见明显的强弱波动或突然的爆发。",
+        "confidence": 0.95
       },
       "speaking_rate": {
         "level": "slow",
         "trend": "mostly_stable",
         "articulation": "clear",
-        "description": "语速偏慢，每个单词都发音清晰、独立。",
+        "description": "语速偏慢，发音清晰准确，每个单词都得到充分的展开。",
         "confidence": 0.95
       },
       "pauses": {
-        "presence": "present",
-        "frequency": "occasional",
-        "distribution": "within_phrases",
-        "description": "在“forget”和“a jacket”之间有可闻的短暂停顿。",
-        "confidence": 0.85,
-        "events": [
-          {
-            "position": "middle",
-            "dimensions": [
-              "pauses"
-            ],
-            "observation": "在说出 'forget' 之后有一个短暂的停顿，然后才继续说 'a jacket'。",
-            "confidence": 0.85
-          }
-        ]
+        "presence": "none",
+        "frequency": "none",
+        "distribution": "none",
+        "description": "语句连贯流畅，内部未检测到明显的停顿或迟疑。",
+        "confidence": 0.95
       },
       "rhythm_stress": {
         "rhythm": "even",
         "stress": "moderate",
-        "description": "节奏均匀平稳，重音落在实义词上，对比度适中。",
+        "description": "节奏均匀平稳，重音分布自然，无突兀的强调点。",
         "confidence": 0.9
       },
       "voice_quality": {
         "assessment": "assessable",
         "features": [],
-        "description": "声音干净平滑，未听到气声、沙哑、紧绷等显著特征。",
-        "confidence": 0.9
+        "description": "声音干净平滑，未听到气声、沙哑、紧绷或颤抖等显著特征。",
+        "confidence": 0.95
       },
       "events": [
-        {
-          "position": "beginning",
-          "dimensions": [
-            "rhythm_stress"
-          ],
-          "observation": "起始词 'Don't' 发音清晰有力，奠定了平稳的节奏基础。",
-          "confidence": 0.8
-        },
-        {
-          "position": "middle",
-          "dimensions": [
-            "pauses"
-          ],
-          "observation": "在 'forget' 和 'a jacket' 之间存在一个明显的短暂停顿。",
-          "confidence": 0.85
-        },
         {
           "position": "ending",
           "dimensions": [
             "pitch"
           ],
-          "observation": "句末 'jacket' 的音调自然下降，标志着陈述结束。",
-          "confidence": 0.8
+          "observation": "在最后一个词 'jacket' 处，音高出现自然的下降走势。",
+          "confidence": 0.85
         }
       ],
       "limitations": []
     },
     "transport_failed": false,
     "http_status": 200,
-    "raw_text": "{\n  \"status\": \"ok\",\n  \"pitch\": {\n    \"level\": \"mid\",\n    \"variation\": \"limited\",\n    \"contour\": \"mostly_level\",\n    \"description\": \"整体音高处于中等水平，起伏不大，句末有轻微下降。\",\n    \"confidence\": 0.9\n  },\n  \"loudness\": {\n    \"level\": \"moderate\",\n    \"variation\": \"limited\",\n    \"trend\": \"mostly_stable\",\n    \"description\": \"音量适中且稳定，没有明显的强弱变化。\",\n    \"confidence\": 0.9\n  },\n  \"speaking_rate\": {\n    \"level\": \"slow\",\n    \"trend\": \"mostly_stable\",\n    \"articulation\": \"clear\",\n    \"description\": \"语速偏慢，每个单词都发音清晰、独立。\",\n    \"confidence\": 0.95\n  },\n  \"pauses\": {\n    \"presence\": \"present\",\n    \"frequency\": \"occasional\",\n    \"distribution\": \"within_phrases\",\n    \"description\": \"在“forget”和“a jacket”之间有可闻的短暂停顿。\",\n    \"confidence\": 0.85,\n    \"events\": [\n      {\n        \"position\": \"middle\",\n        \"dimensions\": [\"pauses\"],\n        \"observation\": \"在说出 'forget' 之后有一个短暂的停顿，然后才继续说 'a jacket'。\",\n        \"confidence\": 0.85\n      }\n    ]\n  },\n  \"rhythm_stress\": {\n    \"rhythm\": \"even\",\n    \"stress\": \"moderate\",\n    \"description\": \"节奏均匀平稳，重音落在实义词上，对比度适中。\",\n    \"confidence\": 0.9\n  },\n  \"voice_quality\": {\n    \"assessment\": \"assessable\",\n    \"features\": [],\n    \"description\": \"声音干净平滑，未听到气声、沙哑、紧绷等显著特征。\",\n    \"confidence\": 0.9\n  },\n  \"events\": [\n    {\n      \"position\": \"beginning\",\n      \"dimensions\": [\"rhythm_stress\"],\n      \"observation\": \"起始词 'Don't' 发音清晰有力，奠定了平稳的节奏基础。\",\n      \"confidence\": 0.8\n    },\n    {\n      \"position\": \"middle\",\n      \"dimensions\": [\"pauses\"],\n      \"observation\": \"在 'forget' 和 'a jacket' 之间存在一个明显的短暂停顿。\",\n      \"confidence\": 0.85\n    },\n    {\n      \"position\": \"ending\",\n      \"dimensions\": [\"pitch\"],\n      \"observation\": \"句末 'jacket' 的音调自然下降，标志着陈述结束。\",\n      \"confidence\": 0.8\n    }\n  ],\n  \"limitations\": []\n}",
+    "raw_text": "{\n  \"status\": \"ok\",\n  \"pitch\": {\n    \"level\": \"mid\",\n    \"variation\": \"limited\",\n    \"contour\": \"mostly_level\",\n    \"description\": \"整体音高处于中等水平，起伏较小，句末呈现轻微下降趋势。\",\n    \"confidence\": 0.95\n  },\n  \"loudness\": {\n    \"level\": \"moderate\",\n    \"variation\": \"limited\",\n    \"trend\": \"mostly_stable\",\n    \"description\": \"音量适中且保持稳定，未见明显的强弱波动或突然的爆发。\",\n    \"confidence\": 0.95\n  },\n  \"speaking_rate\": {\n    \"level\": \"slow\",\n    \"trend\": \"mostly_stable\",\n    \"articulation\": \"clear\",\n    \"description\": \"语速偏慢，发音清晰准确，每个单词都得到充分的展开。\",\n    \"confidence\": 0.95\n  },\n  \"pauses\": {\n    \"presence\": \"none\",\n    \"frequency\": \"none\",\n    \"distribution\": \"none\",\n    \"description\": \"语句连贯流畅，内部未检测到明显的停顿或迟疑。\",\n    \"confidence\": 0.95\n  },\n  \"rhythm_stress\": {\n    \"rhythm\": \"even\",\n    \"stress\": \"moderate\",\n    \"description\": \"节奏均匀平稳，重音分布自然，无突兀的强调点。\",\n    \"confidence\": 0.9\n  },\n  \"voice_quality\": {\n    \"assessment\": \"assessable\",\n    \"features\": [],\n    \"description\": \"声音干净平滑，未听到气声、沙哑、紧绷或颤抖等显著特征。\",\n    \"confidence\": 0.95\n  },\n  \"events\": [\n    {\n      \"position\": \"ending\",\n      \"dimensions\": [\"pitch\"],\n      \"observation\": \"在最后一个词 'jacket' 处，音高出现自然的下降走势。\",\n      \"confidence\": 0.85\n    }\n  ],\n  \"limitations\": []\n}",
     "usage": {
-      "completion_tokens": 654,
+      "completion_tokens": 477,
       "completion_tokens_details": {
-        "text_tokens": 654
+        "text_tokens": 477
       },
       "prompt_tokens": 2257,
       "prompt_tokens_details": {
         "audio_tokens": 16,
-        "cached_tokens": 0,
+        "cached_tokens": 1792,
         "text_tokens": 2241
       },
-      "total_tokens": 2911
+      "total_tokens": 2734
     },
     "returned_model": "qwen3.8-omni-flash",
     "finish_reason": "stop",
@@ -15416,8 +15388,7 @@
       "response_format": {
         "type": "json_object"
       }
-    },
-    "error": "invalid_schema: Additional properties are not allowed ('events' was unexpected)\n\nFailed validating 'additionalProperties' in schema['properties']['pauses']:\n    {'type': 'object',\n     'properties': {'presence': {'en"
+    }
   },
   "s_b2c3b2569cdd97f6": {
     "sample_id": "s_b2c3b2569cdd97f6",
@@ -31362,30 +31333,103 @@
     "model": "qwen3.8-omni-flash",
     "condition": "caption",
     "task": "acoustic",
-    "started_at": "2026-11-28T04:13:12.488063+00:00",
-    "finished_at": "2026-11-28T04:13:18.214671+00:00",
-    "latency_seconds": 5.7266,
-    "attempt_number": 1,
+    "started_at": "2026-11-28T04:24:17.001963+00:00",
+    "finished_at": "2026-11-28T04:24:26.494720+00:00",
+    "latency_seconds": 9.4926,
+    "attempt_number": 2,
     "prompt_sha256": "fff1a937e082ebd5d492ef0f1fb33ae509a07ffb3e7b905b99a3d3353d4e9d12",
     "audio_sha256": "858f814fa2ec22ad585b20676c1cd2d3a71edfdf14ff23f498d1f754c364eada",
     "json_valid": true,
-    "schema_valid": false,
-    "parsed": [],
+    "schema_valid": true,
+    "parsed": {
+      "status": "partial",
+      "pitch": {
+        "level": "low",
+        "variation": "limited",
+        "contour": "mostly_level",
+        "description": "整体音高偏低，起伏很小，句末略有下降趋势。",
+        "confidence": 0.85
+      },
+      "loudness": {
+        "level": "soft",
+        "variation": "limited",
+        "trend": "mostly_stable",
+        "description": "音量轻柔且稳定，接近耳语水平，无明显强弱变化。",
+        "confidence": 0.9
+      },
+      "speaking_rate": {
+        "level": "slow",
+        "trend": "mostly_stable",
+        "articulation": "clear",
+        "description": "语速缓慢，发音清晰但带有明显的气声色彩。",
+        "confidence": 0.85
+      },
+      "pauses": {
+        "presence": "present",
+        "frequency": "occasional",
+        "distribution": "within_phrases",
+        "description": "短语之间存在可闻的停顿，特别是在“I think”之后和“seen this before”之前。",
+        "confidence": 0.9
+      },
+      "rhythm_stress": {
+        "rhythm": "drawn_out",
+        "stress": "weak",
+        "description": "节奏拖沓，音节被拉长，重音对比不显著，整体呈现平缓的低能量状态。",
+        "confidence": 0.8
+      },
+      "voice_quality": {
+        "assessment": "assessable",
+        "features": [
+          "breathy"
+        ],
+        "description": "声音具有明显的粗糙感和气声特征（沙哑），听起来像是年长男性的嗓音。",
+        "confidence": 0.9
+      },
+      "events": [
+        {
+          "position": "beginning",
+          "dimensions": [
+            "pauses"
+          ],
+          "observation": "在说出“I think”后有一个明显的短暂停顿。",
+          "confidence": 0.9
+        },
+        {
+          "position": "middle",
+          "dimensions": [
+            "pauses"
+          ],
+          "observation": "在“this”一词后有另一个清晰的停顿，随后才接上“before”。",
+          "confidence": 0.9
+        },
+        {
+          "position": "throughout",
+          "dimensions": [
+            "voice_quality"
+          ],
+          "observation": "整个语句中伴随着持续的呼吸噪音和声带摩擦产生的粗糙质感。",
+          "confidence": 0.85
+        }
+      ],
+      "limitations": [
+        "音频片段极短且不完整（句子似乎被截断），限制了对其自然韵律模式的全面判断。"
+      ]
+    },
     "transport_failed": false,
     "http_status": 200,
-    "raw_text": "[]",
+    "raw_text": "{\n  \"status\": \"partial\",\n  \"pitch\": {\n    \"level\": \"low\",\n    \"variation\": \"limited\",\n    \"contour\": \"mostly_level\",\n    \"description\": \"整体音高偏低，起伏很小，句末略有下降趋势。\",\n    \"confidence\": 0.85\n  },\n  \"loudness\": {\n    \"level\": \"soft\",\n    \"variation\": \"limited\",\n    \"trend\": \"mostly_stable\",\n    \"description\": \"音量轻柔且稳定，接近耳语水平，无明显强弱变化。\",\n    \"confidence\": 0.9\n  },\n  \"speaking_rate\": {\n    \"level\": \"slow\",\n    \"trend\": \"mostly_stable\",\n    \"articulation\": \"clear\",\n    \"description\": \"语速缓慢，发音清晰但带有明显的气声色彩。\",\n    \"confidence\": 0.85\n  },\n  \"pauses\": {\n    \"presence\": \"present\",\n    \"frequency\": \"occasional\",\n    \"distribution\": \"within_phrases\",\n    \"description\": \"短语之间存在可闻的停顿，特别是在“I think”之后和“seen this before”之前。\",\n    \"confidence\": 0.9\n  },\n  \"rhythm_stress\": {\n    \"rhythm\": \"drawn_out\",\n    \"stress\": \"weak\",\n    \"description\": \"节奏拖沓，音节被拉长，重音对比不显著，整体呈现平缓的低能量状态。\",\n    \"confidence\": 0.8\n  },\n  \"voice_quality\": {\n    \"assessment\": \"assessable\",\n    \"features\": [\n      \"breathy\"\n    ],\n    \"description\": \"声音具有明显的粗糙感和气声特征（沙哑），听起来像是年长男性的嗓音。\",\n    \"confidence\": 0.9\n  },\n  \"events\": [\n    {\n      \"position\": \"beginning\",\n      \"dimensions\": [\n        \"pauses\"\n      ],\n      \"observation\": \"在说出“I think”后有一个明显的短暂停顿。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"position\": \"middle\",\n      \"dimensions\": [\n        \"pauses\"\n      ],\n      \"observation\": \"在“this”一词后有另一个清晰的停顿，随后才接上“before”。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"position\": \"throughout\",\n      \"dimensions\": [\n        \"voice_quality\"\n      ],\n      \"observation\": \"整个语句中伴随着持续的呼吸噪音和声带摩擦产生的粗糙质感。\",\n      \"confidence\": 0.85\n    }\n  ],\n  \"limitations\": [\n    \"音频片段极短且不完整（句子似乎被截断），限制了对其自然韵律模式的全面判断。\"\n  ]\n}",
     "usage": {
-      "completion_tokens": 2,
+      "completion_tokens": 648,
       "completion_tokens_details": {
-        "text_tokens": 2
+        "text_tokens": 648
       },
       "prompt_tokens": 2264,
       "prompt_tokens_details": {
         "audio_tokens": 23,
-        "cached_tokens": 0,
+        "cached_tokens": 1792,
         "text_tokens": 2241
       },
-      "total_tokens": 2266
+      "total_tokens": 2912
     },
     "returned_model": "qwen3.8-omni-flash",
     "finish_reason": "stop",
@@ -31404,8 +31448,7 @@
       "response_format": {
         "type": "json_object"
       }
-    },
-    "error": "invalid_schema: [] is not of type 'object'\n\nFailed validating 'type' in schema:\n    {'type': 'object',\n     'properties': {'status': {'enum': ['ok', 'partial', 'unavailable']},\n                    'pitch': {'type': '"
+    }
   },
   "s_e9df9e8932fd921a": {
     "sample_id": "s_e9df9e8932fd921a",
@@ -32821,85 +32864,68 @@
     "model": "qwen3.8-omni-flash",
     "condition": "caption",
     "task": "acoustic",
-    "started_at": "2026-11-28T04:13:24.723254+00:00",
-    "finished_at": "2026-11-28T04:13:32.262291+00:00",
-    "latency_seconds": 7.539,
-    "attempt_number": 1,
+    "started_at": "2026-11-28T04:24:17.256979+00:00",
+    "finished_at": "2026-11-28T04:24:23.319505+00:00",
+    "latency_seconds": 6.0624,
+    "attempt_number": 2,
     "prompt_sha256": "fff1a937e082ebd5d492ef0f1fb33ae509a07ffb3e7b905b99a3d3353d4e9d12",
     "audio_sha256": "8e4bf97521b3ac1ae27525a56486f40f38c2a23ae0b9b9a6876bbb3ff2875cfc",
     "json_valid": true,
-    "schema_valid": false,
+    "schema_valid": true,
     "parsed": {
       "status": "ok",
       "pitch": {
         "level": "low",
         "variation": "limited",
         "contour": "mostly_level",
-        "description": "说话者音高整体偏低，语调平稳，起伏很小。",
+        "description": "整体音高偏低，起伏较小，句末有轻微下降趋势。",
         "confidence": 0.95
       },
       "loudness": {
         "level": "soft",
         "variation": "limited",
         "trend": "mostly_stable",
-        "description": "音量较轻，接近耳语，全程保持一致的弱强度。",
+        "description": "音量偏轻且平稳，无明显强弱波动。",
         "confidence": 0.95
       },
       "speaking_rate": {
         "level": "slow",
         "trend": "mostly_stable",
         "articulation": "clear",
-        "description": "语速缓慢，每个单词发音清晰且独立，没有明显的连读或吞音。",
-        "confidence": 0.9
+        "description": "语速缓慢，发音清晰但带有松弛感。",
+        "confidence": 0.95
       },
       "pauses": {
-        "presence": "present",
-        "frequency": "occasional",
-        "distribution": "within_phrases",
-        "description": "短语内部存在可听见的停顿，特别是在'eleven'和'o'clock'之间。",
-        "confidence": 0.85
+        "presence": "none",
+        "frequency": "none",
+        "distribution": "none",
+        "description": "语句连贯，未听到明显的内部停顿。",
+        "confidence": 0.95
       },
       "rhythm_stress": {
-        "rhythm": "drawn_out",
+        "rhythm": "even",
         "stress": "weak",
-        "description": "节奏拖沓，音节被拉长；重音对比不明显，各词力度较为均匀。",
-        "confidence": 0.85
+        "description": "节奏均匀平缓，重音对比不显著。",
+        "confidence": 0.9
       },
       "voice_quality": {
         "assessment": "assessable",
         "features": [
           "breathy"
         ],
-        "description": "声音带有明显的气声特征，伴随轻微的沙哑感。",
+        "description": "声音带有明显的气声质感，略显低沉沙哑。",
         "confidence": 0.9
       },
-      "events": [
-        {
-          "position": "beginning",
-          "dimensions": [
-            "loudness",
-            "voice_quality"
-          ],
-          "observation": "起始词'It's'以极低的音量和明显的气声发出。",
-          "confidence": 0.9
-        },
-        {
-          "position": "middle",
-          "dimensions": [
-            "pauses",
-            "speaking_rate"
-          ],
-          "observation": "在'eleven'之后有一个清晰的停顿，随后才说出'o'clock"
-        }
-      ]
+      "events": [],
+      "limitations": []
     },
     "transport_failed": false,
     "http_status": 200,
-    "raw_text": "{\n  \"status\": \"ok\",\n  \"pitch\": {\n    \"level\": \"low\",\n    \"variation\": \"limited\",\n    \"contour\": \"mostly_level\",\n    \"description\": \"说话者音高整体偏低，语调平稳，起伏很小。\",\n    \"confidence\": 0.95\n  },\n  \"loudness\": {\n    \"level\": \"soft\",\n    \"variation\": \"limited\",\n    \"trend\": \"mostly_stable\",\n    \"description\": \"音量较轻，接近耳语，全程保持一致的弱强度。\",\n    \"confidence\": 0.95\n  },\n  \"speaking_rate\": {\n    \"level\": \"slow\",\n    \"trend\": \"mostly_stable\",\n    \"articulation\": \"clear\",\n    \"description\": \"语速缓慢，每个单词发音清晰且独立，没有明显的连读或吞音。\",\n    \"confidence\": 0.9\n  },\n  \"pauses\": {\n    \"presence\": \"present\",\n    \"frequency\": \"occasional\",\n    \"distribution\": \"within_phrases\",\n    \"description\": \"短语内部存在可听见的停顿，特别是在'eleven'和'o'clock'之间。\",\n    \"confidence\": 0.85\n  },\n  \"rhythm_stress\": {\n    \"rhythm\": \"drawn_out\",\n    \"stress\": \"weak\",\n    \"description\": \"节奏拖沓，音节被拉长；重音对比不明显，各词力度较为均匀。\",\n    \"confidence\": 0.85\n  },\n  \"voice_quality\": {\n    \"assessment\": \"assessable\",\n    \"features\": [\n      \"breathy\"\n    ],\n    \"description\": \"声音带有明显的气声特征，伴随轻微的沙哑感。\",\n    \"confidence\": 0.9\n  },\n  \"events\": [\n    {\n      \"position\": \"beginning\",\n      \"dimensions\": [\n        \"loudness\",\n        \"voice_quality\"\n      ],\n      \"observation\": \"起始词'It's'以极低的音量和明显的气声发出。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"position\": \"middle\",\n      \"dimensions\": [\n        \"pauses\",\n        \"speaking_rate\"\n      ],\n      \"observation\": \"在'eleven'之后有一个清晰的停顿，随后才说出'o'clock\"\n    }\n  ]\n}",
+    "raw_text": "{\n  \"status\": \"ok\",\n  \"pitch\": {\n    \"level\": \"low\",\n    \"variation\": \"limited\",\n    \"contour\": \"mostly_level\",\n    \"description\": \"整体音高偏低，起伏较小，句末有轻微下降趋势。\",\n    \"confidence\": 0.95\n  },\n  \"loudness\": {\n    \"level\": \"soft\",\n    \"variation\": \"limited\",\n    \"trend\": \"mostly_stable\",\n    \"description\": \"音量偏轻且平稳，无明显强弱波动。\",\n    \"confidence\": 0.95\n  },\n  \"speaking_rate\": {\n    \"level\": \"slow\",\n    \"trend\": \"mostly_stable\",\n    \"articulation\": \"clear\",\n    \"description\": \"语速缓慢，发音清晰但带有松弛感。\",\n    \"confidence\": 0.95\n  },\n  \"pauses\": {\n    \"presence\": \"none\",\n    \"frequency\": \"none\",\n    \"distribution\": \"none\",\n    \"description\": \"语句连贯，未听到明显的内部停顿。\",\n    \"confidence\": 0.95\n  },\n  \"rhythm_stress\": {\n    \"rhythm\": \"even\",\n    \"stress\": \"weak\",\n    \"description\": \"节奏均匀平缓，重音对比不显著。\",\n    \"confidence\": 0.9\n  },\n  \"voice_quality\": {\n    \"assessment\": \"assessable\",\n    \"features\": [\n      \"breathy\"\n    ],\n    \"description\": \"声音带有明显的气声质感，略显低沉沙哑。\",\n    \"confidence\": 0.9\n  },\n  \"events\": [],\n  \"limitations\": []\n}",
     "usage": {
-      "completion_tokens": 555,
+      "completion_tokens": 398,
       "completion_tokens_details": {
-        "text_tokens": 555
+        "text_tokens": 398
       },
       "prompt_tokens": 2257,
       "prompt_tokens_details": {
@@ -32907,7 +32933,7 @@
         "cached_tokens": 0,
         "text_tokens": 2241
       },
-      "total_tokens": 2812
+      "total_tokens": 2655
     },
     "returned_model": "qwen3.8-omni-flash",
     "finish_reason": "stop",
@@ -32926,8 +32952,7 @@
       "response_format": {
         "type": "json_object"
       }
-    },
-    "error": "invalid_schema: 'limitations' is a required property\n\nFailed validating 'required' in schema:\n    {'type': 'object',\n     'properties': {'status': {'enum': ['ok', 'partial', 'unavailable']},\n                    'pitc"
+    }
   },
   "s_50f3fcf835a1f9dd": {
     "sample_id": "s_50f3fcf835a1f9dd",
@@ -36869,30 +36894,76 @@
     "model": "qwen3.8-omni-flash",
     "condition": "caption",
     "task": "acoustic",
-    "started_at": "2026-11-28T04:14:00.499959+00:00",
-    "finished_at": "2026-11-28T04:14:01.770956+00:00",
-    "latency_seconds": 1.271,
-    "attempt_number": 1,
+    "started_at": "2026-11-28T04:24:17.511829+00:00",
+    "finished_at": "2026-11-28T04:24:24.070362+00:00",
+    "latency_seconds": 6.5584,
+    "attempt_number": 2,
     "prompt_sha256": "fff1a937e082ebd5d492ef0f1fb33ae509a07ffb3e7b905b99a3d3353d4e9d12",
     "audio_sha256": "f88558c8e48beabd279269abfe75afece3fe2763b1a1c213835316e44db77099",
     "json_valid": true,
-    "schema_valid": false,
-    "parsed": [],
+    "schema_valid": true,
+    "parsed": {
+      "status": "ok",
+      "pitch": {
+        "level": "mid",
+        "variation": "limited",
+        "contour": "mostly_level",
+        "description": "音高处于中等水平，整段话语的音高变化幅度较小，走势基本平稳。",
+        "confidence": 0.95
+      },
+      "loudness": {
+        "level": "soft",
+        "variation": "limited",
+        "trend": "mostly_stable",
+        "description": "感知音量偏轻，接近耳语或轻声说话的状态，全程没有明显的强弱起伏。",
+        "confidence": 0.95
+      },
+      "speaking_rate": {
+        "level": "slow",
+        "trend": "mostly_stable",
+        "articulation": "clear",
+        "description": "语速缓慢且均匀，每个单词都发音清晰，没有连读或吞音现象。",
+        "confidence": 0.95
+      },
+      "pauses": {
+        "presence": "none",
+        "frequency": "none",
+        "distribution": "none",
+        "description": "在可辨识的主要语音段落内未听到停顿。",
+        "confidence": 0.95
+      },
+      "rhythm_stress": {
+        "rhythm": "even",
+        "stress": "weak",
+        "description": "节奏均匀平缓，音节间的重音对比不显著，整体呈现平铺直叙的模式。",
+        "confidence": 0.9
+      },
+      "voice_quality": {
+        "assessment": "assessable",
+        "features": [
+          "breathy"
+        ],
+        "description": "声音带有明显的气声质感，发声松弛，未听到粗糙、嘶哑等其他显著特征。",
+        "confidence": 0.95
+      },
+      "events": [],
+      "limitations": []
+    },
     "transport_failed": false,
     "http_status": 200,
-    "raw_text": "[]",
+    "raw_text": "{\n  \"status\": \"ok\",\n  \"pitch\": {\n    \"level\": \"mid\",\n    \"variation\": \"limited\",\n    \"contour\": \"mostly_level\",\n    \"description\": \"音高处于中等水平，整段话语的音高变化幅度较小，走势基本平稳。\",\n    \"confidence\": 0.95\n  },\n  \"loudness\": {\n    \"level\": \"soft\",\n    \"variation\": \"limited\",\n    \"trend\": \"mostly_stable\",\n    \"description\": \"感知音量偏轻，接近耳语或轻声说话的状态，全程没有明显的强弱起伏。\",\n    \"confidence\": 0.95\n  },\n  \"speaking_rate\": {\n    \"level\": \"slow\",\n    \"trend\": \"mostly_stable\",\n    \"articulation\": \"clear\",\n    \"description\": \"语速缓慢且均匀，每个单词都发音清晰，没有连读或吞音现象。\",\n    \"confidence\": 0.95\n  },\n  \"pauses\": {\n    \"presence\": \"none\",\n    \"frequency\": \"none\",\n    \"distribution\": \"none\",\n    \"description\": \"在可辨识的主要语音段落内未听到停顿。\",\n    \"confidence\": 0.95\n  },\n  \"rhythm_stress\": {\n    \"rhythm\": \"even\",\n    \"stress\": \"weak\",\n    \"description\": \"节奏均匀平缓，音节间的重音对比不显著，整体呈现平铺直叙的模式。\",\n    \"confidence\": 0.9\n  },\n  \"voice_quality\": {\n    \"assessment\": \"assessable\",\n    \"features\": [\n      \"breathy\"\n    ],\n    \"description\": \"声音带有明显的气声质感，发声松弛，未听到粗糙、嘶哑等其他显著特征。\",\n    \"confidence\": 0.95\n  },\n  \"events\": [],\n  \"limitations\": []\n}",
     "usage": {
-      "completion_tokens": 2,
+      "completion_tokens": 442,
       "completion_tokens_details": {
-        "text_tokens": 2
+        "text_tokens": 442
       },
       "prompt_tokens": 2250,
       "prompt_tokens_details": {
         "audio_tokens": 9,
-        "cached_tokens": 0,
+        "cached_tokens": 1792,
         "text_tokens": 2241
       },
-      "total_tokens": 2252
+      "total_tokens": 2692
     },
     "returned_model": "qwen3.8-omni-flash",
     "finish_reason": "stop",
@@ -36911,8 +36982,7 @@
       "response_format": {
         "type": "json_object"
       }
-    },
-    "error": "invalid_schema: [] is not of type 'object'\n\nFailed validating 'type' in schema:\n    {'type': 'object',\n     'properties': {'status': {'enum': ['ok', 'partial', 'unavailable']},\n                    'pitch': {'type': '"
+    }
   },
   "s_13680f074883622c": {
     "sample_id": "s_13680f074883622c",
@@ -39114,22 +39184,68 @@
     "model": "qwen3.8-omni-flash",
     "condition": "caption",
     "task": "acoustic",
-    "started_at": "2026-11-28T04:14:22.115161+00:00",
-    "finished_at": "2026-11-28T04:14:23.537504+00:00",
-    "latency_seconds": 1.4223,
-    "attempt_number": 1,
+    "started_at": "2026-11-28T04:24:17.766847+00:00",
+    "finished_at": "2026-11-28T04:24:23.826057+00:00",
+    "latency_seconds": 6.0591,
+    "attempt_number": 2,
     "prompt_sha256": "fff1a937e082ebd5d492ef0f1fb33ae509a07ffb3e7b905b99a3d3353d4e9d12",
     "audio_sha256": "f5550e03dd48eabf81c950e8d7fb19c27cbec24f050d6a5cc2d846529a71d289",
     "json_valid": true,
-    "schema_valid": false,
-    "parsed": [],
+    "schema_valid": true,
+    "parsed": {
+      "status": "ok",
+      "pitch": {
+        "level": "mid",
+        "variation": "limited",
+        "contour": "mostly_level",
+        "description": "音高处于中等区域，整段发音过程中起伏很小，走势基本平稳。",
+        "confidence": 0.9
+      },
+      "loudness": {
+        "level": "soft",
+        "variation": "limited",
+        "trend": "mostly_stable",
+        "description": "感知音量偏轻，整体保持稳定，没有明显的强弱变化。",
+        "confidence": 0.85
+      },
+      "speaking_rate": {
+        "level": "slow",
+        "trend": "mostly_stable",
+        "articulation": "clear",
+        "description": "语速缓慢且均匀，每个音节都清晰发出，没有连读或弱化现象。",
+        "confidence": 0.9
+      },
+      "pauses": {
+        "presence": "none",
+        "frequency": "none",
+        "distribution": "none",
+        "description": "在可辨识的语音片段内未听到停顿。",
+        "confidence": 0.9
+      },
+      "rhythm_stress": {
+        "rhythm": "even",
+        "stress": "weak",
+        "description": "节奏均匀平缓，相邻音节间的重音对比不显著。",
+        "confidence": 0.85
+      },
+      "voice_quality": {
+        "assessment": "assessable",
+        "features": [
+          "breathy"
+        ],
+        "description": "声音带有明显的气声质感，发声轻柔。",
+        "confidence": 0.9
+      },
+      "events": [],
+      "limitations": []
+    },
     "transport_failed": false,
     "http_status": 200,
-    "raw_text": "[]",
+    "raw_text": "{\n  \"status\": \"ok\",\n  \"pitch\": {\n    \"level\": \"mid\",\n    \"variation\": \"limited\",\n    \"contour\": \"mostly_level\",\n    \"description\": \"音高处于中等区域，整段发音过程中起伏很小，走势基本平稳。\",\n    \"confidence\": 0.9\n  },\n  \"loudness\": {\n    \"level\": \"soft\",\n    \"variation\": \"limited\",\n    \"trend\": \"mostly_stable\",\n    \"description\": \"感知音量偏轻，整体保持稳定，没有明显的强弱变化。\",\n    \"confidence\": 0.85\n  },\n  \"speaking_rate\": {\n    \"level\": \"slow\",\n    \"trend\": \"mostly_stable\",\n    \"articulation\": \"clear\",\n    \"description\": \"语速缓慢且均匀，每个音节都清晰发出，没有连读或弱化现象。\",\n    \"confidence\": 0.9\n  },\n  \"pauses\": {\n    \"presence\": \"none\",\n    \"frequency\": \"none\",\n    \"distribution\": \"none\",\n    \"description\": \"在可辨识的语音片段内未听到停顿。\",\n    \"confidence\": 0.9\n  },\n  \"rhythm_stress\": {\n    \"rhythm\": \"even\",\n    \"stress\": \"weak\",\n    \"description\": \"节奏均匀平缓，相邻音节间的重音对比不显著。\",\n    \"confidence\": 0.85\n  },\n  \"voice_quality\": {\n    \"assessment\": \"assessable\",\n    \"features\": [\n      \"breathy\"\n    ],\n    \"description\": \"声音带有明显的气声质感，发声轻柔。\",\n    \"confidence\": 0.9\n  },\n  \"events\": [],\n  \"limitations\": []\n}",
     "usage": {
-      "completion_tokens": 2,
+      "completion_tokens": 412,
       "completion_tokens_details": {
-        "text_tokens": 2
+        "text_tokens": 412
       },
       "prompt_tokens": 2250,
       "prompt_tokens_details": {
@@ -39137,7 +39253,7 @@
         "cached_tokens": 0,
         "text_tokens": 2241
       },
-      "total_tokens": 2252
+      "total_tokens": 2662
     },
     "returned_model": "qwen3.8-omni-flash",
     "finish_reason": "stop",
@@ -39156,8 +39272,7 @@
       "response_format": {
         "type": "json_object"
       }
-    },
-    "error": "invalid_schema: [] is not of type 'object'\n\nFailed validating 'type' in schema:\n    {'type': 'object',\n     'properties': {'status': {'enum': ['ok', 'partial', 'unavailable']},\n                    'pitch': {'type': '"
+    }
   },
   "s_7bc200e0fc563e4d": {
     "sample_id": "s_7bc200e0fc563e4d",

@@ -37,13 +37,13 @@ def qwen(model,audio,prompt,key,task):
             for c in e.get('choices',[]):text+=c.get('delta',{}).get('content') or '';finish=c.get('finish_reason') or finish
     return {'http_status':200,'raw_text':text,'events':events,'usage':usage,'returned_model':returned,'finish_reason':finish,'parameters':{k:v for k,v in payload.items() if k!='messages'}}
 
-def execute(model,condition,sample,limiter,retry_failed=False):
+def execute(model,condition,sample,limiter,retry_failed=False,retry_invalid_caption=False):
     task='acoustic' if condition=='caption' else 'emotion';sid=sample['sample_id']
     folder=EXP/'captions' if task=='acoustic' else EXP/'results'/model/condition
     path=folder/(sid+'.json')
     if path.exists():
         previous=json.loads(path.read_text())
-        if not (retry_failed and previous.get('transport_failed')):return
+        if not ((retry_failed and previous.get('transport_failed')) or (task=='acoustic' and retry_invalid_caption and not previous['schema_valid'])):return
     prompt=(EXP/'prompts'/('acoustic.txt' if task=='acoustic' else 'emotion.txt')).read_text()
     audio_path=ROOT/'evaluation'/sample['audio'] if task=='acoustic' else EXP/'audio'/sample['variants'][condition]['wav']
     key=keys()['step' if model.startswith('step') else 'qwen']
@@ -73,10 +73,10 @@ def execute(model,condition,sample,limiter,retry_failed=False):
         return
 
 def main():
-    p=argparse.ArgumentParser();p.add_argument('--mode',choices=['caption','emotion'],required=True);p.add_argument('--limit',type=int,default=512);p.add_argument('--retry-failed',action='store_true');p.add_argument('--conditions',nargs='*');args=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument('--mode',choices=['caption','emotion'],required=True);p.add_argument('--limit',type=int,default=512);p.add_argument('--retry-failed',action='store_true');p.add_argument('--retry-invalid-caption',action='store_true');p.add_argument('--conditions',nargs='*');args=p.parse_args()
     if args.mode=='caption':
         samples=json.loads((ROOT/'evaluation/manifest.json').read_text())[:args.limit];limiter=Limiter(.25)
-        with cf.ThreadPoolExecutor(max_workers=8) as pool:list(pool.map(lambda s:execute(MODELS[0],'caption',s,limiter,args.retry_failed),samples))
+        with cf.ThreadPoolExecutor(max_workers=8) as pool:list(pool.map(lambda s:execute(MODELS[0],'caption',s,limiter,args.retry_failed,args.retry_invalid_caption),samples))
     else:
         samples=json.loads((EXP/'manifest.json').read_text())[:args.limit];rng=random.Random(20261129);rng.shuffle(samples)
         jobs=[]
