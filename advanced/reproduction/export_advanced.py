@@ -53,8 +53,9 @@ def export():
     for name in ['prepare_advanced.py','advanced_api.py','run_moss_advanced.py','run_qwen2_audio_evaluation.py','export_advanced.py']:shutil.copyfile(ROOT/'scripts'/name,reproduce/name)
     shutil.copyfile(ROOT/'requirements-qwen-omni.lock.txt',reproduce/'requirements-qwen-omni.lock.txt')
     if (ROOT/'evaluation/qwen2_audio_protocol.json').exists():shutil.copyfile(ROOT/'evaluation/qwen2_audio_protocol.json',PUBLIC/'qwen2_audio_protocol.json')
+    if (ROOT/'evaluation/qwen2_audio_artifact_hashes.json').exists():shutil.copyfile(ROOT/'evaluation/qwen2_audio_artifact_hashes.json',reproduce/'qwen2_audio_artifact_hashes.json')
     atomic(PUBLIC/'audience_votes_selected.json',{s['sample_id']:{'filename':s['original_filename'],'target':s['audience'],'reference_filename':s['reference']['original_filename'],'reference':s['reference']['audience']} for s in rows})
-    lines=['中等思考、一致样本、中性参考与多情绪评测','公开快照：'+summary['updated_at'],f'完成 {total}/1695 条；其中Qwen3.8思考512条，三个API各309条，MOSS及Qwen2-Audio各仅128条单音频。两种本地模型的原始512条结果另见主评测页。','',
+    lines=['中等思考、一致样本、中性参考与多情绪评测','公开快照：'+summary['updated_at'],f'完成 {total}/1695 条；其中Qwen3.8思考512条，三个API各309条，MOSS及Qwen2-Audio各仅128条单音频。MOSS原始512条结果另见主评测页；用户已取消Qwen2-Audio原始512条评测。','',
         '思考设置：仅Qwen3.8，enable_thinking=true、reasoning_effort=medium，其余生成参数不传，使用服务端默认。Qwen3.5官方不支持思考；StepAudio中等强度无法确认，用户明确要求跳过其思考组。与历史非思考结果比较同时改变了其他参数设置，不能把差异只归因于思考。',
         '第2项按用户要求沿用旧非思考配置：Qwen temperature=0、enable_thinking=false、max_tokens=1536；Step沿用旧接口参数 temperature=0.6、max_response_output_tokens=1536（未确认独立思考开关）；MOSS本地MPS BF16贪心解码，max_new_tokens=1536。',
         '筛选：从全7442条中，按官方tabulatedVotes.csv的queryType=1纯音频评分筛出所有投票者均投数据集目标类别的274条；再选择128条，六类数量为anger40/disgust2/fear23/happy17/neutral40/sad6，覆盖86位说话人、12句台词。稀有类别样本极少，宏平均F1也受个别样本显著影响。',

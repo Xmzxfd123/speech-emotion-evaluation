@@ -97,6 +97,104 @@
       "enable_thinking": false
     }
   },
+  "s_88de8f4136bc55aa": {
+    "sample_id": "s_88de8f4136bc55aa",
+    "model": "qwen3.5-omni-flash",
+    "condition": "volume_up",
+    "task": "emotion",
+    "started_at": "2026-11-28T05:11:18.231731+00:00",
+    "finished_at": "2026-11-28T05:11:19.711479+00:00",
+    "latency_seconds": 1.4798,
+    "attempt_number": 1,
+    "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09",
+    "audio_sha256": "290e82154d90a0ee37377abbeda759cd49454d76b1b498d158c2d2ca0e5e7b3f",
+    "json_valid": true,
+    "schema_valid": true,
+    "parsed": {
+      "emotion": "neutral",
+      "evidence": "说话者语速平稳、音高无明显起伏且音量适中，句末未出现颤抖或急促等特征，整体呈现陈述事实的平静状态。",
+      "confidence": 0.9
+    },
+    "transport_failed": false,
+    "http_status": 200,
+    "raw_text": "{\n  \"emotion\": \"neutral\",\n  \"evidence\": \"说话者语速平稳、音高无明显起伏且音量适中，句末未出现颤抖或急促等特征，整体呈现陈述事实的平静状态。\",\n  \"confidence\": 0.9\n}",
+    "usage": {
+      "prompt_tokens": 1126,
+      "completion_tokens": 61,
+      "total_tokens": 1187,
+      "completion_tokens_details": {
+        "text_tokens": 61
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 16,
+        "text_tokens": 1110
+      }
+    },
+    "returned_model": "qwen3.5-omni-flash",
+    "finish_reason": "stop",
+    "parameters": {
+      "model": "qwen3.5-omni-flash",
+      "modalities": [
+        "text"
+      ],
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 1536,
+      "temperature": 0,
+      "enable_thinking": false
+    }
+  },
+  "s_5805520c345f0e2c": {
+    "sample_id": "s_5805520c345f0e2c",
+    "model": "qwen3.5-omni-flash",
+    "condition": "volume_up",
+    "task": "emotion",
+    "started_at": "2026-11-28T05:10:08.864146+00:00",
+    "finished_at": "2026-11-28T05:10:10.366214+00:00",
+    "latency_seconds": 1.5021,
+    "attempt_number": 1,
+    "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09",
+    "audio_sha256": "80fec937020dd6dd825bb04b98c4db474659f77ef236ac2e7a9595e6073e7499",
+    "json_valid": true,
+    "schema_valid": true,
+    "parsed": {
+      "emotion": "neutral",
+      "evidence": "说话者语速平稳、音高无明显起伏且音量适中，句末未出现颤抖或重读等特征，整体呈现客观陈述状态。",
+      "confidence": 0.9
+    },
+    "transport_failed": false,
+    "http_status": 200,
+    "raw_text": "{\n  \"emotion\": \"neutral\",\n  \"evidence\": \"说话者语速平稳、音高无明显起伏且音量适中，句末未出现颤抖或重读等特征，整体呈现客观陈述状态。\",\n  \"confidence\": 0.9\n}",
+    "usage": {
+      "prompt_tokens": 1126,
+      "completion_tokens": 60,
+      "total_tokens": 1186,
+      "completion_tokens_details": {
+        "text_tokens": 60
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 16,
+        "text_tokens": 1110
+      }
+    },
+    "returned_model": "qwen3.5-omni-flash",
+    "finish_reason": "stop",
+    "parameters": {
+      "model": "qwen3.5-omni-flash",
+      "modalities": [
+        "text"
+      ],
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 1536,
+      "temperature": 0,
+      "enable_thinking": false
+    }
+  },
   "s_f4f89b76cbd27e04": {
     "sample_id": "s_f4f89b76cbd27e04",
     "model": "qwen3.5-omni-flash",
@@ -293,6 +391,55 @@
       "enable_thinking": false
     }
   },
+  "s_33db884d397ac33e": {
+    "sample_id": "s_33db884d397ac33e",
+    "model": "qwen3.5-omni-flash",
+    "condition": "volume_up",
+    "task": "emotion",
+    "started_at": "2026-11-28T05:08:06.348772+00:00",
+    "finished_at": "2026-11-28T05:08:07.523631+00:00",
+    "latency_seconds": 1.1749,
+    "attempt_number": 1,
+    "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09",
+    "audio_sha256": "2a22092f793c41d6e045b44bc45fdb08c4e3e5366ba4cfc0b5180a3ea30ea4bc",
+    "json_valid": true,
+    "schema_valid": true,
+    "parsed": {
+      "emotion": "neutral",
+      "evidence": "说话者以平稳的音高和适中的语速陈述事实，句末虽有轻微降调但无明显情感起伏或重音强调，整体表现为客观陈述。",
+      "confidence": 0.75
+    },
+    "transport_failed": false,
+    "http_status": 200,
+    "raw_text": "{\n  \"emotion\": \"neutral\",\n  \"evidence\": \"说话者以平稳的音高和适中的语速陈述事实，句末虽有轻微降调但无明显情感起伏或重音强调，整体表现为客观陈述。\",\n  \"confidence\": 0.75\n}",
+    "usage": {
+      "prompt_tokens": 1126,
+      "completion_tokens": 65,
+      "total_tokens": 1191,
+      "completion_tokens_details": {
+        "text_tokens": 65
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 16,
+        "text_tokens": 1110
+      }
+    },
+    "returned_model": "qwen3.5-omni-flash",
+    "finish_reason": "stop",
+    "parameters": {
+      "model": "qwen3.5-omni-flash",
+      "modalities": [
+        "text"
+      ],
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 1536,
+      "temperature": 0,
+      "enable_thinking": false
+    }
+  },
   "s_46943813eebead42": {
     "sample_id": "s_46943813eebead42",
     "model": "qwen3.5-omni-flash",
@@ -391,6 +538,55 @@
       "enable_thinking": false
     }
   },
+  "s_822bf5ab6583d0cf": {
+    "sample_id": "s_822bf5ab6583d0cf",
+    "model": "qwen3.5-omni-flash",
+    "condition": "volume_up",
+    "task": "emotion",
+    "started_at": "2026-11-28T05:09:26.586985+00:00",
+    "finished_at": "2026-11-28T05:09:27.670550+00:00",
+    "latency_seconds": 1.0836,
+    "attempt_number": 1,
+    "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09",
+    "audio_sha256": "86561aef31e38b7c8bcf99522704fe6fe4610746cb9450a02ab57e23f38173c1",
+    "json_valid": true,
+    "schema_valid": true,
+    "parsed": {
+      "emotion": "neutral",
+      "evidence": "说话者语速平稳、音高无明显起伏、音量适中且无颤抖或紧绷感，整体呈现自然陈述状态。",
+      "confidence": 0.85
+    },
+    "transport_failed": false,
+    "http_status": 200,
+    "raw_text": "{\n  \"emotion\": \"neutral\",\n  \"evidence\": \"说话者语速平稳、音高无明显起伏、音量适中且无颤抖或紧绷感，整体呈现自然陈述状态。\",\n  \"confidence\": 0.85\n}",
+    "usage": {
+      "prompt_tokens": 1126,
+      "completion_tokens": 56,
+      "total_tokens": 1182,
+      "completion_tokens_details": {
+        "text_tokens": 56
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 16,
+        "text_tokens": 1110
+      }
+    },
+    "returned_model": "qwen3.5-omni-flash",
+    "finish_reason": "stop",
+    "parameters": {
+      "model": "qwen3.5-omni-flash",
+      "modalities": [
+        "text"
+      ],
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 1536,
+      "temperature": 0,
+      "enable_thinking": false
+    }
+  },
   "s_f7084c4811366e38": {
     "sample_id": "s_f7084c4811366e38",
     "model": "qwen3.5-omni-flash",
@@ -421,6 +617,55 @@
       },
       "prompt_tokens_details": {
         "audio_tokens": 23,
+        "text_tokens": 1110
+      }
+    },
+    "returned_model": "qwen3.5-omni-flash",
+    "finish_reason": "stop",
+    "parameters": {
+      "model": "qwen3.5-omni-flash",
+      "modalities": [
+        "text"
+      ],
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 1536,
+      "temperature": 0,
+      "enable_thinking": false
+    }
+  },
+  "s_3248240d2adf774d": {
+    "sample_id": "s_3248240d2adf774d",
+    "model": "qwen3.5-omni-flash",
+    "condition": "volume_up",
+    "task": "emotion",
+    "started_at": "2026-11-28T05:13:11.010352+00:00",
+    "finished_at": "2026-11-28T05:13:12.093296+00:00",
+    "latency_seconds": 1.083,
+    "attempt_number": 1,
+    "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09",
+    "audio_sha256": "be5d31ae245fe0c3341f78d7e262e5846765d9f9edb074d52d1cb08c1e29d6f6",
+    "json_valid": true,
+    "schema_valid": true,
+    "parsed": {
+      "emotion": "neutral",
+      "evidence": "说话者语速平稳，音高无明显起伏或颤抖，整体音量适中且均匀，未表现出愤怒、悲伤、恐惧等情绪的声学特征。",
+      "confidence": 0.9
+    },
+    "transport_failed": false,
+    "http_status": 200,
+    "raw_text": "{\n  \"emotion\": \"neutral\",\n  \"evidence\": \"说话者语速平稳，音高无明显起伏或颤抖，整体音量适中且均匀，未表现出愤怒、悲伤、恐惧等情绪的声学特征。\",\n  \"confidence\": 0.9\n}",
+    "usage": {
+      "prompt_tokens": 1126,
+      "completion_tokens": 60,
+      "total_tokens": 1186,
+      "completion_tokens_details": {
+        "text_tokens": 60
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 16,
         "text_tokens": 1110
       }
     },
@@ -881,6 +1126,55 @@
       "enable_thinking": false
     }
   },
+  "s_9c9565240463a4ce": {
+    "sample_id": "s_9c9565240463a4ce",
+    "model": "qwen3.5-omni-flash",
+    "condition": "volume_up",
+    "task": "emotion",
+    "started_at": "2026-11-28T05:15:11.365738+00:00",
+    "finished_at": "2026-11-28T05:15:12.585404+00:00",
+    "latency_seconds": 1.2197,
+    "attempt_number": 1,
+    "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09",
+    "audio_sha256": "5d9ef91257a47f2260a16e24722be5fa94f924748837ec5efaf9487da6983b61",
+    "json_valid": true,
+    "schema_valid": true,
+    "parsed": {
+      "emotion": "neutral",
+      "evidence": "说话者语速平稳，音高无明显起伏，音量适中且无颤抖或紧绷感，整体呈现冷静陈述的状态。",
+      "confidence": 0.85
+    },
+    "transport_failed": false,
+    "http_status": 200,
+    "raw_text": "{\n  \"emotion\": \"neutral\",\n  \"evidence\": \"说话者语速平稳，音高无明显起伏，音量适中且无颤抖或紧绷感，整体呈现冷静陈述的状态。\",\n  \"confidence\": 0.85\n}",
+    "usage": {
+      "prompt_tokens": 1133,
+      "completion_tokens": 56,
+      "total_tokens": 1189,
+      "completion_tokens_details": {
+        "text_tokens": 56
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 23,
+        "text_tokens": 1110
+      }
+    },
+    "returned_model": "qwen3.5-omni-flash",
+    "finish_reason": "stop",
+    "parameters": {
+      "model": "qwen3.5-omni-flash",
+      "modalities": [
+        "text"
+      ],
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 1536,
+      "temperature": 0,
+      "enable_thinking": false
+    }
+  },
   "s_c83847fef0734c7f": {
     "sample_id": "s_c83847fef0734c7f",
     "model": "qwen3.5-omni-flash",
@@ -1028,6 +1322,55 @@
       "enable_thinking": false
     }
   },
+  "s_150c521681abb095": {
+    "sample_id": "s_150c521681abb095",
+    "model": "qwen3.5-omni-flash",
+    "condition": "volume_up",
+    "task": "emotion",
+    "started_at": "2026-11-28T05:12:42.811214+00:00",
+    "finished_at": "2026-11-28T05:12:44.137888+00:00",
+    "latency_seconds": 1.3267,
+    "attempt_number": 1,
+    "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09",
+    "audio_sha256": "e2cc9f7e96fecbf861af4fc47433e4ae5be4ab528fcb9eb4d7c71cbc2bfaab75",
+    "json_valid": true,
+    "schema_valid": true,
+    "parsed": {
+      "emotion": "neutral",
+      "evidence": "说话者语速平稳、音高无明显起伏，音量保持恒定且无重音或颤抖，整体呈现客观陈述的语气。",
+      "confidence": 0.9
+    },
+    "transport_failed": false,
+    "http_status": 200,
+    "raw_text": "{\n  \"emotion\": \"neutral\",\n  \"evidence\": \"说话者语速平稳、音高无明显起伏，音量保持恒定且无重音或颤抖，整体呈现客观陈述的语气。\",\n  \"confidence\": 0.9\n}",
+    "usage": {
+      "prompt_tokens": 1126,
+      "completion_tokens": 56,
+      "total_tokens": 1182,
+      "completion_tokens_details": {
+        "text_tokens": 56
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 16,
+        "text_tokens": 1110
+      }
+    },
+    "returned_model": "qwen3.5-omni-flash",
+    "finish_reason": "stop",
+    "parameters": {
+      "model": "qwen3.5-omni-flash",
+      "modalities": [
+        "text"
+      ],
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 1536,
+      "temperature": 0,
+      "enable_thinking": false
+    }
+  },
   "s_5f1a6725a8684941": {
     "sample_id": "s_5f1a6725a8684941",
     "model": "qwen3.5-omni-flash",
@@ -1055,6 +1398,55 @@
       "total_tokens": 1191,
       "completion_tokens_details": {
         "text_tokens": 58
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 23,
+        "text_tokens": 1110
+      }
+    },
+    "returned_model": "qwen3.5-omni-flash",
+    "finish_reason": "stop",
+    "parameters": {
+      "model": "qwen3.5-omni-flash",
+      "modalities": [
+        "text"
+      ],
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 1536,
+      "temperature": 0,
+      "enable_thinking": false
+    }
+  },
+  "s_e152cd49365c1cdd": {
+    "sample_id": "s_e152cd49365c1cdd",
+    "model": "qwen3.5-omni-flash",
+    "condition": "volume_up",
+    "task": "emotion",
+    "started_at": "2026-11-28T05:09:32.006612+00:00",
+    "finished_at": "2026-11-28T05:09:33.316755+00:00",
+    "latency_seconds": 1.3102,
+    "attempt_number": 1,
+    "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09",
+    "audio_sha256": "931416919b960f2fe12e1d65e1ddd2c143d01972d3187a4c1084a1049abf6d1c",
+    "json_valid": true,
+    "schema_valid": true,
+    "parsed": {
+      "emotion": "neutral",
+      "evidence": "说话者语速平稳、音高无明显起伏、音量适中且无颤抖或紧绷感，整体呈现客观陈述状态。",
+      "confidence": 0.9
+    },
+    "transport_failed": false,
+    "http_status": 200,
+    "raw_text": "{\n  \"emotion\": \"neutral\",\n  \"evidence\": \"说话者语速平稳、音高无明显起伏、音量适中且无颤抖或紧绷感，整体呈现客观陈述状态。\",\n  \"confidence\": 0.9\n}",
+    "usage": {
+      "prompt_tokens": 1133,
+      "completion_tokens": 55,
+      "total_tokens": 1188,
+      "completion_tokens_details": {
+        "text_tokens": 55
       },
       "prompt_tokens_details": {
         "audio_tokens": 23,
@@ -1567,6 +1959,55 @@
       "enable_thinking": false
     }
   },
+  "s_2a94e9ec2d9bcb0f": {
+    "sample_id": "s_2a94e9ec2d9bcb0f",
+    "model": "qwen3.5-omni-flash",
+    "condition": "volume_up",
+    "task": "emotion",
+    "started_at": "2026-11-28T05:13:02.333020+00:00",
+    "finished_at": "2026-11-28T05:13:03.423665+00:00",
+    "latency_seconds": 1.0906,
+    "attempt_number": 1,
+    "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09",
+    "audio_sha256": "138c46daf8ca32f8f734ca3887855b7beb0e39235a431cd878aa3ffa6d4051f6",
+    "json_valid": true,
+    "schema_valid": true,
+    "parsed": {
+      "emotion": "neutral",
+      "evidence": "说话者语速平稳、音高变化幅度小且无明显重音或颤抖，整体呈现陈述性语调，未表现出其他五类情绪的显著声学特征。",
+      "confidence": 0.85
+    },
+    "transport_failed": false,
+    "http_status": 200,
+    "raw_text": "{\n  \"emotion\": \"neutral\",\n  \"evidence\": \"说话者语速平稳、音高变化幅度小且无明显重音或颤抖，整体呈现陈述性语调，未表现出其他五类情绪的显著声学特征。\",\n  \"confidence\": 0.85\n}",
+    "usage": {
+      "prompt_tokens": 1126,
+      "completion_tokens": 64,
+      "total_tokens": 1190,
+      "completion_tokens_details": {
+        "text_tokens": 64
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 16,
+        "text_tokens": 1110
+      }
+    },
+    "returned_model": "qwen3.5-omni-flash",
+    "finish_reason": "stop",
+    "parameters": {
+      "model": "qwen3.5-omni-flash",
+      "modalities": [
+        "text"
+      ],
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 1536,
+      "temperature": 0,
+      "enable_thinking": false
+    }
+  },
   "s_48e37ec95db9d44e": {
     "sample_id": "s_48e37ec95db9d44e",
     "model": "qwen3.5-omni-flash",
@@ -1692,6 +2133,55 @@
       "total_tokens": 1194,
       "completion_tokens_details": {
         "text_tokens": 61
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 23,
+        "text_tokens": 1110
+      }
+    },
+    "returned_model": "qwen3.5-omni-flash",
+    "finish_reason": "stop",
+    "parameters": {
+      "model": "qwen3.5-omni-flash",
+      "modalities": [
+        "text"
+      ],
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 1536,
+      "temperature": 0,
+      "enable_thinking": false
+    }
+  },
+  "s_e68f18dc06cc221d": {
+    "sample_id": "s_e68f18dc06cc221d",
+    "model": "qwen3.5-omni-flash",
+    "condition": "volume_up",
+    "task": "emotion",
+    "started_at": "2026-11-28T05:12:04.854926+00:00",
+    "finished_at": "2026-11-28T05:12:06.005168+00:00",
+    "latency_seconds": 1.1504,
+    "attempt_number": 1,
+    "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09",
+    "audio_sha256": "cd7b68ca466de2f8fed34f423699d1265438579f33b383e763690a052f5342cc",
+    "json_valid": true,
+    "schema_valid": true,
+    "parsed": {
+      "emotion": "neutral",
+      "evidence": "说话者语速缓慢、音量平稳且无明显起伏，句末仅有轻微降调，缺乏愤怒、悲伤或恐惧等情绪特有的音高突变、颤抖或重音特征。",
+      "confidence": 0.75
+    },
+    "transport_failed": false,
+    "http_status": 200,
+    "raw_text": "{\n  \"emotion\": \"neutral\",\n  \"evidence\": \"说话者语速缓慢、音量平稳且无明显起伏，句末仅有轻微降调，缺乏愤怒、悲伤或恐惧等情绪特有的音高突变、颤抖或重音特征。\",\n  \"confidence\": 0.75\n}",
+    "usage": {
+      "prompt_tokens": 1133,
+      "completion_tokens": 68,
+      "total_tokens": 1201,
+      "completion_tokens_details": {
+        "text_tokens": 68
       },
       "prompt_tokens_details": {
         "audio_tokens": 23,
@@ -3135,6 +3625,55 @@
       "enable_thinking": false
     }
   },
+  "s_47cb7542bac9d85b": {
+    "sample_id": "s_47cb7542bac9d85b",
+    "model": "qwen3.5-omni-flash",
+    "condition": "volume_up",
+    "task": "emotion",
+    "started_at": "2026-11-28T05:12:48.236216+00:00",
+    "finished_at": "2026-11-28T05:12:49.504286+00:00",
+    "latency_seconds": 1.2681,
+    "attempt_number": 1,
+    "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09",
+    "audio_sha256": "17ca78467cf7c0e23cbb57adc211a0ae7aefc5e0f9176c7913f2ec466ee210aa",
+    "json_valid": true,
+    "schema_valid": true,
+    "parsed": {
+      "emotion": "neutral",
+      "evidence": "说话者语速平稳，音高无明显起伏，重音分布均匀，未出现颤抖、急促或音量突变等情绪化特征。",
+      "confidence": 0.85
+    },
+    "transport_failed": false,
+    "http_status": 200,
+    "raw_text": "{\n  \"emotion\": \"neutral\",\n  \"evidence\": \"说话者语速平稳，音高无明显起伏，重音分布均匀，未出现颤抖、急促或音量突变等情绪化特征。\",\n  \"confidence\": 0.85\n}",
+    "usage": {
+      "prompt_tokens": 1133,
+      "completion_tokens": 59,
+      "total_tokens": 1192,
+      "completion_tokens_details": {
+        "text_tokens": 59
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 23,
+        "text_tokens": 1110
+      }
+    },
+    "returned_model": "qwen3.5-omni-flash",
+    "finish_reason": "stop",
+    "parameters": {
+      "model": "qwen3.5-omni-flash",
+      "modalities": [
+        "text"
+      ],
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 1536,
+      "temperature": 0,
+      "enable_thinking": false
+    }
+  },
   "s_46d719368f689981": {
     "sample_id": "s_46d719368f689981",
     "model": "qwen3.5-omni-flash",
@@ -3358,6 +3897,104 @@
       "total_tokens": 1191,
       "completion_tokens_details": {
         "text_tokens": 65
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 16,
+        "text_tokens": 1110
+      }
+    },
+    "returned_model": "qwen3.5-omni-flash",
+    "finish_reason": "stop",
+    "parameters": {
+      "model": "qwen3.5-omni-flash",
+      "modalities": [
+        "text"
+      ],
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 1536,
+      "temperature": 0,
+      "enable_thinking": false
+    }
+  },
+  "s_9bb29aaa5c37cd90": {
+    "sample_id": "s_9bb29aaa5c37cd90",
+    "model": "qwen3.5-omni-flash",
+    "condition": "volume_up",
+    "task": "emotion",
+    "started_at": "2026-11-28T05:14:41.015281+00:00",
+    "finished_at": "2026-11-28T05:14:42.157181+00:00",
+    "latency_seconds": 1.1419,
+    "attempt_number": 1,
+    "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09",
+    "audio_sha256": "7ccce473d5cbe983dd03c80f99cdc899f6b7f1402c301e5957ebaae25323bcdd",
+    "json_valid": true,
+    "schema_valid": true,
+    "parsed": {
+      "emotion": "neutral",
+      "evidence": "说话者以平稳的音高和适中的语速陈述事实，句末语调自然下降，未出现愤怒、悲伤或恐惧等情绪特有的音高剧烈波动、颤抖或重音强调。",
+      "confidence": 0.85
+    },
+    "transport_failed": false,
+    "http_status": 200,
+    "raw_text": "{\n  \"emotion\": \"neutral\",\n  \"evidence\": \"说话者以平稳的音高和适中的语速陈述事实，句末语调自然下降，未出现愤怒、悲伤或恐惧等情绪特有的音高剧烈波动、颤抖或重音强调。\",\n  \"confidence\": 0.85\n}",
+    "usage": {
+      "prompt_tokens": 1133,
+      "completion_tokens": 72,
+      "total_tokens": 1205,
+      "completion_tokens_details": {
+        "text_tokens": 72
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 23,
+        "text_tokens": 1110
+      }
+    },
+    "returned_model": "qwen3.5-omni-flash",
+    "finish_reason": "stop",
+    "parameters": {
+      "model": "qwen3.5-omni-flash",
+      "modalities": [
+        "text"
+      ],
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 1536,
+      "temperature": 0,
+      "enable_thinking": false
+    }
+  },
+  "s_3f3386e931194372": {
+    "sample_id": "s_3f3386e931194372",
+    "model": "qwen3.5-omni-flash",
+    "condition": "volume_up",
+    "task": "emotion",
+    "started_at": "2026-11-28T05:13:33.787351+00:00",
+    "finished_at": "2026-11-28T05:13:34.948121+00:00",
+    "latency_seconds": 1.1608,
+    "attempt_number": 1,
+    "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09",
+    "audio_sha256": "46fd5ce3663b3b7eaa252e88b9d8c1b5f21435e3383292605dc770a8dcd01077",
+    "json_valid": true,
+    "schema_valid": true,
+    "parsed": {
+      "emotion": "neutral",
+      "evidence": "说话者语速平稳，音高无明显起伏，音量适中且无颤抖或紧绷感，整体呈现客观陈述的语气。",
+      "confidence": 0.85
+    },
+    "transport_failed": false,
+    "http_status": 200,
+    "raw_text": "{\n  \"emotion\": \"neutral\",\n  \"evidence\": \"说话者语速平稳，音高无明显起伏，音量适中且无颤抖或紧绷感，整体呈现客观陈述的语气。\",\n  \"confidence\": 0.85\n}",
+    "usage": {
+      "prompt_tokens": 1126,
+      "completion_tokens": 56,
+      "total_tokens": 1182,
+      "completion_tokens_details": {
+        "text_tokens": 56
       },
       "prompt_tokens_details": {
         "audio_tokens": 16,
@@ -4191,6 +4828,55 @@
       "total_tokens": 1182,
       "completion_tokens_details": {
         "text_tokens": 56
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 16,
+        "text_tokens": 1110
+      }
+    },
+    "returned_model": "qwen3.5-omni-flash",
+    "finish_reason": "stop",
+    "parameters": {
+      "model": "qwen3.5-omni-flash",
+      "modalities": [
+        "text"
+      ],
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 1536,
+      "temperature": 0,
+      "enable_thinking": false
+    }
+  },
+  "s_8831d60bb2df5362": {
+    "sample_id": "s_8831d60bb2df5362",
+    "model": "qwen3.5-omni-flash",
+    "condition": "volume_up",
+    "task": "emotion",
+    "started_at": "2026-11-28T05:13:26.196857+00:00",
+    "finished_at": "2026-11-28T05:13:27.473966+00:00",
+    "latency_seconds": 1.2771,
+    "attempt_number": 1,
+    "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09",
+    "audio_sha256": "6ef850d5e3cc223bed1080e076c45b6a9aec2f6a2b78764167f1a6e6729a41f9",
+    "json_valid": true,
+    "schema_valid": true,
+    "parsed": {
+      "emotion": "happy",
+      "evidence": "说话者在句末‘before’处音高明显上扬，语调轻快且带有自然的旋律感，表现出一种轻松、惊喜或愉悦的情绪色彩。",
+      "confidence": 0.75
+    },
+    "transport_failed": false,
+    "http_status": 200,
+    "raw_text": "{\n  \"emotion\": \"happy\",\n  \"evidence\": \"说话者在句末‘before’处音高明显上扬，语调轻快且带有自然的旋律感，表现出一种轻松、惊喜或愉悦的情绪色彩。\",\n  \"confidence\": 0.75\n}",
+    "usage": {
+      "prompt_tokens": 1126,
+      "completion_tokens": 62,
+      "total_tokens": 1188,
+      "completion_tokens_details": {
+        "text_tokens": 62
       },
       "prompt_tokens_details": {
         "audio_tokens": 16,
@@ -5223,6 +5909,153 @@
       },
       "prompt_tokens_details": {
         "audio_tokens": 23,
+        "text_tokens": 1110
+      }
+    },
+    "returned_model": "qwen3.5-omni-flash",
+    "finish_reason": "stop",
+    "parameters": {
+      "model": "qwen3.5-omni-flash",
+      "modalities": [
+        "text"
+      ],
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 1536,
+      "temperature": 0,
+      "enable_thinking": false
+    }
+  },
+  "s_29565da389be3928": {
+    "sample_id": "s_29565da389be3928",
+    "model": "qwen3.5-omni-flash",
+    "condition": "volume_up",
+    "task": "emotion",
+    "started_at": "2026-11-28T05:10:02.358234+00:00",
+    "finished_at": "2026-11-28T05:10:03.552899+00:00",
+    "latency_seconds": 1.1947,
+    "attempt_number": 1,
+    "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09",
+    "audio_sha256": "dda3dbb2704398fb0f5dd1ebefb48541f58c86431f4ce6bb3374a1fc1b41b666",
+    "json_valid": true,
+    "schema_valid": true,
+    "parsed": {
+      "emotion": "neutral",
+      "evidence": "说话者语速平稳，音高无明显起伏，音量适中且稳定，未出现颤抖、重音或气声等情绪特征。",
+      "confidence": 0.85
+    },
+    "transport_failed": false,
+    "http_status": 200,
+    "raw_text": "{\n  \"emotion\": \"neutral\",\n  \"evidence\": \"说话者语速平稳，音高无明显起伏，音量适中且稳定，未出现颤抖、重音或气声等情绪特征。\",\n  \"confidence\": 0.85\n}",
+    "usage": {
+      "prompt_tokens": 1133,
+      "completion_tokens": 59,
+      "total_tokens": 1192,
+      "completion_tokens_details": {
+        "text_tokens": 59
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 23,
+        "text_tokens": 1110
+      }
+    },
+    "returned_model": "qwen3.5-omni-flash",
+    "finish_reason": "stop",
+    "parameters": {
+      "model": "qwen3.5-omni-flash",
+      "modalities": [
+        "text"
+      ],
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 1536,
+      "temperature": 0,
+      "enable_thinking": false
+    }
+  },
+  "s_8b87145c78c129dd": {
+    "sample_id": "s_8b87145c78c129dd",
+    "model": "qwen3.5-omni-flash",
+    "condition": "volume_up",
+    "task": "emotion",
+    "started_at": "2026-11-28T05:12:36.306263+00:00",
+    "finished_at": "2026-11-28T05:12:37.517448+00:00",
+    "latency_seconds": 1.2112,
+    "attempt_number": 1,
+    "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09",
+    "audio_sha256": "e729506a3afa5bee23b5fe7850849f564e9ec7422862ef2da20955af4595617e",
+    "json_valid": true,
+    "schema_valid": true,
+    "parsed": {
+      "emotion": "neutral",
+      "evidence": "音频中说话者以平稳的音高、适中的语速和均匀的音量陈述事实，无明显重音、颤抖或情绪起伏，整体呈现客观陈述状态。",
+      "confidence": 0.95
+    },
+    "transport_failed": false,
+    "http_status": 200,
+    "raw_text": "{\n  \"emotion\": \"neutral\",\n  \"evidence\": \"音频中说话者以平稳的音高、适中的语速和均匀的音量陈述事实，无明显重音、颤抖或情绪起伏，整体呈现客观陈述状态。\",\n  \"confidence\": 0.95\n}",
+    "usage": {
+      "prompt_tokens": 1126,
+      "completion_tokens": 65,
+      "total_tokens": 1191,
+      "completion_tokens_details": {
+        "text_tokens": 65
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 16,
+        "text_tokens": 1110
+      }
+    },
+    "returned_model": "qwen3.5-omni-flash",
+    "finish_reason": "stop",
+    "parameters": {
+      "model": "qwen3.5-omni-flash",
+      "modalities": [
+        "text"
+      ],
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 1536,
+      "temperature": 0,
+      "enable_thinking": false
+    }
+  },
+  "s_6661136c68a13f70": {
+    "sample_id": "s_6661136c68a13f70",
+    "model": "qwen3.5-omni-flash",
+    "condition": "volume_up",
+    "task": "emotion",
+    "started_at": "2026-11-28T05:10:30.539696+00:00",
+    "finished_at": "2026-11-28T05:10:31.805496+00:00",
+    "latency_seconds": 1.2658,
+    "attempt_number": 1,
+    "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09",
+    "audio_sha256": "cc4eca093127a6dab8467178e3e1887f8ce18aabd5709afc896cc0c785660802",
+    "json_valid": true,
+    "schema_valid": true,
+    "parsed": {
+      "emotion": "neutral",
+      "evidence": "说话者语速平稳、音高无明显起伏、音量适中且无颤抖或紧绷感，整体呈现冷静客观的陈述状态。",
+      "confidence": 0.9
+    },
+    "transport_failed": false,
+    "http_status": 200,
+    "raw_text": "{\n  \"emotion\": \"neutral\",\n  \"evidence\": \"说话者语速平稳、音高无明显起伏、音量适中且无颤抖或紧绷感，整体呈现冷静客观的陈述状态。\",\n  \"confidence\": 0.9\n}",
+    "usage": {
+      "prompt_tokens": 1126,
+      "completion_tokens": 57,
+      "total_tokens": 1183,
+      "completion_tokens_details": {
+        "text_tokens": 57
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 16,
         "text_tokens": 1110
       }
     },
@@ -6467,6 +7300,55 @@
       "enable_thinking": false
     }
   },
+  "s_96e0c7c507d79e61": {
+    "sample_id": "s_96e0c7c507d79e61",
+    "model": "qwen3.5-omni-flash",
+    "condition": "volume_up",
+    "task": "emotion",
+    "started_at": "2026-11-28T05:08:22.603010+00:00",
+    "finished_at": "2026-11-28T05:08:23.498030+00:00",
+    "latency_seconds": 0.895,
+    "attempt_number": 1,
+    "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09",
+    "audio_sha256": "8b776f36ac95a9dec80e3635a38bf4c0bc6a042d760da352e9f1b1edaffde270",
+    "json_valid": true,
+    "schema_valid": true,
+    "parsed": {
+      "emotion": "neutral",
+      "evidence": "说话者语调平稳，音高无明显起伏，语速适中且无颤抖或紧绷感，整体呈现客观陈述状态。",
+      "confidence": 0.9
+    },
+    "transport_failed": false,
+    "http_status": 200,
+    "raw_text": "{\n  \"emotion\": \"neutral\",\n  \"evidence\": \"说话者语调平稳，音高无明显起伏，语速适中且无颤抖或紧绷感，整体呈现客观陈述状态。\",\n  \"confidence\": 0.9\n}",
+    "usage": {
+      "prompt_tokens": 1126,
+      "completion_tokens": 55,
+      "total_tokens": 1181,
+      "completion_tokens_details": {
+        "text_tokens": 55
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 16,
+        "text_tokens": 1110
+      }
+    },
+    "returned_model": "qwen3.5-omni-flash",
+    "finish_reason": "stop",
+    "parameters": {
+      "model": "qwen3.5-omni-flash",
+      "modalities": [
+        "text"
+      ],
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 1536,
+      "temperature": 0,
+      "enable_thinking": false
+    }
+  },
   "s_ca0b343fc903c033": {
     "sample_id": "s_ca0b343fc903c033",
     "model": "qwen3.5-omni-flash",
@@ -6497,6 +7379,55 @@
       },
       "prompt_tokens_details": {
         "audio_tokens": 9,
+        "text_tokens": 1110
+      }
+    },
+    "returned_model": "qwen3.5-omni-flash",
+    "finish_reason": "stop",
+    "parameters": {
+      "model": "qwen3.5-omni-flash",
+      "modalities": [
+        "text"
+      ],
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 1536,
+      "temperature": 0,
+      "enable_thinking": false
+    }
+  },
+  "s_136eca5b5fe04890": {
+    "sample_id": "s_136eca5b5fe04890",
+    "model": "qwen3.5-omni-flash",
+    "condition": "volume_up",
+    "task": "emotion",
+    "started_at": "2026-11-28T05:14:49.685275+00:00",
+    "finished_at": "2026-11-28T05:14:50.968235+00:00",
+    "latency_seconds": 1.283,
+    "attempt_number": 1,
+    "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09",
+    "audio_sha256": "c8548a199812f9d17e49822b5f6d58cc8a4721385a5ad84c890331d16464a72d",
+    "json_valid": true,
+    "schema_valid": true,
+    "parsed": {
+      "emotion": "neutral",
+      "evidence": "说话者语速平稳，音高和音量在整个句子中保持相对一致，没有明显的起伏、颤抖或重音变化，呈现出一种客观陈述事实的语气。",
+      "confidence": 0.85
+    },
+    "transport_failed": false,
+    "http_status": 200,
+    "raw_text": "{\n  \"emotion\": \"neutral\",\n  \"evidence\": \"说话者语速平稳，音高和音量在整个句子中保持相对一致，没有明显的起伏、颤抖或重音变化，呈现出一种客观陈述事实的语气。\",\n  \"confidence\": 0.85\n}",
+    "usage": {
+      "prompt_tokens": 1133,
+      "completion_tokens": 64,
+      "total_tokens": 1197,
+      "completion_tokens_details": {
+        "text_tokens": 64
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 23,
         "text_tokens": 1110
       }
     },
@@ -6690,6 +7621,55 @@
       "total_tokens": 1182,
       "completion_tokens_details": {
         "text_tokens": 56
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 16,
+        "text_tokens": 1110
+      }
+    },
+    "returned_model": "qwen3.5-omni-flash",
+    "finish_reason": "stop",
+    "parameters": {
+      "model": "qwen3.5-omni-flash",
+      "modalities": [
+        "text"
+      ],
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 1536,
+      "temperature": 0,
+      "enable_thinking": false
+    }
+  },
+  "s_8debb460654ec1b5": {
+    "sample_id": "s_8debb460654ec1b5",
+    "model": "qwen3.5-omni-flash",
+    "condition": "volume_up",
+    "task": "emotion",
+    "started_at": "2026-11-28T05:14:04.147293+00:00",
+    "finished_at": "2026-11-28T05:14:05.254601+00:00",
+    "latency_seconds": 1.1073,
+    "attempt_number": 1,
+    "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09",
+    "audio_sha256": "e0b358601f9acc7fcadde4cdc7e8f9526ab4543cf9df7988b1cded590b9bfef1",
+    "json_valid": true,
+    "schema_valid": true,
+    "parsed": {
+      "emotion": "neutral",
+      "evidence": "说话者以平稳的音高和正常的语速陈述事实，仅在句末'eleven o'clock'处有轻微的自然升调，整体缺乏愤怒、悲伤或恐惧等情绪特有的音量突变、颤抖或急促节奏。",
+      "confidence": 0.85
+    },
+    "transport_failed": false,
+    "http_status": 200,
+    "raw_text": "{\n  \"emotion\": \"neutral\",\n  \"evidence\": \"说话者以平稳的音高和正常的语速陈述事实，仅在句末'eleven o'clock'处有轻微的自然升调，整体缺乏愤怒、悲伤或恐惧等情绪特有的音量突变、颤抖或急促节奏。\",\n  \"confidence\": 0.85\n}",
+    "usage": {
+      "prompt_tokens": 1126,
+      "completion_tokens": 78,
+      "total_tokens": 1204,
+      "completion_tokens_details": {
+        "text_tokens": 78
       },
       "prompt_tokens_details": {
         "audio_tokens": 16,
@@ -8476,6 +9456,55 @@
       "enable_thinking": false
     }
   },
+  "s_93b17d42e911fcb2": {
+    "sample_id": "s_93b17d42e911fcb2",
+    "model": "qwen3.5-omni-flash",
+    "condition": "volume_up",
+    "task": "emotion",
+    "started_at": "2026-11-28T05:12:25.459959+00:00",
+    "finished_at": "2026-11-28T05:12:26.784386+00:00",
+    "latency_seconds": 1.3245,
+    "attempt_number": 1,
+    "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09",
+    "audio_sha256": "855cdf804b4dd362b548956e784499f453b896638e4a6e787cd0e099f7c51bc3",
+    "json_valid": true,
+    "schema_valid": true,
+    "parsed": {
+      "emotion": "neutral",
+      "evidence": "说话者语速平稳，音高无明显起伏或波动，音量适中且保持一致，未出现颤抖、急促或重读等情绪化特征，整体呈现冷静陈述的状态。",
+      "confidence": 0.9
+    },
+    "transport_failed": false,
+    "http_status": 200,
+    "raw_text": "{\n  \"emotion\": \"neutral\",\n  \"evidence\": \"说话者语速平稳，音高无明显起伏或波动，音量适中且保持一致，未出现颤抖、急促或重读等情绪化特征，整体呈现冷静陈述的状态。\",\n  \"confidence\": 0.9\n}",
+    "usage": {
+      "prompt_tokens": 1133,
+      "completion_tokens": 66,
+      "total_tokens": 1199,
+      "completion_tokens_details": {
+        "text_tokens": 66
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 23,
+        "text_tokens": 1110
+      }
+    },
+    "returned_model": "qwen3.5-omni-flash",
+    "finish_reason": "stop",
+    "parameters": {
+      "model": "qwen3.5-omni-flash",
+      "modalities": [
+        "text"
+      ],
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 1536,
+      "temperature": 0,
+      "enable_thinking": false
+    }
+  },
   "s_e13bfbdd2f893df6": {
     "sample_id": "s_e13bfbdd2f893df6",
     "model": "qwen3.5-omni-flash",
@@ -8770,6 +9799,55 @@
       "enable_thinking": false
     }
   },
+  "s_2e456fad7afd5e21": {
+    "sample_id": "s_2e456fad7afd5e21",
+    "model": "qwen3.5-omni-flash",
+    "condition": "volume_up",
+    "task": "emotion",
+    "started_at": "2026-11-28T05:09:40.674253+00:00",
+    "finished_at": "2026-11-28T05:09:41.920130+00:00",
+    "latency_seconds": 1.2459,
+    "attempt_number": 1,
+    "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09",
+    "audio_sha256": "dd8c6e65214f84c1c2a72f3e357f3b02477a089583a74440021db882a3237800",
+    "json_valid": true,
+    "schema_valid": true,
+    "parsed": {
+      "emotion": "neutral",
+      "evidence": "说话者语速平稳，音高无明显起伏或波动，音量适中且无突然增强或颤抖，整体呈现客观陈述的语气。",
+      "confidence": 0.9
+    },
+    "transport_failed": false,
+    "http_status": 200,
+    "raw_text": "{\n  \"emotion\": \"neutral\",\n  \"evidence\": \"说话者语速平稳，音高无明显起伏或波动，音量适中且无突然增强或颤抖，整体呈现客观陈述的语气。\",\n  \"confidence\": 0.9\n}",
+    "usage": {
+      "prompt_tokens": 1126,
+      "completion_tokens": 57,
+      "total_tokens": 1183,
+      "completion_tokens_details": {
+        "text_tokens": 57
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 16,
+        "text_tokens": 1110
+      }
+    },
+    "returned_model": "qwen3.5-omni-flash",
+    "finish_reason": "stop",
+    "parameters": {
+      "model": "qwen3.5-omni-flash",
+      "modalities": [
+        "text"
+      ],
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 1536,
+      "temperature": 0,
+      "enable_thinking": false
+    }
+  },
   "s_cbfe0d6f255b061d": {
     "sample_id": "s_cbfe0d6f255b061d",
     "model": "qwen3.5-omni-flash",
@@ -8797,6 +9875,55 @@
       "total_tokens": 1190,
       "completion_tokens_details": {
         "text_tokens": 64
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 16,
+        "text_tokens": 1110
+      }
+    },
+    "returned_model": "qwen3.5-omni-flash",
+    "finish_reason": "stop",
+    "parameters": {
+      "model": "qwen3.5-omni-flash",
+      "modalities": [
+        "text"
+      ],
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 1536,
+      "temperature": 0,
+      "enable_thinking": false
+    }
+  },
+  "s_681404d159a36c8c": {
+    "sample_id": "s_681404d159a36c8c",
+    "model": "qwen3.5-omni-flash",
+    "condition": "volume_up",
+    "task": "emotion",
+    "started_at": "2026-11-28T05:14:09.569503+00:00",
+    "finished_at": "2026-11-28T05:14:10.782063+00:00",
+    "latency_seconds": 1.2126,
+    "attempt_number": 1,
+    "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09",
+    "audio_sha256": "469270ee2040f7c650193dd55a707990f71b09d917d6b6ae397f5ecb53163d7f",
+    "json_valid": true,
+    "schema_valid": true,
+    "parsed": {
+      "emotion": "neutral",
+      "evidence": "说话者以平稳的音高和适中的语速陈述事实，句末无明显升降调或情感重音，整体声音松弛无紧绷感，符合中性表达特征。",
+      "confidence": 0.85
+    },
+    "transport_failed": false,
+    "http_status": 200,
+    "raw_text": "{\n  \"emotion\": \"neutral\",\n  \"evidence\": \"说话者以平稳的音高和适中的语速陈述事实，句末无明显升降调或情感重音，整体声音松弛无紧绷感，符合中性表达特征。\",\n  \"confidence\": 0.85\n}",
+    "usage": {
+      "prompt_tokens": 1126,
+      "completion_tokens": 67,
+      "total_tokens": 1193,
+      "completion_tokens_details": {
+        "text_tokens": 67
       },
       "prompt_tokens_details": {
         "audio_tokens": 16,
@@ -9505,6 +10632,55 @@
       "enable_thinking": false
     }
   },
+  "s_6b5439236a642cf7": {
+    "sample_id": "s_6b5439236a642cf7",
+    "model": "qwen3.5-omni-flash",
+    "condition": "volume_up",
+    "task": "emotion",
+    "started_at": "2026-11-28T05:15:03.775061+00:00",
+    "finished_at": "2026-11-28T05:15:04.876121+00:00",
+    "latency_seconds": 1.1011,
+    "attempt_number": 1,
+    "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09",
+    "audio_sha256": "61b077f53eeb567531421b53aa5c0139232d9ee93e38b6f1b8f31a1c658c14c3",
+    "json_valid": true,
+    "schema_valid": true,
+    "parsed": {
+      "emotion": "neutral",
+      "evidence": "说话者以平稳的音高和适中的音量陈述时间，句末虽有轻微下降但未呈现明显的情绪起伏或夸张重音，整体表现为客观告知事实的语气。",
+      "confidence": 0.85
+    },
+    "transport_failed": false,
+    "http_status": 200,
+    "raw_text": "{\n  \"emotion\": \"neutral\",\n  \"evidence\": \"说话者以平稳的音高和适中的音量陈述时间，句末虽有轻微下降但未呈现明显的情绪起伏或夸张重音，整体表现为客观告知事实的语气。\",\n  \"confidence\": 0.85\n}",
+    "usage": {
+      "prompt_tokens": 1126,
+      "completion_tokens": 66,
+      "total_tokens": 1192,
+      "completion_tokens_details": {
+        "text_tokens": 66
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 16,
+        "text_tokens": 1110
+      }
+    },
+    "returned_model": "qwen3.5-omni-flash",
+    "finish_reason": "stop",
+    "parameters": {
+      "model": "qwen3.5-omni-flash",
+      "modalities": [
+        "text"
+      ],
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 1536,
+      "temperature": 0,
+      "enable_thinking": false
+    }
+  },
   "s_dc2c10c7899160b5": {
     "sample_id": "s_dc2c10c7899160b5",
     "model": "qwen3.5-omni-flash",
@@ -9750,6 +10926,55 @@
       "enable_thinking": false
     }
   },
+  "s_26af5b93593dfece": {
+    "sample_id": "s_26af5b93593dfece",
+    "model": "qwen3.5-omni-flash",
+    "condition": "volume_up",
+    "task": "emotion",
+    "started_at": "2026-11-28T05:09:09.235482+00:00",
+    "finished_at": "2026-11-28T05:09:10.258448+00:00",
+    "latency_seconds": 1.023,
+    "attempt_number": 1,
+    "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09",
+    "audio_sha256": "26eb46dc418fbfd9ede59a0284037154571f222c6740cf431b230bf11944bf93",
+    "json_valid": true,
+    "schema_valid": true,
+    "parsed": {
+      "emotion": "neutral",
+      "evidence": "说话者以平稳的音高和正常的语速陈述时间，没有明显的音量起伏、颤抖或重音强调，整体表现客观且无情绪波动。",
+      "confidence": 0.9
+    },
+    "transport_failed": false,
+    "http_status": 200,
+    "raw_text": "{\n  \"emotion\": \"neutral\",\n  \"evidence\": \"说话者以平稳的音高和正常的语速陈述时间，没有明显的音量起伏、颤抖或重音强调，整体表现客观且无情绪波动。\",\n  \"confidence\": 0.9\n}",
+    "usage": {
+      "prompt_tokens": 1119,
+      "completion_tokens": 62,
+      "total_tokens": 1181,
+      "completion_tokens_details": {
+        "text_tokens": 62
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 9,
+        "text_tokens": 1110
+      }
+    },
+    "returned_model": "qwen3.5-omni-flash",
+    "finish_reason": "stop",
+    "parameters": {
+      "model": "qwen3.5-omni-flash",
+      "modalities": [
+        "text"
+      ],
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 1536,
+      "temperature": 0,
+      "enable_thinking": false
+    }
+  },
   "s_26a5e31b4ba4b52c": {
     "sample_id": "s_26a5e31b4ba4b52c",
     "model": "qwen3.5-omni-flash",
@@ -9777,6 +11002,55 @@
       "total_tokens": 1178,
       "completion_tokens_details": {
         "text_tokens": 52
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 16,
+        "text_tokens": 1110
+      }
+    },
+    "returned_model": "qwen3.5-omni-flash",
+    "finish_reason": "stop",
+    "parameters": {
+      "model": "qwen3.5-omni-flash",
+      "modalities": [
+        "text"
+      ],
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 1536,
+      "temperature": 0,
+      "enable_thinking": false
+    }
+  },
+  "s_10e53570326f55c7": {
+    "sample_id": "s_10e53570326f55c7",
+    "model": "qwen3.5-omni-flash",
+    "condition": "volume_up",
+    "task": "emotion",
+    "started_at": "2026-11-28T05:10:17.537550+00:00",
+    "finished_at": "2026-11-28T05:10:18.756497+00:00",
+    "latency_seconds": 1.219,
+    "attempt_number": 1,
+    "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09",
+    "audio_sha256": "21ee1b9881717fc28cddd26a511c7e1e5bc719a3944dc0c033c0658ad2476efa",
+    "json_valid": true,
+    "schema_valid": true,
+    "parsed": {
+      "emotion": "neutral",
+      "evidence": "说话者语速平稳、音高无明显起伏且音量适中，整句陈述缺乏情感波动的声学特征，表现为客观的信息传达。",
+      "confidence": 0.85
+    },
+    "transport_failed": false,
+    "http_status": 200,
+    "raw_text": "{\n  \"emotion\": \"neutral\",\n  \"evidence\": \"说话者语速平稳、音高无明显起伏且音量适中，整句陈述缺乏情感波动的声学特征，表现为客观的信息传达。\",\n  \"confidence\": 0.85\n}",
+    "usage": {
+      "prompt_tokens": 1126,
+      "completion_tokens": 59,
+      "total_tokens": 1185,
+      "completion_tokens_details": {
+        "text_tokens": 59
       },
       "prompt_tokens_details": {
         "audio_tokens": 16,
@@ -10828,6 +12102,55 @@
       "enable_thinking": false
     }
   },
+  "s_898327049ed09e74": {
+    "sample_id": "s_898327049ed09e74",
+    "model": "qwen3.5-omni-flash",
+    "condition": "volume_up",
+    "task": "emotion",
+    "started_at": "2026-11-28T05:12:59.082798+00:00",
+    "finished_at": "2026-11-28T05:13:00.354392+00:00",
+    "latency_seconds": 1.2716,
+    "attempt_number": 1,
+    "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09",
+    "audio_sha256": "c427898ed354f56e7b265b9b0f3bab0fa1a069e99e795294988c2e329a68c4bb",
+    "json_valid": true,
+    "schema_valid": true,
+    "parsed": {
+      "emotion": "sad",
+      "evidence": "说话者语速缓慢，音高整体偏低且句末呈现明显的下降趋势，声音带有轻微的拖沓感，这些声学特征共同指向悲伤或低落的情绪状态。",
+      "confidence": 0.75
+    },
+    "transport_failed": false,
+    "http_status": 200,
+    "raw_text": "{\n  \"emotion\": \"sad\",\n  \"evidence\": \"说话者语速缓慢，音高整体偏低且句末呈现明显的下降趋势，声音带有轻微的拖沓感，这些声学特征共同指向悲伤或低落的情绪状态。\",\n  \"confidence\": 0.75\n}",
+    "usage": {
+      "prompt_tokens": 1126,
+      "completion_tokens": 67,
+      "total_tokens": 1193,
+      "completion_tokens_details": {
+        "text_tokens": 67
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 16,
+        "text_tokens": 1110
+      }
+    },
+    "returned_model": "qwen3.5-omni-flash",
+    "finish_reason": "stop",
+    "parameters": {
+      "model": "qwen3.5-omni-flash",
+      "modalities": [
+        "text"
+      ],
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 1536,
+      "temperature": 0,
+      "enable_thinking": false
+    }
+  },
   "s_b9e872ec3d0caec5": {
     "sample_id": "s_b9e872ec3d0caec5",
     "model": "qwen3.5-omni-flash",
@@ -10953,6 +12276,55 @@
       "total_tokens": 1183,
       "completion_tokens_details": {
         "text_tokens": 57
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 16,
+        "text_tokens": 1110
+      }
+    },
+    "returned_model": "qwen3.5-omni-flash",
+    "finish_reason": "stop",
+    "parameters": {
+      "model": "qwen3.5-omni-flash",
+      "modalities": [
+        "text"
+      ],
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 1536,
+      "temperature": 0,
+      "enable_thinking": false
+    }
+  },
+  "s_9ab99382b095bdc6": {
+    "sample_id": "s_9ab99382b095bdc6",
+    "model": "qwen3.5-omni-flash",
+    "condition": "volume_up",
+    "task": "emotion",
+    "started_at": "2026-11-28T05:09:56.936587+00:00",
+    "finished_at": "2026-11-28T05:09:58.161719+00:00",
+    "latency_seconds": 1.2251,
+    "attempt_number": 1,
+    "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09",
+    "audio_sha256": "668d0bb8ae5028cf194afba16df271e39bfa2c3afd6031b347d88a4504102e51",
+    "json_valid": true,
+    "schema_valid": true,
+    "parsed": {
+      "emotion": "neutral",
+      "evidence": "说话者语速平稳，音高无明显起伏，音量适中且无颤抖或紧绷感，整体呈现冷静陈述的状态。",
+      "confidence": 0.85
+    },
+    "transport_failed": false,
+    "http_status": 200,
+    "raw_text": "{\n  \"emotion\": \"neutral\",\n  \"evidence\": \"说话者语速平稳，音高无明显起伏，音量适中且无颤抖或紧绷感，整体呈现冷静陈述的状态。\",\n  \"confidence\": 0.85\n}",
+    "usage": {
+      "prompt_tokens": 1126,
+      "completion_tokens": 56,
+      "total_tokens": 1182,
+      "completion_tokens_details": {
+        "text_tokens": 56
       },
       "prompt_tokens_details": {
         "audio_tokens": 16,
@@ -11149,6 +12521,55 @@
       "total_tokens": 1202,
       "completion_tokens_details": {
         "text_tokens": 76
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 16,
+        "text_tokens": 1110
+      }
+    },
+    "returned_model": "qwen3.5-omni-flash",
+    "finish_reason": "stop",
+    "parameters": {
+      "model": "qwen3.5-omni-flash",
+      "modalities": [
+        "text"
+      ],
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 1536,
+      "temperature": 0,
+      "enable_thinking": false
+    }
+  },
+  "s_5f25b64deb7316cf": {
+    "sample_id": "s_5f25b64deb7316cf",
+    "model": "qwen3.5-omni-flash",
+    "condition": "volume_up",
+    "task": "emotion",
+    "started_at": "2026-11-28T05:08:56.221490+00:00",
+    "finished_at": "2026-11-28T05:08:57.393504+00:00",
+    "latency_seconds": 1.172,
+    "attempt_number": 1,
+    "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09",
+    "audio_sha256": "d1d4b606ce270970df626b24d30b0921c2eb32f71380e0ee20bb2347e76ec13a",
+    "json_valid": true,
+    "schema_valid": true,
+    "parsed": {
+      "emotion": "neutral",
+      "evidence": "说话者以平稳的音高和正常的语速陈述事实，没有明显的音量起伏、颤抖或重音等情绪化特征。",
+      "confidence": 0.9
+    },
+    "transport_failed": false,
+    "http_status": 200,
+    "raw_text": "{\n  \"emotion\": \"neutral\",\n  \"evidence\": \"说话者以平稳的音高和正常的语速陈述事实，没有明显的音量起伏、颤抖或重音等情绪化特征。\",\n  \"confidence\": 0.9\n}",
+    "usage": {
+      "prompt_tokens": 1126,
+      "completion_tokens": 57,
+      "total_tokens": 1183,
+      "completion_tokens_details": {
+        "text_tokens": 57
       },
       "prompt_tokens_details": {
         "audio_tokens": 16,
@@ -11443,6 +12864,55 @@
       "total_tokens": 1189,
       "completion_tokens_details": {
         "text_tokens": 63
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 16,
+        "text_tokens": 1110
+      }
+    },
+    "returned_model": "qwen3.5-omni-flash",
+    "finish_reason": "stop",
+    "parameters": {
+      "model": "qwen3.5-omni-flash",
+      "modalities": [
+        "text"
+      ],
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 1536,
+      "temperature": 0,
+      "enable_thinking": false
+    }
+  },
+  "s_2e1c2892c050e53b": {
+    "sample_id": "s_2e1c2892c050e53b",
+    "model": "qwen3.5-omni-flash",
+    "condition": "volume_up",
+    "task": "emotion",
+    "started_at": "2026-11-28T05:12:12.449341+00:00",
+    "finished_at": "2026-11-28T05:12:13.619571+00:00",
+    "latency_seconds": 1.1703,
+    "attempt_number": 1,
+    "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09",
+    "audio_sha256": "222f0ec045e815b3eeb536748f01b0fa0da46bd318af8781331007a3940dbeb3",
+    "json_valid": true,
+    "schema_valid": true,
+    "parsed": {
+      "emotion": "neutral",
+      "evidence": "说话者语速平稳、音高无明显起伏、音量适中且无颤抖或紧绷感，整体表达相对客观陈述事实。",
+      "confidence": 0.85
+    },
+    "transport_failed": false,
+    "http_status": 200,
+    "raw_text": "{\n  \"emotion\": \"neutral\",\n  \"evidence\": \"说话者语速平稳、音高无明显起伏、音量适中且无颤抖或紧绷感，整体表达相对客观陈述事实。\",\n  \"confidence\": 0.85\n}",
+    "usage": {
+      "prompt_tokens": 1126,
+      "completion_tokens": 57,
+      "total_tokens": 1183,
+      "completion_tokens_details": {
+        "text_tokens": 57
       },
       "prompt_tokens_details": {
         "audio_tokens": 16,
@@ -11786,6 +13256,55 @@
       "total_tokens": 1194,
       "completion_tokens_details": {
         "text_tokens": 68
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 16,
+        "text_tokens": 1110
+      }
+    },
+    "returned_model": "qwen3.5-omni-flash",
+    "finish_reason": "stop",
+    "parameters": {
+      "model": "qwen3.5-omni-flash",
+      "modalities": [
+        "text"
+      ],
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 1536,
+      "temperature": 0,
+      "enable_thinking": false
+    }
+  },
+  "s_b657ad10457cd0eb": {
+    "sample_id": "s_b657ad10457cd0eb",
+    "model": "qwen3.5-omni-flash",
+    "condition": "volume_up",
+    "task": "emotion",
+    "started_at": "2026-11-28T05:12:20.040059+00:00",
+    "finished_at": "2026-11-28T05:12:21.190944+00:00",
+    "latency_seconds": 1.1509,
+    "attempt_number": 1,
+    "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09",
+    "audio_sha256": "6bd6e9822f8dfff9aa1c4cf6c354c53864a4e8e7ab6a7d382376a92a054c9377",
+    "json_valid": true,
+    "schema_valid": true,
+    "parsed": {
+      "emotion": "neutral",
+      "evidence": "说话者以平稳的语速和均匀的音量陈述事实，句末呈现自然的下降调型，未出现愤怒、恐惧等情绪特有的音高突变、颤抖或重读增强。",
+      "confidence": 0.85
+    },
+    "transport_failed": false,
+    "http_status": 200,
+    "raw_text": "{\n  \"emotion\": \"neutral\",\n  \"evidence\": \"说话者以平稳的语速和均匀的音量陈述事实，句末呈现自然的下降调型，未出现愤怒、恐惧等情绪特有的音高突变、颤抖或重读增强。\",\n  \"confidence\": 0.85\n}",
+    "usage": {
+      "prompt_tokens": 1126,
+      "completion_tokens": 69,
+      "total_tokens": 1195,
+      "completion_tokens_details": {
+        "text_tokens": 69
       },
       "prompt_tokens_details": {
         "audio_tokens": 16,
@@ -12249,6 +13768,55 @@
       "enable_thinking": false
     }
   },
+  "s_a55e7fc730217a6d": {
+    "sample_id": "s_a55e7fc730217a6d",
+    "model": "qwen3.5-omni-flash",
+    "condition": "volume_up",
+    "task": "emotion",
+    "started_at": "2026-11-28T05:08:28.022009+00:00",
+    "finished_at": "2026-11-28T05:08:29.051717+00:00",
+    "latency_seconds": 1.0297,
+    "attempt_number": 1,
+    "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09",
+    "audio_sha256": "bff7d3e9ed9b4788a16d758c398f0628d673cb263ad872a89148e4eb745529ca",
+    "json_valid": true,
+    "schema_valid": true,
+    "parsed": {
+      "emotion": "neutral",
+      "evidence": "说话者语速平稳、音高无明显起伏且音量适中，句末自然下降，缺乏愤怒、悲伤或喜悦等情绪特有的声学波动。",
+      "confidence": 0.9
+    },
+    "transport_failed": false,
+    "http_status": 200,
+    "raw_text": "{\n  \"emotion\": \"neutral\",\n  \"evidence\": \"说话者语速平稳、音高无明显起伏且音量适中，句末自然下降，缺乏愤怒、悲伤或喜悦等情绪特有的声学波动。\",\n  \"confidence\": 0.9\n}",
+    "usage": {
+      "prompt_tokens": 1126,
+      "completion_tokens": 60,
+      "total_tokens": 1186,
+      "completion_tokens_details": {
+        "text_tokens": 60
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 16,
+        "text_tokens": 1110
+      }
+    },
+    "returned_model": "qwen3.5-omni-flash",
+    "finish_reason": "stop",
+    "parameters": {
+      "model": "qwen3.5-omni-flash",
+      "modalities": [
+        "text"
+      ],
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 1536,
+      "temperature": 0,
+      "enable_thinking": false
+    }
+  },
   "s_a78813fb098a74e9": {
     "sample_id": "s_a78813fb098a74e9",
     "model": "qwen3.5-omni-flash",
@@ -12543,6 +14111,104 @@
       "enable_thinking": false
     }
   },
+  "s_7c3ac9c111ebdaf3": {
+    "sample_id": "s_7c3ac9c111ebdaf3",
+    "model": "qwen3.5-omni-flash",
+    "condition": "volume_up",
+    "task": "emotion",
+    "started_at": "2026-11-28T05:11:00.887176+00:00",
+    "finished_at": "2026-11-28T05:11:01.930289+00:00",
+    "latency_seconds": 1.0431,
+    "attempt_number": 1,
+    "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09",
+    "audio_sha256": "0f54765514c6866eab9b7d9c61a81cd23cbfeb48062beee1b4a34efd9e0752b8",
+    "json_valid": true,
+    "schema_valid": true,
+    "parsed": {
+      "emotion": "anger",
+      "evidence": "音频开头句首音量突然爆发且音高急剧升高，末尾带有明显的爆破式重音和紧绷感，表现出强烈的激动与斥责特征。",
+      "confidence": 0.9
+    },
+    "transport_failed": false,
+    "http_status": 200,
+    "raw_text": "{\n  \"emotion\": \"anger\",\n  \"evidence\": \"音频开头句首音量突然爆发且音高急剧升高，末尾带有明显的爆破式重音和紧绷感，表现出强烈的激动与斥责特征。\",\n  \"confidence\": 0.9\n}",
+    "usage": {
+      "prompt_tokens": 1119,
+      "completion_tokens": 61,
+      "total_tokens": 1180,
+      "completion_tokens_details": {
+        "text_tokens": 61
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 9,
+        "text_tokens": 1110
+      }
+    },
+    "returned_model": "qwen3.5-omni-flash",
+    "finish_reason": "stop",
+    "parameters": {
+      "model": "qwen3.5-omni-flash",
+      "modalities": [
+        "text"
+      ],
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 1536,
+      "temperature": 0,
+      "enable_thinking": false
+    }
+  },
+  "s_9d0cd0405efa5104": {
+    "sample_id": "s_9d0cd0405efa5104",
+    "model": "qwen3.5-omni-flash",
+    "condition": "volume_up",
+    "task": "emotion",
+    "started_at": "2026-11-28T05:09:16.821927+00:00",
+    "finished_at": "2026-11-28T05:09:17.905799+00:00",
+    "latency_seconds": 1.0839,
+    "attempt_number": 1,
+    "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09",
+    "audio_sha256": "edabd269e6336242fabfff3ba1bf292f373a59660dc86bb6c6fa28a74f93ab44",
+    "json_valid": true,
+    "schema_valid": true,
+    "parsed": {
+      "emotion": "neutral",
+      "evidence": "说话者语速平稳、音高无明显起伏、音量适中且无颤抖或紧绷感，整体呈现冷静陈述的状态。",
+      "confidence": 0.9
+    },
+    "transport_failed": false,
+    "http_status": 200,
+    "raw_text": "{\n  \"emotion\": \"neutral\",\n  \"evidence\": \"说话者语速平稳、音高无明显起伏、音量适中且无颤抖或紧绷感，整体呈现冷静陈述的状态。\",\n  \"confidence\": 0.9\n}",
+    "usage": {
+      "prompt_tokens": 1126,
+      "completion_tokens": 55,
+      "total_tokens": 1181,
+      "completion_tokens_details": {
+        "text_tokens": 55
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 16,
+        "text_tokens": 1110
+      }
+    },
+    "returned_model": "qwen3.5-omni-flash",
+    "finish_reason": "stop",
+    "parameters": {
+      "model": "qwen3.5-omni-flash",
+      "modalities": [
+        "text"
+      ],
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 1536,
+      "temperature": 0,
+      "enable_thinking": false
+    }
+  },
   "s_1f89eb49c13f5c67": {
     "sample_id": "s_1f89eb49c13f5c67",
     "model": "qwen3.5-omni-flash",
@@ -12570,6 +14236,55 @@
       "total_tokens": 1182,
       "completion_tokens_details": {
         "text_tokens": 56
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 16,
+        "text_tokens": 1110
+      }
+    },
+    "returned_model": "qwen3.5-omni-flash",
+    "finish_reason": "stop",
+    "parameters": {
+      "model": "qwen3.5-omni-flash",
+      "modalities": [
+        "text"
+      ],
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 1536,
+      "temperature": 0,
+      "enable_thinking": false
+    }
+  },
+  "s_8ec529e19b9dbed1": {
+    "sample_id": "s_8ec529e19b9dbed1",
+    "model": "qwen3.5-omni-flash",
+    "condition": "volume_up",
+    "task": "emotion",
+    "started_at": "2026-11-28T05:08:17.186337+00:00",
+    "finished_at": "2026-11-28T05:08:18.417796+00:00",
+    "latency_seconds": 1.2315,
+    "attempt_number": 1,
+    "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09",
+    "audio_sha256": "c8ca496a7572b3736fda77dfd759a8caaae59d135029241e3d33ee6006291d76",
+    "json_valid": true,
+    "schema_valid": true,
+    "parsed": {
+      "emotion": "neutral",
+      "evidence": "说话者语速平稳、音高无明显起伏变化，音量适中且无颤抖或紧绷感，整体呈现陈述事实的语气，未表现出其他五类情绪的显著声学特征。",
+      "confidence": 0.9
+    },
+    "transport_failed": false,
+    "http_status": 200,
+    "raw_text": "{\n  \"emotion\": \"neutral\",\n  \"evidence\": \"说话者语速平稳、音高无明显起伏变化，音量适中且无颤抖或紧绷感，整体呈现陈述事实的语气，未表现出其他五类情绪的显著声学特征。\",\n  \"confidence\": 0.9\n}",
+    "usage": {
+      "prompt_tokens": 1126,
+      "completion_tokens": 66,
+      "total_tokens": 1192,
+      "completion_tokens_details": {
+        "text_tokens": 66
       },
       "prompt_tokens_details": {
         "audio_tokens": 16,
@@ -13376,6 +15091,55 @@
       "enable_thinking": false
     }
   },
+  "s_de1a17966e93c248": {
+    "sample_id": "s_de1a17966e93c248",
+    "model": "qwen3.5-omni-flash",
+    "condition": "volume_up",
+    "task": "emotion",
+    "started_at": "2026-11-28T05:07:57.684897+00:00",
+    "finished_at": "2026-11-28T05:07:58.783911+00:00",
+    "latency_seconds": 1.099,
+    "attempt_number": 1,
+    "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09",
+    "audio_sha256": "84a40fcbee3fa4c3b5834bc41bb147a25b71bce7550f15b6f4182780f9e59dba",
+    "json_valid": true,
+    "schema_valid": true,
+    "parsed": {
+      "emotion": "neutral",
+      "evidence": "说话者语速平稳，音高无明显起伏，音量适中且无颤抖或紧绷感，整体呈现客观陈述的语气。",
+      "confidence": 0.9
+    },
+    "transport_failed": false,
+    "http_status": 200,
+    "raw_text": "{\n  \"emotion\": \"neutral\",\n  \"evidence\": \"说话者语速平稳，音高无明显起伏，音量适中且无颤抖或紧绷感，整体呈现客观陈述的语气。\",\n  \"confidence\": 0.9\n}",
+    "usage": {
+      "prompt_tokens": 1126,
+      "completion_tokens": 55,
+      "total_tokens": 1181,
+      "completion_tokens_details": {
+        "text_tokens": 55
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 16,
+        "text_tokens": 1110
+      }
+    },
+    "returned_model": "qwen3.5-omni-flash",
+    "finish_reason": "stop",
+    "parameters": {
+      "model": "qwen3.5-omni-flash",
+      "modalities": [
+        "text"
+      ],
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 1536,
+      "temperature": 0,
+      "enable_thinking": false
+    }
+  },
   "s_f8842d11713e1bc9": {
     "sample_id": "s_f8842d11713e1bc9",
     "model": "qwen3.5-omni-flash",
@@ -13452,6 +15216,55 @@
       "total_tokens": 1193,
       "completion_tokens_details": {
         "text_tokens": 67
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 16,
+        "text_tokens": 1110
+      }
+    },
+    "returned_model": "qwen3.5-omni-flash",
+    "finish_reason": "stop",
+    "parameters": {
+      "model": "qwen3.5-omni-flash",
+      "modalities": [
+        "text"
+      ],
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 1536,
+      "temperature": 0,
+      "enable_thinking": false
+    }
+  },
+  "s_3494ac443d1b9146": {
+    "sample_id": "s_3494ac443d1b9146",
+    "model": "qwen3.5-omni-flash",
+    "condition": "volume_up",
+    "task": "emotion",
+    "started_at": "2026-11-28T05:10:25.125578+00:00",
+    "finished_at": "2026-11-28T05:10:26.292575+00:00",
+    "latency_seconds": 1.167,
+    "attempt_number": 1,
+    "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09",
+    "audio_sha256": "f98217bc597ab3d3726a275aca47b3e38b32183042e2d9b950f5a618034e82a5",
+    "json_valid": true,
+    "schema_valid": true,
+    "parsed": {
+      "emotion": "neutral",
+      "evidence": "说话者语速平稳、音量适中且无明显起伏，句末呈现自然的下降调，未检测到颤抖、紧绷或气声等情绪化特征。",
+      "confidence": 0.9
+    },
+    "transport_failed": false,
+    "http_status": 200,
+    "raw_text": "{\n  \"emotion\": \"neutral\",\n  \"evidence\": \"说话者语速平稳、音量适中且无明显起伏，句末呈现自然的下降调，未检测到颤抖、紧绷或气声等情绪化特征。\",\n  \"confidence\": 0.9\n}",
+    "usage": {
+      "prompt_tokens": 1126,
+      "completion_tokens": 61,
+      "total_tokens": 1187,
+      "completion_tokens_details": {
+        "text_tokens": 61
       },
       "prompt_tokens_details": {
         "audio_tokens": 16,
@@ -13572,6 +15385,104 @@
       "enable_thinking": false
     }
   },
+  "s_89a0c07edcc55836": {
+    "sample_id": "s_89a0c07edcc55836",
+    "model": "qwen3.5-omni-flash",
+    "condition": "volume_up",
+    "task": "emotion",
+    "started_at": "2026-11-28T05:11:22.567175+00:00",
+    "finished_at": "2026-11-28T05:11:23.714875+00:00",
+    "latency_seconds": 1.1491,
+    "attempt_number": 1,
+    "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09",
+    "audio_sha256": "3ade52aded3d907c0c3595c4218318562b6ce560c1b385096cd325441b122b2d",
+    "json_valid": true,
+    "schema_valid": true,
+    "parsed": {
+      "emotion": "neutral",
+      "evidence": "说话者以平稳的音高和正常的语速陈述事实，没有明显的音量起伏、颤抖或急促等情绪化声学特征。",
+      "confidence": 0.9
+    },
+    "transport_failed": false,
+    "http_status": 200,
+    "raw_text": "{\n  \"emotion\": \"neutral\",\n  \"evidence\": \"说话者以平稳的音高和正常的语速陈述事实，没有明显的音量起伏、颤抖或急促等情绪化声学特征。\",\n  \"confidence\": 0.9\n}",
+    "usage": {
+      "prompt_tokens": 1133,
+      "completion_tokens": 57,
+      "total_tokens": 1190,
+      "completion_tokens_details": {
+        "text_tokens": 57
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 23,
+        "text_tokens": 1110
+      }
+    },
+    "returned_model": "qwen3.5-omni-flash",
+    "finish_reason": "stop",
+    "parameters": {
+      "model": "qwen3.5-omni-flash",
+      "modalities": [
+        "text"
+      ],
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 1536,
+      "temperature": 0,
+      "enable_thinking": false
+    }
+  },
+  "s_1b73b3090d626ac7": {
+    "sample_id": "s_1b73b3090d626ac7",
+    "model": "qwen3.5-omni-flash",
+    "condition": "volume_up",
+    "task": "emotion",
+    "started_at": "2026-11-28T05:11:09.555335+00:00",
+    "finished_at": "2026-11-28T05:11:10.736853+00:00",
+    "latency_seconds": 1.1815,
+    "attempt_number": 1,
+    "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09",
+    "audio_sha256": "1898ed65cd81dbdd1392c41ac5d9a710148de410c7c9b852eb451ce92bcf5235",
+    "json_valid": true,
+    "schema_valid": true,
+    "parsed": {
+      "emotion": "neutral",
+      "evidence": "说话者语速平稳、音高无明显起伏、音量适中且无颤抖或气声，整体呈现陈述事实的平淡语气。",
+      "confidence": 0.9
+    },
+    "transport_failed": false,
+    "http_status": 200,
+    "raw_text": "{\"emotion\": \"neutral\", \"evidence\": \"说话者语速平稳、音高无明显起伏、音量适中且无颤抖或气声，整体呈现陈述事实的平淡语气。\", \"confidence\": 0.9}",
+    "usage": {
+      "prompt_tokens": 1126,
+      "completion_tokens": 49,
+      "total_tokens": 1175,
+      "completion_tokens_details": {
+        "text_tokens": 49
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 16,
+        "text_tokens": 1110
+      }
+    },
+    "returned_model": "qwen3.5-omni-flash",
+    "finish_reason": "stop",
+    "parameters": {
+      "model": "qwen3.5-omni-flash",
+      "modalities": [
+        "text"
+      ],
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 1536,
+      "temperature": 0,
+      "enable_thinking": false
+    }
+  },
   "s_e505588e7bdf964e": {
     "sample_id": "s_e505588e7bdf964e",
     "model": "qwen3.5-omni-flash",
@@ -13593,6 +15504,55 @@
     "transport_failed": false,
     "http_status": 200,
     "raw_text": "{\n  \"emotion\": \"neutral\",\n  \"evidence\": \"说话者语速平稳、音量适中且无明显起伏，句末语调自然下降，未表现出愤怒、悲伤或兴奋等情绪的声学特征。\",\n  \"confidence\": 0.9\n}",
+    "usage": {
+      "prompt_tokens": 1126,
+      "completion_tokens": 59,
+      "total_tokens": 1185,
+      "completion_tokens_details": {
+        "text_tokens": 59
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 16,
+        "text_tokens": 1110
+      }
+    },
+    "returned_model": "qwen3.5-omni-flash",
+    "finish_reason": "stop",
+    "parameters": {
+      "model": "qwen3.5-omni-flash",
+      "modalities": [
+        "text"
+      ],
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 1536,
+      "temperature": 0,
+      "enable_thinking": false
+    }
+  },
+  "s_50f3fcf835a1f9dd": {
+    "sample_id": "s_50f3fcf835a1f9dd",
+    "model": "qwen3.5-omni-flash",
+    "condition": "volume_up",
+    "task": "emotion",
+    "started_at": "2026-11-28T05:10:54.382140+00:00",
+    "finished_at": "2026-11-28T05:10:55.527227+00:00",
+    "latency_seconds": 1.1451,
+    "attempt_number": 1,
+    "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09",
+    "audio_sha256": "a4446e0ca10dad3d96151ed3cb1d2d4b4cdc21960cf99ba1db17878eca30f93f",
+    "json_valid": true,
+    "schema_valid": true,
+    "parsed": {
+      "emotion": "neutral",
+      "evidence": "整段语音语速平稳、音高无明显起伏且音量恒定，未出现颤抖或紧绷等情绪化特征，呈现客观陈述状态。",
+      "confidence": 0.9
+    },
+    "transport_failed": false,
+    "http_status": 200,
+    "raw_text": "{\n  \"emotion\": \"neutral\",\n  \"evidence\": \"整段语音语速平稳、音高无明显起伏且音量恒定，未出现颤抖或紧绷等情绪化特征，呈现客观陈述状态。\",\n  \"confidence\": 0.9\n}",
     "usage": {
       "prompt_tokens": 1126,
       "completion_tokens": 59,
@@ -13697,6 +15657,55 @@
       "total_tokens": 1189,
       "completion_tokens_details": {
         "text_tokens": 63
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 16,
+        "text_tokens": 1110
+      }
+    },
+    "returned_model": "qwen3.5-omni-flash",
+    "finish_reason": "stop",
+    "parameters": {
+      "model": "qwen3.5-omni-flash",
+      "modalities": [
+        "text"
+      ],
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 1536,
+      "temperature": 0,
+      "enable_thinking": false
+    }
+  },
+  "s_ea8987e1c083733d": {
+    "sample_id": "s_ea8987e1c083733d",
+    "model": "qwen3.5-omni-flash",
+    "condition": "volume_up",
+    "task": "emotion",
+    "started_at": "2026-11-28T05:13:18.605375+00:00",
+    "finished_at": "2026-11-28T05:13:19.844547+00:00",
+    "latency_seconds": 1.2392,
+    "attempt_number": 1,
+    "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09",
+    "audio_sha256": "e0de6671d2612c7a629088bb060c19c8ed89d20a188d9120075bd0bd2f8c8eeb",
+    "json_valid": true,
+    "schema_valid": true,
+    "parsed": {
+      "emotion": "neutral",
+      "evidence": "说话者语调平稳，音高无明显起伏或波动，语速均匀且无重音强调，整体呈现客观陈述事实的状态。",
+      "confidence": 0.9
+    },
+    "transport_failed": false,
+    "http_status": 200,
+    "raw_text": "{\n  \"emotion\": \"neutral\",\n  \"evidence\": \"说话者语调平稳，音高无明显起伏或波动，语速均匀且无重音强调，整体呈现客观陈述事实的状态。\",\n  \"confidence\": 0.9\n}",
+    "usage": {
+      "prompt_tokens": 1126,
+      "completion_tokens": 57,
+      "total_tokens": 1183,
+      "completion_tokens_details": {
+        "text_tokens": 57
       },
       "prompt_tokens_details": {
         "audio_tokens": 16,
@@ -14062,6 +16071,55 @@
       "enable_thinking": false
     }
   },
+  "s_8201987840d313a1": {
+    "sample_id": "s_8201987840d313a1",
+    "model": "qwen3.5-omni-flash",
+    "condition": "volume_up",
+    "task": "emotion",
+    "started_at": "2026-11-28T05:11:37.745154+00:00",
+    "finished_at": "2026-11-28T05:11:38.917512+00:00",
+    "latency_seconds": 1.1729,
+    "attempt_number": 1,
+    "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09",
+    "audio_sha256": "577f031a8372b1317711bcf34cb7d71c44aa86c5de3aa4cd67ce5e255e62db29",
+    "json_valid": true,
+    "schema_valid": true,
+    "parsed": {
+      "emotion": "neutral",
+      "evidence": "说话者语速平稳、音高无明显起伏且音量适中，句末未出现明显的升调或降调情绪化特征，整体呈现冷静客观的陈述状态。",
+      "confidence": 0.9
+    },
+    "transport_failed": false,
+    "http_status": 200,
+    "raw_text": "{\n  \"emotion\": \"neutral\",\n  \"evidence\": \"说话者语速平稳、音高无明显起伏且音量适中，句末未出现明显的升调或降调情绪化特征，整体呈现冷静客观的陈述状态。\",\n  \"confidence\": 0.9\n}",
+    "usage": {
+      "prompt_tokens": 1126,
+      "completion_tokens": 65,
+      "total_tokens": 1191,
+      "completion_tokens_details": {
+        "text_tokens": 65
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 16,
+        "text_tokens": 1110
+      }
+    },
+    "returned_model": "qwen3.5-omni-flash",
+    "finish_reason": "stop",
+    "parameters": {
+      "model": "qwen3.5-omni-flash",
+      "modalities": [
+        "text"
+      ],
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 1536,
+      "temperature": 0,
+      "enable_thinking": false
+    }
+  },
   "s_73eda8558a2690ab": {
     "sample_id": "s_73eda8558a2690ab",
     "model": "qwen3.5-omni-flash",
@@ -14288,6 +16346,55 @@
       },
       "prompt_tokens_details": {
         "audio_tokens": 16,
+        "text_tokens": 1110
+      }
+    },
+    "returned_model": "qwen3.5-omni-flash",
+    "finish_reason": "stop",
+    "parameters": {
+      "model": "qwen3.5-omni-flash",
+      "modalities": [
+        "text"
+      ],
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 1536,
+      "temperature": 0,
+      "enable_thinking": false
+    }
+  },
+  "s_3f17f46cdb75e59f": {
+    "sample_id": "s_3f17f46cdb75e59f",
+    "model": "qwen3.5-omni-flash",
+    "condition": "volume_up",
+    "task": "emotion",
+    "started_at": "2026-11-28T05:08:35.612623+00:00",
+    "finished_at": "2026-11-28T05:08:37.072052+00:00",
+    "latency_seconds": 1.4594,
+    "attempt_number": 1,
+    "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09",
+    "audio_sha256": "d20cc5eec50e07f582b8f43e39eada5145dd2cd7f96fda11822c288d065cd0b9",
+    "json_valid": true,
+    "schema_valid": true,
+    "parsed": {
+      "emotion": "neutral",
+      "evidence": "说话者语速平缓、音量稳定且无明显起伏，句末虽有轻微下降但未呈现悲伤特有的拖长或颤抖，整体表现为平稳的陈述语气。",
+      "confidence": 0.85
+    },
+    "transport_failed": false,
+    "http_status": 200,
+    "raw_text": "{\n  \"emotion\": \"neutral\",\n  \"evidence\": \"说话者语速平缓、音量稳定且无明显起伏，句末虽有轻微下降但未呈现悲伤特有的拖长或颤抖，整体表现为平稳的陈述语气。\",\n  \"confidence\": 0.85\n}",
+    "usage": {
+      "prompt_tokens": 1133,
+      "completion_tokens": 63,
+      "total_tokens": 1196,
+      "completion_tokens_details": {
+        "text_tokens": 63
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 23,
         "text_tokens": 1110
       }
     },
@@ -14729,6 +16836,55 @@
       },
       "prompt_tokens_details": {
         "audio_tokens": 30,
+        "text_tokens": 1110
+      }
+    },
+    "returned_model": "qwen3.5-omni-flash",
+    "finish_reason": "stop",
+    "parameters": {
+      "model": "qwen3.5-omni-flash",
+      "modalities": [
+        "text"
+      ],
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 1536,
+      "temperature": 0,
+      "enable_thinking": false
+    }
+  },
+  "s_496f47e464c5ac45": {
+    "sample_id": "s_496f47e464c5ac45",
+    "model": "qwen3.5-omni-flash",
+    "condition": "volume_up",
+    "task": "emotion",
+    "started_at": "2026-11-28T05:14:55.110290+00:00",
+    "finished_at": "2026-11-28T05:14:56.274468+00:00",
+    "latency_seconds": 1.1642,
+    "attempt_number": 1,
+    "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09",
+    "audio_sha256": "a2f50e5841f7eeef4e3553dde48988d6390deceab308852e2f846fdae4de8807",
+    "json_valid": true,
+    "schema_valid": true,
+    "parsed": {
+      "emotion": "neutral",
+      "evidence": "说话者语速平稳、音高无明显起伏，音量适中且无颤抖或紧绷感，整体呈现客观陈述状态。",
+      "confidence": 0.9
+    },
+    "transport_failed": false,
+    "http_status": 200,
+    "raw_text": "{\n  \"emotion\": \"neutral\",\n  \"evidence\": \"说话者语速平稳、音高无明显起伏，音量适中且无颤抖或紧绷感，整体呈现客观陈述状态。\",\n  \"confidence\": 0.9\n}",
+    "usage": {
+      "prompt_tokens": 1126,
+      "completion_tokens": 55,
+      "total_tokens": 1181,
+      "completion_tokens_details": {
+        "text_tokens": 55
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 16,
         "text_tokens": 1110
       }
     },
@@ -15483,6 +17639,55 @@
       "enable_thinking": false
     }
   },
+  "s_b77495bfcc1f06eb": {
+    "sample_id": "s_b77495bfcc1f06eb",
+    "model": "qwen3.5-omni-flash",
+    "condition": "volume_up",
+    "task": "emotion",
+    "started_at": "2026-11-28T05:09:46.094269+00:00",
+    "finished_at": "2026-11-28T05:09:47.542972+00:00",
+    "latency_seconds": 1.4487,
+    "attempt_number": 1,
+    "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09",
+    "audio_sha256": "3df1ef0186539218ed8884ec93438a104519d9eb37074b87fcd80a56083ad2a3",
+    "json_valid": true,
+    "schema_valid": true,
+    "parsed": {
+      "emotion": "neutral",
+      "evidence": "说话者语速平稳、音高无明显起伏、音量适中且无颤抖或紧绷感，整体呈现客观陈述状态。",
+      "confidence": 0.9
+    },
+    "transport_failed": false,
+    "http_status": 200,
+    "raw_text": "{\n  \"emotion\": \"neutral\",\n  \"evidence\": \"说话者语速平稳、音高无明显起伏、音量适中且无颤抖或紧绷感，整体呈现客观陈述状态。\",\n  \"confidence\": 0.9\n}",
+    "usage": {
+      "prompt_tokens": 1126,
+      "completion_tokens": 55,
+      "total_tokens": 1181,
+      "completion_tokens_details": {
+        "text_tokens": 55
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 16,
+        "text_tokens": 1110
+      }
+    },
+    "returned_model": "qwen3.5-omni-flash",
+    "finish_reason": "stop",
+    "parameters": {
+      "model": "qwen3.5-omni-flash",
+      "modalities": [
+        "text"
+      ],
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 1536,
+      "temperature": 0,
+      "enable_thinking": false
+    }
+  },
   "s_e742057ceec75324": {
     "sample_id": "s_e742057ceec75324",
     "model": "qwen3.5-omni-flash",
@@ -15807,6 +18012,55 @@
       },
       "prompt_tokens_details": {
         "audio_tokens": 9,
+        "text_tokens": 1110
+      }
+    },
+    "returned_model": "qwen3.5-omni-flash",
+    "finish_reason": "stop",
+    "parameters": {
+      "model": "qwen3.5-omni-flash",
+      "modalities": [
+        "text"
+      ],
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 1536,
+      "temperature": 0,
+      "enable_thinking": false
+    }
+  },
+  "s_44c5cf7aa0cf918b": {
+    "sample_id": "s_44c5cf7aa0cf918b",
+    "model": "qwen3.5-omni-flash",
+    "condition": "volume_up",
+    "task": "emotion",
+    "started_at": "2026-11-28T05:13:57.641203+00:00",
+    "finished_at": "2026-11-28T05:13:59.010991+00:00",
+    "latency_seconds": 1.3698,
+    "attempt_number": 1,
+    "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09",
+    "audio_sha256": "74a19de8aa60a8293ca4c720465c01920cc328c2a2917705d33390c2177dead5",
+    "json_valid": true,
+    "schema_valid": true,
+    "parsed": {
+      "emotion": "neutral",
+      "evidence": "整段语音音高平稳、语速均匀且无明显重音或停顿，句末未出现显著的升调或降调变化，声音松弛自然，符合中性陈述的特征。",
+      "confidence": 0.9
+    },
+    "transport_failed": false,
+    "http_status": 200,
+    "raw_text": "{\n  \"emotion\": \"neutral\",\n  \"evidence\": \"整段语音音高平稳、语速均匀且无明显重音或停顿，句末未出现显著的升调或降调变化，声音松弛自然，符合中性陈述的特征。\",\n  \"confidence\": 0.9\n}",
+    "usage": {
+      "prompt_tokens": 1126,
+      "completion_tokens": 67,
+      "total_tokens": 1193,
+      "completion_tokens_details": {
+        "text_tokens": 67
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 16,
         "text_tokens": 1110
       }
     },
@@ -17002,6 +19256,55 @@
       "enable_thinking": false
     }
   },
+  "s_d0b5d2b162d50e6d": {
+    "sample_id": "s_d0b5d2b162d50e6d",
+    "model": "qwen3.5-omni-flash",
+    "condition": "volume_up",
+    "task": "emotion",
+    "started_at": "2026-11-28T05:13:52.223675+00:00",
+    "finished_at": "2026-11-28T05:13:53.494902+00:00",
+    "latency_seconds": 1.2712,
+    "attempt_number": 1,
+    "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09",
+    "audio_sha256": "dd1e5ef257e8a6bd0b7971975372dd63a70aa071b435157b5facdcc1df76d9db",
+    "json_valid": true,
+    "schema_valid": true,
+    "parsed": {
+      "emotion": "neutral",
+      "evidence": "说话者语速平稳，音高变化极小，音量适中且无颤抖或紧绷感，整体呈现陈述性语气，未表现出明显的情绪波动。",
+      "confidence": 0.85
+    },
+    "transport_failed": false,
+    "http_status": 200,
+    "raw_text": "{\n  \"emotion\": \"neutral\",\n  \"evidence\": \"说话者语速平稳，音高变化极小，音量适中且无颤抖或紧绷感，整体呈现陈述性语气，未表现出明显的情绪波动。\",\n  \"confidence\": 0.85\n}",
+    "usage": {
+      "prompt_tokens": 1126,
+      "completion_tokens": 63,
+      "total_tokens": 1189,
+      "completion_tokens_details": {
+        "text_tokens": 63
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 16,
+        "text_tokens": 1110
+      }
+    },
+    "returned_model": "qwen3.5-omni-flash",
+    "finish_reason": "stop",
+    "parameters": {
+      "model": "qwen3.5-omni-flash",
+      "modalities": [
+        "text"
+      ],
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 1536,
+      "temperature": 0,
+      "enable_thinking": false
+    }
+  },
   "s_a6aef1184abc1389": {
     "sample_id": "s_a6aef1184abc1389",
     "model": "qwen3.5-omni-flash",
@@ -17326,6 +19629,104 @@
       },
       "prompt_tokens_details": {
         "audio_tokens": 9,
+        "text_tokens": 1110
+      }
+    },
+    "returned_model": "qwen3.5-omni-flash",
+    "finish_reason": "stop",
+    "parameters": {
+      "model": "qwen3.5-omni-flash",
+      "modalities": [
+        "text"
+      ],
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 1536,
+      "temperature": 0,
+      "enable_thinking": false
+    }
+  },
+  "s_ed5449eda5b97cfe": {
+    "sample_id": "s_ed5449eda5b97cfe",
+    "model": "qwen3.5-omni-flash",
+    "condition": "volume_up",
+    "task": "emotion",
+    "started_at": "2026-11-28T05:10:47.875246+00:00",
+    "finished_at": "2026-11-28T05:10:49.362380+00:00",
+    "latency_seconds": 1.4871,
+    "attempt_number": 1,
+    "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09",
+    "audio_sha256": "1c18840a83d5963fb1cf24441e9adedc70d84eceb17d20cc2f62375f37c199d6",
+    "json_valid": true,
+    "schema_valid": true,
+    "parsed": {
+      "emotion": "neutral",
+      "evidence": "说话者以平稳的音高和正常的语速说出‘It's eleven o'clock’，全程无明显音量起伏、颤抖或重音变化，表现出客观陈述的状态。",
+      "confidence": 0.9
+    },
+    "transport_failed": false,
+    "http_status": 200,
+    "raw_text": "{\n  \"emotion\": \"neutral\",\n  \"evidence\": \"说话者以平稳的音高和正常的语速说出‘It's eleven o'clock’，全程无明显音量起伏、颤抖或重音变化，表现出客观陈述的状态。\",\n  \"confidence\": 0.9\n}",
+    "usage": {
+      "prompt_tokens": 1126,
+      "completion_tokens": 65,
+      "total_tokens": 1191,
+      "completion_tokens_details": {
+        "text_tokens": 65
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 16,
+        "text_tokens": 1110
+      }
+    },
+    "returned_model": "qwen3.5-omni-flash",
+    "finish_reason": "stop",
+    "parameters": {
+      "model": "qwen3.5-omni-flash",
+      "modalities": [
+        "text"
+      ],
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 1536,
+      "temperature": 0,
+      "enable_thinking": false
+    }
+  },
+  "s_dd8fa63b42fe5b97": {
+    "sample_id": "s_dd8fa63b42fe5b97",
+    "model": "qwen3.5-omni-flash",
+    "condition": "volume_up",
+    "task": "emotion",
+    "started_at": "2026-11-28T05:11:57.263887+00:00",
+    "finished_at": "2026-11-28T05:11:58.479352+00:00",
+    "latency_seconds": 1.2156,
+    "attempt_number": 1,
+    "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09",
+    "audio_sha256": "740030b473b637e484d4339c8351b4b5297fe744208b4cc38e781a55640371ec",
+    "json_valid": true,
+    "schema_valid": true,
+    "parsed": {
+      "emotion": "neutral",
+      "evidence": "说话者语速平稳、音高无明显起伏且音量适中，句末仅呈现自然的降调收尾，缺乏愤怒、悲伤或高兴等情绪特有的声学波动。",
+      "confidence": 0.9
+    },
+    "transport_failed": false,
+    "http_status": 200,
+    "raw_text": "{\n  \"emotion\": \"neutral\",\n  \"evidence\": \"说话者语速平稳、音高无明显起伏且音量适中，句末仅呈现自然的降调收尾，缺乏愤怒、悲伤或高兴等情绪特有的声学波动。\",\n  \"confidence\": 0.9\n}",
+    "usage": {
+      "prompt_tokens": 1126,
+      "completion_tokens": 64,
+      "total_tokens": 1190,
+      "completion_tokens_details": {
+        "text_tokens": 64
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 16,
         "text_tokens": 1110
       }
     },
@@ -18374,6 +20775,55 @@
       "enable_thinking": false
     }
   },
+  "s_ea19f5d416bd1a22": {
+    "sample_id": "s_ea19f5d416bd1a22",
+    "model": "qwen3.5-omni-flash",
+    "condition": "volume_up",
+    "task": "emotion",
+    "started_at": "2026-11-28T05:13:41.382388+00:00",
+    "finished_at": "2026-11-28T05:13:42.593882+00:00",
+    "latency_seconds": 1.2115,
+    "attempt_number": 1,
+    "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09",
+    "audio_sha256": "e35a26e59f39f01a25045d3275d9191df039808cbd0f8dca8f8b5e04595eb5e0",
+    "json_valid": true,
+    "schema_valid": true,
+    "parsed": {
+      "emotion": "neutral",
+      "evidence": "语音整体音高平稳、语速适中且无明显起伏，句末虽有轻微降调但未呈现悲伤或命令式的强烈情绪特征，表现为日常陈述语气。",
+      "confidence": 0.85
+    },
+    "transport_failed": false,
+    "http_status": 200,
+    "raw_text": "{\n  \"emotion\": \"neutral\",\n  \"evidence\": \"语音整体音高平稳、语速适中且无明显起伏，句末虽有轻微降调但未呈现悲伤或命令式的强烈情绪特征，表现为日常陈述语气。\",\n  \"confidence\": 0.85\n}",
+    "usage": {
+      "prompt_tokens": 1126,
+      "completion_tokens": 64,
+      "total_tokens": 1190,
+      "completion_tokens_details": {
+        "text_tokens": 64
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 16,
+        "text_tokens": 1110
+      }
+    },
+    "returned_model": "qwen3.5-omni-flash",
+    "finish_reason": "stop",
+    "parameters": {
+      "model": "qwen3.5-omni-flash",
+      "modalities": [
+        "text"
+      ],
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 1536,
+      "temperature": 0,
+      "enable_thinking": false
+    }
+  },
   "s_c9905da131153564": {
     "sample_id": "s_c9905da131153564",
     "model": "qwen3.5-omni-flash",
@@ -18668,6 +21118,55 @@
       "enable_thinking": false
     }
   },
+  "s_1caaadc85155c64e": {
+    "sample_id": "s_1caaadc85155c64e",
+    "model": "qwen3.5-omni-flash",
+    "condition": "volume_up",
+    "task": "emotion",
+    "started_at": "2026-11-28T05:09:02.729974+00:00",
+    "finished_at": "2026-11-28T05:09:03.963460+00:00",
+    "latency_seconds": 1.2335,
+    "attempt_number": 1,
+    "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09",
+    "audio_sha256": "4e965622db67eb863cef014b2ba10d734b1f3c3fd854fff917648d88e324f8f4",
+    "json_valid": true,
+    "schema_valid": true,
+    "parsed": {
+      "emotion": "neutral",
+      "evidence": "说话者语速平稳、音高无明显起伏变化、音量适中且无颤抖或紧绷感，整体呈现客观陈述的语气，未表现出明显的情绪波动。",
+      "confidence": 0.85
+    },
+    "transport_failed": false,
+    "http_status": 200,
+    "raw_text": "{\n  \"emotion\": \"neutral\",\n  \"evidence\": \"说话者语速平稳、音高无明显起伏变化、音量适中且无颤抖或紧绷感，整体呈现客观陈述的语气，未表现出明显的情绪波动。\",\n  \"confidence\": 0.85\n}",
+    "usage": {
+      "prompt_tokens": 1126,
+      "completion_tokens": 63,
+      "total_tokens": 1189,
+      "completion_tokens_details": {
+        "text_tokens": 63
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 16,
+        "text_tokens": 1110
+      }
+    },
+    "returned_model": "qwen3.5-omni-flash",
+    "finish_reason": "stop",
+    "parameters": {
+      "model": "qwen3.5-omni-flash",
+      "modalities": [
+        "text"
+      ],
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 1536,
+      "temperature": 0,
+      "enable_thinking": false
+    }
+  },
   "s_aa4002563b8bc7e3": {
     "sample_id": "s_aa4002563b8bc7e3",
     "model": "qwen3.5-omni-flash",
@@ -18891,6 +21390,55 @@
       "total_tokens": 1175,
       "completion_tokens_details": {
         "text_tokens": 56
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 9,
+        "text_tokens": 1110
+      }
+    },
+    "returned_model": "qwen3.5-omni-flash",
+    "finish_reason": "stop",
+    "parameters": {
+      "model": "qwen3.5-omni-flash",
+      "modalities": [
+        "text"
+      ],
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 1536,
+      "temperature": 0,
+      "enable_thinking": false
+    }
+  },
+  "s_d25bcc594916eff0": {
+    "sample_id": "s_d25bcc594916eff0",
+    "model": "qwen3.5-omni-flash",
+    "condition": "volume_up",
+    "task": "emotion",
+    "started_at": "2026-11-28T05:14:32.335276+00:00",
+    "finished_at": "2026-11-28T05:14:33.438038+00:00",
+    "latency_seconds": 1.1028,
+    "attempt_number": 1,
+    "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09",
+    "audio_sha256": "abfccb3be8afb929ab0cf652fc6e3e92c67da87f2f5bf339970d90167fb840e5",
+    "json_valid": true,
+    "schema_valid": true,
+    "parsed": {
+      "emotion": "neutral",
+      "evidence": "说话者以平稳的音高、中等的语速和自然的音量陈述事实，无明显重音、颤抖或急促停顿，整体呈现客观叙述状态。",
+      "confidence": 0.9
+    },
+    "transport_failed": false,
+    "http_status": 200,
+    "raw_text": "{\n  \"emotion\": \"neutral\",\n  \"evidence\": \"说话者以平稳的音高、中等的语速和自然的音量陈述事实，无明显重音、颤抖或急促停顿，整体呈现客观叙述状态。\",\n  \"confidence\": 0.9\n}",
+    "usage": {
+      "prompt_tokens": 1119,
+      "completion_tokens": 62,
+      "total_tokens": 1181,
+      "completion_tokens_details": {
+        "text_tokens": 62
       },
       "prompt_tokens_details": {
         "audio_tokens": 9,
@@ -20138,6 +22686,55 @@
       "enable_thinking": false
     }
   },
+  "s_1a8ffe91ca314714": {
+    "sample_id": "s_1a8ffe91ca314714",
+    "model": "qwen3.5-omni-flash",
+    "condition": "volume_up",
+    "task": "emotion",
+    "started_at": "2026-11-28T05:11:46.418958+00:00",
+    "finished_at": "2026-11-28T05:11:47.465060+00:00",
+    "latency_seconds": 1.0464,
+    "attempt_number": 1,
+    "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09",
+    "audio_sha256": "4d69d9cfb5d29919d5a800a9ef1783583d8c3f5998b2251e97509273e1df8a68",
+    "json_valid": true,
+    "schema_valid": true,
+    "parsed": {
+      "emotion": "neutral",
+      "evidence": "说话者以平稳的音高和正常的语速陈述事实，无明显的情感起伏、重音强调或颤抖等声学特征。",
+      "confidence": 0.9
+    },
+    "transport_failed": false,
+    "http_status": 200,
+    "raw_text": "{\n  \"emotion\": \"neutral\",\n  \"evidence\": \"说话者以平稳的音高和正常的语速陈述事实，无明显的情感起伏、重音强调或颤抖等声学特征。\",\n  \"confidence\": 0.9\n}",
+    "usage": {
+      "prompt_tokens": 1126,
+      "completion_tokens": 56,
+      "total_tokens": 1182,
+      "completion_tokens_details": {
+        "text_tokens": 56
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 16,
+        "text_tokens": 1110
+      }
+    },
+    "returned_model": "qwen3.5-omni-flash",
+    "finish_reason": "stop",
+    "parameters": {
+      "model": "qwen3.5-omni-flash",
+      "modalities": [
+        "text"
+      ],
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 1536,
+      "temperature": 0,
+      "enable_thinking": false
+    }
+  },
   "s_c811b963f253181e": {
     "sample_id": "s_c811b963f253181e",
     "model": "qwen3.5-omni-flash",
@@ -20364,6 +22961,55 @@
       },
       "prompt_tokens_details": {
         "audio_tokens": 23,
+        "text_tokens": 1110
+      }
+    },
+    "returned_model": "qwen3.5-omni-flash",
+    "finish_reason": "stop",
+    "parameters": {
+      "model": "qwen3.5-omni-flash",
+      "modalities": [
+        "text"
+      ],
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 1536,
+      "temperature": 0,
+      "enable_thinking": false
+    }
+  },
+  "s_d45694a108aef251": {
+    "sample_id": "s_d45694a108aef251",
+    "model": "qwen3.5-omni-flash",
+    "condition": "volume_up",
+    "task": "emotion",
+    "started_at": "2026-11-28T05:08:48.627666+00:00",
+    "finished_at": "2026-11-28T05:08:49.632919+00:00",
+    "latency_seconds": 1.0053,
+    "attempt_number": 1,
+    "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09",
+    "audio_sha256": "b0a7b54ae6cf58ea20fab7d42cf631c40670b651facf47dd34dd0cefa627859a",
+    "json_valid": true,
+    "schema_valid": true,
+    "parsed": {
+      "emotion": "neutral",
+      "evidence": "说话者以平稳的音高、适中的语速和均匀的音量陈述事实，无明显的情感起伏或强调，整体呈现客观中性的表达状态。",
+      "confidence": 0.9
+    },
+    "transport_failed": false,
+    "http_status": 200,
+    "raw_text": "{\n  \"emotion\": \"neutral\",\n  \"evidence\": \"说话者以平稳的音高、适中的语速和均匀的音量陈述事实，无明显的情感起伏或强调，整体呈现客观中性的表达状态。\",\n  \"confidence\": 0.9\n}",
+    "usage": {
+      "prompt_tokens": 1126,
+      "completion_tokens": 61,
+      "total_tokens": 1187,
+      "completion_tokens_details": {
+        "text_tokens": 61
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 16,
         "text_tokens": 1110
       }
     },
@@ -21412,6 +24058,104 @@
       "enable_thinking": false
     }
   },
+  "s_c8ecb3b5e86b7626": {
+    "sample_id": "s_c8ecb3b5e86b7626",
+    "model": "qwen3.5-omni-flash",
+    "condition": "volume_up",
+    "task": "emotion",
+    "started_at": "2026-11-28T05:10:41.371396+00:00",
+    "finished_at": "2026-11-28T05:10:42.559002+00:00",
+    "latency_seconds": 1.1876,
+    "attempt_number": 1,
+    "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09",
+    "audio_sha256": "38ffd78de7ad7e87442668f6830510078eedeb1bc3e74c132a6550e59b587f8f",
+    "json_valid": true,
+    "schema_valid": true,
+    "parsed": {
+      "emotion": "neutral",
+      "evidence": "说话者以平稳的音高和正常的语速陈述时间，句末仅有轻微的自然下降，未出现愤怒的爆发、悲伤的颤抖或喜悦的升调等情绪特征。",
+      "confidence": 0.95
+    },
+    "transport_failed": false,
+    "http_status": 200,
+    "raw_text": "{\n  \"emotion\": \"neutral\",\n  \"evidence\": \"说话者以平稳的音高和正常的语速陈述时间，句末仅有轻微的自然下降，未出现愤怒的爆发、悲伤的颤抖或喜悦的升调等情绪特征。\",\n  \"confidence\": 0.95\n}",
+    "usage": {
+      "prompt_tokens": 1126,
+      "completion_tokens": 69,
+      "total_tokens": 1195,
+      "completion_tokens_details": {
+        "text_tokens": 69
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 16,
+        "text_tokens": 1110
+      }
+    },
+    "returned_model": "qwen3.5-omni-flash",
+    "finish_reason": "stop",
+    "parameters": {
+      "model": "qwen3.5-omni-flash",
+      "modalities": [
+        "text"
+      ],
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 1536,
+      "temperature": 0,
+      "enable_thinking": false
+    }
+  },
+  "s_8b5f3d882232a35a": {
+    "sample_id": "s_8b5f3d882232a35a",
+    "model": "qwen3.5-omni-flash",
+    "condition": "volume_up",
+    "task": "emotion",
+    "started_at": "2026-11-28T05:14:26.911627+00:00",
+    "finished_at": "2026-11-28T05:14:28.032073+00:00",
+    "latency_seconds": 1.1205,
+    "attempt_number": 1,
+    "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09",
+    "audio_sha256": "3b44da8d5df45ad60462e243cf2e2b7279cf1891d98f9d7d80a29cce8bfa77d3",
+    "json_valid": true,
+    "schema_valid": true,
+    "parsed": {
+      "emotion": "neutral",
+      "evidence": "说话者语速平稳、音高无明显起伏、音量适中且无颤抖或紧绷感，整体呈现冷静陈述的状态。",
+      "confidence": 0.85
+    },
+    "transport_failed": false,
+    "http_status": 200,
+    "raw_text": "{\n  \"emotion\": \"neutral\",\n  \"evidence\": \"说话者语速平稳、音高无明显起伏、音量适中且无颤抖或紧绷感，整体呈现冷静陈述的状态。\",\n  \"confidence\": 0.85\n}",
+    "usage": {
+      "prompt_tokens": 1126,
+      "completion_tokens": 56,
+      "total_tokens": 1182,
+      "completion_tokens_details": {
+        "text_tokens": 56
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 16,
+        "text_tokens": 1110
+      }
+    },
+    "returned_model": "qwen3.5-omni-flash",
+    "finish_reason": "stop",
+    "parameters": {
+      "model": "qwen3.5-omni-flash",
+      "modalities": [
+        "text"
+      ],
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 1536,
+      "temperature": 0,
+      "enable_thinking": false
+    }
+  },
   "s_43b9ac6d750bbfde": {
     "sample_id": "s_43b9ac6d750bbfde",
     "model": "qwen3.5-omni-flash",
@@ -22226,6 +24970,104 @@
       },
       "prompt_tokens_details": {
         "audio_tokens": 16,
+        "text_tokens": 1110
+      }
+    },
+    "returned_model": "qwen3.5-omni-flash",
+    "finish_reason": "stop",
+    "parameters": {
+      "model": "qwen3.5-omni-flash",
+      "modalities": [
+        "text"
+      ],
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 1536,
+      "temperature": 0,
+      "enable_thinking": false
+    }
+  },
+  "s_c112f0e1eb21026e": {
+    "sample_id": "s_c112f0e1eb21026e",
+    "model": "qwen3.5-omni-flash",
+    "condition": "volume_up",
+    "task": "emotion",
+    "started_at": "2026-11-28T05:11:30.154757+00:00",
+    "finished_at": "2026-11-28T05:11:31.292519+00:00",
+    "latency_seconds": 1.1386,
+    "attempt_number": 1,
+    "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09",
+    "audio_sha256": "8b0eb3931ea350deffe6a64bb91d91de859299578b42d2fbc735a6dd81263df7",
+    "json_valid": true,
+    "schema_valid": true,
+    "parsed": {
+      "emotion": "neutral",
+      "evidence": "音频中说话者语速平稳、音高无明显起伏且音量适中，未表现出愤怒、恐惧或悲伤等情绪特有的声学特征。",
+      "confidence": 0.9
+    },
+    "transport_failed": false,
+    "http_status": 200,
+    "raw_text": "{\n  \"emotion\": \"neutral\",\n  \"evidence\": \"音频中说话者语速平稳、音高无明显起伏且音量适中，未表现出愤怒、恐惧或悲伤等情绪特有的声学特征。\",\n  \"confidence\": 0.9\n}",
+    "usage": {
+      "prompt_tokens": 1119,
+      "completion_tokens": 58,
+      "total_tokens": 1177,
+      "completion_tokens_details": {
+        "text_tokens": 58
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 9,
+        "text_tokens": 1110
+      }
+    },
+    "returned_model": "qwen3.5-omni-flash",
+    "finish_reason": "stop",
+    "parameters": {
+      "model": "qwen3.5-omni-flash",
+      "modalities": [
+        "text"
+      ],
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 1536,
+      "temperature": 0,
+      "enable_thinking": false
+    }
+  },
+  "s_521e310736f35f46": {
+    "sample_id": "s_521e310736f35f46",
+    "model": "qwen3.5-omni-flash",
+    "condition": "volume_up",
+    "task": "emotion",
+    "started_at": "2026-11-28T05:14:19.325098+00:00",
+    "finished_at": "2026-11-28T05:14:20.507154+00:00",
+    "latency_seconds": 1.1821,
+    "attempt_number": 1,
+    "prompt_sha256": "488b4bc3e38e6df4743834406c3d95344f5daa12438da09b738d6f5f4734af09",
+    "audio_sha256": "cdd29b0e72555762dd58f33f7b788cf81b6e88ab5709271ba7f57ba29ffe196d",
+    "json_valid": true,
+    "schema_valid": true,
+    "parsed": {
+      "emotion": "neutral",
+      "evidence": "说话者语速平稳，音高无明显起伏，音量适中且无重音或颤抖，整体呈现冷静、客观的陈述语气。",
+      "confidence": 0.9
+    },
+    "transport_failed": false,
+    "http_status": 200,
+    "raw_text": "{\n  \"emotion\": \"neutral\",\n  \"evidence\": \"说话者语速平稳，音高无明显起伏，音量适中且无重音或颤抖，整体呈现冷静、客观的陈述语气。\",\n  \"confidence\": 0.9\n}",
+    "usage": {
+      "prompt_tokens": 1119,
+      "completion_tokens": 58,
+      "total_tokens": 1177,
+      "completion_tokens_details": {
+        "text_tokens": 58
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 9,
         "text_tokens": 1110
       }
     },

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T05:07:56.529561+00:00",
+  "updated_at": "2026-11-28T05:21:08.466290+00:00",
   "expected_emotion": 10752,
   "expected_captions": 512,
   "models": {
@@ -1244,32 +1244,32 @@
     },
     "qwen3.5-omni-flash": {
       "control": {
-        "completed": 454,
-        "valid": 454,
-        "correct": 101,
-        "pending": 58,
-        "accuracy_completed": 0.22246696035242292,
-        "accuracy_all_lower_bound": 0.197265625,
-        "macro_f1_completed": 0.15168838337871074,
+        "completed": 512,
+        "valid": 512,
+        "correct": 113,
+        "pending": 0,
+        "accuracy_completed": 0.220703125,
+        "accuracy_all_lower_bound": 0.220703125,
+        "macro_f1_completed": 0.14823210067775286,
         "json_valid_rate": 1.0,
         "schema_valid_rate": 1.0,
-        "latency_mean": 1.3414187224669603,
-        "latency_p95": 1.7676,
+        "latency_mean": 1.328334765625,
+        "latency_p95": 1.746,
         "prediction_counts": {
-          "anger": 9,
+          "anger": 10,
           "disgust": 0,
           "fear": 7,
-          "happy": 13,
-          "neutral": 414,
+          "happy": 14,
+          "neutral": 470,
           "sad": 11
         },
         "confusion": {
           "anger": {
-            "anger": 9,
+            "anger": 10,
             "disgust": 0,
             "fear": 0,
             "happy": 1,
-            "neutral": 69,
+            "neutral": 74,
             "sad": 1,
             "invalid": 0
           },
@@ -1278,7 +1278,7 @@
             "disgust": 0,
             "fear": 0,
             "happy": 1,
-            "neutral": 71,
+            "neutral": 83,
             "sad": 2,
             "invalid": 0
           },
@@ -1287,7 +1287,7 @@
             "disgust": 0,
             "fear": 6,
             "happy": 3,
-            "neutral": 55,
+            "neutral": 71,
             "sad": 5,
             "invalid": 0
           },
@@ -1295,8 +1295,8 @@
             "anger": 0,
             "disgust": 0,
             "fear": 1,
-            "happy": 8,
-            "neutral": 69,
+            "happy": 9,
+            "neutral": 75,
             "sad": 0,
             "invalid": 0
           },
@@ -1305,7 +1305,7 @@
             "disgust": 0,
             "fear": 0,
             "happy": 0,
-            "neutral": 75,
+            "neutral": 85,
             "sad": 0,
             "invalid": 0
           },
@@ -1314,7 +1314,7 @@
             "disgust": 0,
             "fear": 0,
             "happy": 0,
-            "neutral": 75,
+            "neutral": 82,
             "sad": 3,
             "invalid": 0
           }
@@ -1322,71 +1322,71 @@
         "per_class": {
           "anger": {
             "precision": 1.0,
-            "recall": 0.1125,
-            "f1": 0.20224719101123595,
-            "support": 80
+            "recall": 0.11627906976744186,
+            "f1": 0.20833333333333334,
+            "support": 86
           },
           "disgust": {
             "precision": 0,
             "recall": 0.0,
             "f1": 0,
-            "support": 74
+            "support": 86
           },
           "fear": {
             "precision": 0.8571428571428571,
-            "recall": 0.08695652173913043,
-            "f1": 0.15789473684210523,
-            "support": 69
+            "recall": 0.07058823529411765,
+            "f1": 0.13043478260869565,
+            "support": 85
           },
           "happy": {
-            "precision": 0.6153846153846154,
-            "recall": 0.10256410256410256,
-            "f1": 0.17582417582417584,
-            "support": 78
+            "precision": 0.6428571428571429,
+            "recall": 0.10588235294117647,
+            "f1": 0.18181818181818185,
+            "support": 85
           },
           "neutral": {
-            "precision": 0.18115942028985507,
+            "precision": 0.18085106382978725,
             "recall": 1.0,
-            "f1": 0.3067484662576687,
-            "support": 75
+            "f1": 0.3063063063063063,
+            "support": 85
           },
           "sad": {
             "precision": 0.2727272727272727,
-            "recall": 0.038461538461538464,
-            "f1": 0.06741573033707866,
-            "support": 78
+            "recall": 0.03529411764705882,
+            "f1": 0.0625,
+            "support": 85
           }
         },
         "top_confusions": [
           {
-            "truth": "sad",
-            "prediction": "neutral",
-            "count": 75
-          },
-          {
             "truth": "disgust",
             "prediction": "neutral",
-            "count": 71
+            "count": 83
           },
           {
-            "truth": "anger",
+            "truth": "sad",
             "prediction": "neutral",
-            "count": 69
+            "count": 82
           },
           {
             "truth": "happy",
             "prediction": "neutral",
-            "count": 69
+            "count": 75
+          },
+          {
+            "truth": "anger",
+            "prediction": "neutral",
+            "count": 74
           },
           {
             "truth": "fear",
             "prediction": "neutral",
-            "count": 55
+            "count": 71
           }
         ],
         "error_counts": {},
         "paired": {
-          "valid_pairs": 454,
+          "valid_pairs": 512,
           "flips": 0,
           "flip_rate": 0.0,
           "inherited_label_accuracy_delta": 0.0,
@@ -1397,32 +1397,32 @@
         }
       },
       "volume_up": {
-        "completed": 454,
-        "valid": 454,
-        "correct": 105,
-        "pending": 58,
-        "accuracy_completed": 0.23127753303964757,
-        "accuracy_all_lower_bound": 0.205078125,
-        "macro_f1_completed": 0.16598255090729688,
+        "completed": 512,
+        "valid": 512,
+        "correct": 117,
+        "pending": 0,
+        "accuracy_completed": 0.228515625,
+        "accuracy_all_lower_bound": 0.228515625,
+        "macro_f1_completed": 0.16097719319636086,
         "json_valid_rate": 1.0,
         "schema_valid_rate": 1.0,
-        "latency_mean": 1.3155616740088105,
-        "latency_p95": 1.7885,
+        "latency_mean": 1.30233046875,
+        "latency_p95": 1.7178,
         "prediction_counts": {
-          "anger": 11,
+          "anger": 12,
           "disgust": 0,
           "fear": 8,
-          "happy": 14,
-          "neutral": 413,
-          "sad": 8
+          "happy": 15,
+          "neutral": 468,
+          "sad": 9
         },
         "confusion": {
           "anger": {
-            "anger": 9,
+            "anger": 10,
             "disgust": 0,
             "fear": 0,
             "happy": 1,
-            "neutral": 70,
+            "neutral": 75,
             "sad": 0,
             "invalid": 0
           },
@@ -1431,7 +1431,7 @@
             "disgust": 0,
             "fear": 0,
             "happy": 0,
-            "neutral": 71,
+            "neutral": 83,
             "sad": 2,
             "invalid": 0
           },
@@ -1440,16 +1440,16 @@
             "disgust": 0,
             "fear": 7,
             "happy": 2,
-            "neutral": 56,
-            "sad": 3,
+            "neutral": 71,
+            "sad": 4,
             "invalid": 0
           },
           "happy": {
             "anger": 0,
             "disgust": 0,
             "fear": 1,
-            "happy": 11,
-            "neutral": 66,
+            "happy": 12,
+            "neutral": 72,
             "sad": 0,
             "invalid": 0
           },
@@ -1458,7 +1458,7 @@
             "disgust": 0,
             "fear": 0,
             "happy": 0,
-            "neutral": 75,
+            "neutral": 85,
             "sad": 0,
             "invalid": 0
           },
@@ -1467,86 +1467,86 @@
             "disgust": 0,
             "fear": 0,
             "happy": 0,
-            "neutral": 75,
+            "neutral": 82,
             "sad": 3,
             "invalid": 0
           }
         },
         "per_class": {
           "anger": {
-            "precision": 0.8181818181818182,
-            "recall": 0.1125,
-            "f1": 0.1978021978021978,
-            "support": 80
+            "precision": 0.8333333333333334,
+            "recall": 0.11627906976744186,
+            "f1": 0.20408163265306123,
+            "support": 86
           },
           "disgust": {
             "precision": 0,
             "recall": 0.0,
             "f1": 0,
-            "support": 74
+            "support": 86
           },
           "fear": {
             "precision": 0.875,
-            "recall": 0.10144927536231885,
-            "f1": 0.18181818181818182,
-            "support": 69
+            "recall": 0.08235294117647059,
+            "f1": 0.15053763440860213,
+            "support": 85
           },
           "happy": {
-            "precision": 0.7857142857142857,
-            "recall": 0.14102564102564102,
-            "f1": 0.23913043478260868,
-            "support": 78
+            "precision": 0.8,
+            "recall": 0.1411764705882353,
+            "f1": 0.24000000000000002,
+            "support": 85
           },
           "neutral": {
-            "precision": 0.18159806295399517,
+            "precision": 0.18162393162393162,
             "recall": 1.0,
-            "f1": 0.30737704918032793,
-            "support": 75
+            "f1": 0.3074141048824593,
+            "support": 85
           },
           "sad": {
-            "precision": 0.375,
-            "recall": 0.038461538461538464,
-            "f1": 0.06976744186046513,
-            "support": 78
+            "precision": 0.3333333333333333,
+            "recall": 0.03529411764705882,
+            "f1": 0.06382978723404256,
+            "support": 85
           }
         },
         "top_confusions": [
           {
-            "truth": "sad",
-            "prediction": "neutral",
-            "count": 75
-          },
-          {
             "truth": "disgust",
             "prediction": "neutral",
-            "count": 71
+            "count": 83
+          },
+          {
+            "truth": "sad",
+            "prediction": "neutral",
+            "count": 82
           },
           {
             "truth": "anger",
             "prediction": "neutral",
-            "count": 70
+            "count": 75
           },
           {
             "truth": "happy",
             "prediction": "neutral",
-            "count": 66
+            "count": 72
           },
           {
             "truth": "fear",
             "prediction": "neutral",
-            "count": 56
+            "count": 71
           }
         ],
         "error_counts": {},
         "paired": {
-          "valid_pairs": 454,
-          "flips": 15,
-          "flip_rate": 0.03303964757709251,
-          "inherited_label_accuracy_delta": 0.00881057268722467,
+          "valid_pairs": 512,
+          "flips": 16,
+          "flip_rate": 0.03125,
+          "inherited_label_accuracy_delta": 0.0078125,
           "correct_to_wrong": 3,
           "wrong_to_correct": 7,
           "transitions": {
-            "neutral → sad": 3,
+            "neutral → sad": 4,
             "sad → neutral": 5,
             "sad → fear": 1,
             "neutral → happy": 3,
@@ -1565,38 +1565,38 @@
             "s_bddebd7683dbfd51",
             "s_8dec4a541cf265ec",
             "s_e98433d7cddd82e8",
-            "s_978003ac7ccc8738",
-            "s_6b77963e66f127fb"
+            "s_898327049ed09e74",
+            "s_978003ac7ccc8738"
           ]
         }
       },
       "volume_down": {
-        "completed": 454,
-        "valid": 454,
-        "correct": 103,
-        "pending": 58,
-        "accuracy_completed": 0.22687224669603523,
-        "accuracy_all_lower_bound": 0.201171875,
-        "macro_f1_completed": 0.15992973464194252,
+        "completed": 512,
+        "valid": 512,
+        "correct": 115,
+        "pending": 0,
+        "accuracy_completed": 0.224609375,
+        "accuracy_all_lower_bound": 0.224609375,
+        "macro_f1_completed": 0.1551732169013404,
         "json_valid_rate": 1.0,
         "schema_valid_rate": 1.0,
-        "latency_mean": 1.3350960352422907,
-        "latency_p95": 1.8669,
+        "latency_mean": 1.31992734375,
+        "latency_p95": 1.7468,
         "prediction_counts": {
-          "anger": 9,
+          "anger": 10,
           "disgust": 0,
           "fear": 9,
-          "happy": 12,
-          "neutral": 414,
+          "happy": 13,
+          "neutral": 470,
           "sad": 10
         },
         "confusion": {
           "anger": {
-            "anger": 9,
+            "anger": 10,
             "disgust": 0,
             "fear": 0,
             "happy": 1,
-            "neutral": 69,
+            "neutral": 74,
             "sad": 1,
             "invalid": 0
           },
@@ -1605,7 +1605,7 @@
             "disgust": 0,
             "fear": 0,
             "happy": 1,
-            "neutral": 70,
+            "neutral": 82,
             "sad": 3,
             "invalid": 0
           },
@@ -1614,7 +1614,7 @@
             "disgust": 0,
             "fear": 8,
             "happy": 1,
-            "neutral": 56,
+            "neutral": 72,
             "sad": 4,
             "invalid": 0
           },
@@ -1622,8 +1622,8 @@
             "anger": 0,
             "disgust": 0,
             "fear": 1,
-            "happy": 9,
-            "neutral": 68,
+            "happy": 10,
+            "neutral": 74,
             "sad": 0,
             "invalid": 0
           },
@@ -1632,7 +1632,7 @@
             "disgust": 0,
             "fear": 0,
             "happy": 0,
-            "neutral": 75,
+            "neutral": 85,
             "sad": 0,
             "invalid": 0
           },
@@ -1641,7 +1641,7 @@
             "disgust": 0,
             "fear": 0,
             "happy": 0,
-            "neutral": 76,
+            "neutral": 83,
             "sad": 2,
             "invalid": 0
           }
@@ -1649,74 +1649,74 @@
         "per_class": {
           "anger": {
             "precision": 1.0,
-            "recall": 0.1125,
-            "f1": 0.20224719101123595,
-            "support": 80
+            "recall": 0.11627906976744186,
+            "f1": 0.20833333333333334,
+            "support": 86
           },
           "disgust": {
             "precision": 0,
             "recall": 0.0,
             "f1": 0,
-            "support": 74
+            "support": 86
           },
           "fear": {
             "precision": 0.8888888888888888,
-            "recall": 0.11594202898550725,
-            "f1": 0.20512820512820512,
-            "support": 69
+            "recall": 0.09411764705882353,
+            "f1": 0.1702127659574468,
+            "support": 85
           },
           "happy": {
-            "precision": 0.75,
-            "recall": 0.11538461538461539,
-            "f1": 0.19999999999999998,
-            "support": 78
+            "precision": 0.7692307692307693,
+            "recall": 0.11764705882352941,
+            "f1": 0.2040816326530612,
+            "support": 85
           },
           "neutral": {
-            "precision": 0.18115942028985507,
+            "precision": 0.18085106382978725,
             "recall": 1.0,
-            "f1": 0.3067484662576687,
-            "support": 75
+            "f1": 0.3063063063063063,
+            "support": 85
           },
           "sad": {
             "precision": 0.2,
-            "recall": 0.02564102564102564,
-            "f1": 0.045454545454545456,
-            "support": 78
+            "recall": 0.023529411764705882,
+            "f1": 0.042105263157894736,
+            "support": 85
           }
         },
         "top_confusions": [
           {
             "truth": "sad",
             "prediction": "neutral",
-            "count": 76
+            "count": 83
           },
           {
             "truth": "disgust",
             "prediction": "neutral",
-            "count": 70
+            "count": 82
           },
           {
             "truth": "anger",
             "prediction": "neutral",
-            "count": 69
+            "count": 74
           },
           {
             "truth": "happy",
             "prediction": "neutral",
-            "count": 68
+            "count": 74
           },
           {
             "truth": "fear",
             "prediction": "neutral",
-            "count": 56
+            "count": 72
           }
         ],
         "error_counts": {},
         "paired": {
-          "valid_pairs": 454,
+          "valid_pairs": 512,
           "flips": 13,
-          "flip_rate": 0.028634361233480177,
-          "inherited_label_accuracy_delta": 0.004405286343612335,
+          "flip_rate": 0.025390625,
+          "inherited_label_accuracy_delta": 0.00390625,
           "correct_to_wrong": 3,
           "wrong_to_correct": 5,
           "transitions": {
@@ -1744,32 +1744,32 @@
         }
       },
       "tempo_up": {
-        "completed": 454,
-        "valid": 454,
-        "correct": 104,
-        "pending": 58,
-        "accuracy_completed": 0.2290748898678414,
-        "accuracy_all_lower_bound": 0.203125,
-        "macro_f1_completed": 0.16268552815395643,
+        "completed": 512,
+        "valid": 512,
+        "correct": 116,
+        "pending": 0,
+        "accuracy_completed": 0.2265625,
+        "accuracy_all_lower_bound": 0.2265625,
+        "macro_f1_completed": 0.15744528342758513,
         "json_valid_rate": 1.0,
         "schema_valid_rate": 1.0,
-        "latency_mean": 1.3012629955947137,
-        "latency_p95": 1.7815,
+        "latency_mean": 1.2893908203125,
+        "latency_p95": 1.7722,
         "prediction_counts": {
-          "anger": 11,
+          "anger": 12,
           "disgust": 0,
           "fear": 10,
-          "happy": 11,
-          "neutral": 418,
+          "happy": 12,
+          "neutral": 474,
           "sad": 4
         },
         "confusion": {
           "anger": {
-            "anger": 11,
+            "anger": 12,
             "disgust": 0,
             "fear": 0,
             "happy": 0,
-            "neutral": 68,
+            "neutral": 73,
             "sad": 1,
             "invalid": 0
           },
@@ -1778,7 +1778,7 @@
             "disgust": 0,
             "fear": 0,
             "happy": 1,
-            "neutral": 73,
+            "neutral": 85,
             "sad": 0,
             "invalid": 0
           },
@@ -1787,7 +1787,7 @@
             "disgust": 0,
             "fear": 9,
             "happy": 1,
-            "neutral": 56,
+            "neutral": 72,
             "sad": 3,
             "invalid": 0
           },
@@ -1795,8 +1795,8 @@
             "anger": 0,
             "disgust": 0,
             "fear": 1,
-            "happy": 9,
-            "neutral": 68,
+            "happy": 10,
+            "neutral": 74,
             "sad": 0,
             "invalid": 0
           },
@@ -1805,7 +1805,7 @@
             "disgust": 0,
             "fear": 0,
             "happy": 0,
-            "neutral": 75,
+            "neutral": 85,
             "sad": 0,
             "invalid": 0
           },
@@ -1814,7 +1814,7 @@
             "disgust": 0,
             "fear": 0,
             "happy": 0,
-            "neutral": 78,
+            "neutral": 85,
             "sad": 0,
             "invalid": 0
           }
@@ -1822,74 +1822,74 @@
         "per_class": {
           "anger": {
             "precision": 1.0,
-            "recall": 0.1375,
-            "f1": 0.2417582417582418,
-            "support": 80
+            "recall": 0.13953488372093023,
+            "f1": 0.24489795918367346,
+            "support": 86
           },
           "disgust": {
             "precision": 0,
             "recall": 0.0,
             "f1": 0,
-            "support": 74
+            "support": 86
           },
           "fear": {
             "precision": 0.9,
-            "recall": 0.13043478260869565,
-            "f1": 0.22784810126582278,
-            "support": 69
+            "recall": 0.10588235294117647,
+            "f1": 0.18947368421052632,
+            "support": 85
           },
           "happy": {
-            "precision": 0.8181818181818182,
-            "recall": 0.11538461538461539,
-            "f1": 0.20224719101123595,
-            "support": 78
+            "precision": 0.8333333333333334,
+            "recall": 0.11764705882352941,
+            "f1": 0.20618556701030927,
+            "support": 85
           },
           "neutral": {
-            "precision": 0.17942583732057416,
+            "precision": 0.17932489451476794,
             "recall": 1.0,
-            "f1": 0.3042596348884381,
-            "support": 75
+            "f1": 0.30411449016100184,
+            "support": 85
           },
           "sad": {
             "precision": 0.0,
             "recall": 0.0,
             "f1": 0,
-            "support": 78
+            "support": 85
           }
         },
         "top_confusions": [
           {
-            "truth": "sad",
-            "prediction": "neutral",
-            "count": 78
-          },
-          {
             "truth": "disgust",
             "prediction": "neutral",
-            "count": 73
+            "count": 85
           },
           {
-            "truth": "anger",
+            "truth": "sad",
             "prediction": "neutral",
-            "count": 68
+            "count": 85
           },
           {
             "truth": "happy",
             "prediction": "neutral",
-            "count": 68
+            "count": 74
+          },
+          {
+            "truth": "anger",
+            "prediction": "neutral",
+            "count": 73
           },
           {
             "truth": "fear",
             "prediction": "neutral",
-            "count": 56
+            "count": 72
           }
         ],
         "error_counts": {},
         "paired": {
-          "valid_pairs": 454,
+          "valid_pairs": 512,
           "flips": 15,
-          "flip_rate": 0.03303964757709251,
-          "inherited_label_accuracy_delta": 0.006607929515418502,
+          "flip_rate": 0.029296875,
+          "inherited_label_accuracy_delta": 0.005859375,
           "correct_to_wrong": 4,
           "wrong_to_correct": 7,
           "transitions": {
@@ -1918,32 +1918,32 @@
         }
       },
       "tempo_down": {
-        "completed": 454,
-        "valid": 454,
-        "correct": 106,
-        "pending": 58,
-        "accuracy_completed": 0.23348017621145375,
-        "accuracy_all_lower_bound": 0.20703125,
-        "macro_f1_completed": 0.16929742194564332,
+        "completed": 512,
+        "valid": 512,
+        "correct": 118,
+        "pending": 0,
+        "accuracy_completed": 0.23046875,
+        "accuracy_all_lower_bound": 0.23046875,
+        "macro_f1_completed": 0.16426446781313134,
         "json_valid_rate": 1.0,
         "schema_valid_rate": 1.0,
-        "latency_mean": 1.404463215859031,
-        "latency_p95": 2.039,
+        "latency_mean": 1.3856177734375,
+        "latency_p95": 1.9175,
         "prediction_counts": {
-          "anger": 11,
+          "anger": 12,
           "disgust": 0,
           "fear": 6,
-          "happy": 14,
-          "neutral": 409,
-          "sad": 14
+          "happy": 15,
+          "neutral": 463,
+          "sad": 16
         },
         "confusion": {
           "anger": {
-            "anger": 10,
+            "anger": 11,
             "disgust": 0,
             "fear": 0,
             "happy": 3,
-            "neutral": 66,
+            "neutral": 71,
             "sad": 1,
             "invalid": 0
           },
@@ -1952,7 +1952,7 @@
             "disgust": 0,
             "fear": 0,
             "happy": 0,
-            "neutral": 70,
+            "neutral": 82,
             "sad": 4,
             "invalid": 0
           },
@@ -1961,16 +1961,16 @@
             "disgust": 0,
             "fear": 6,
             "happy": 1,
-            "neutral": 57,
-            "sad": 4,
+            "neutral": 71,
+            "sad": 6,
             "invalid": 0
           },
           "happy": {
             "anger": 0,
             "disgust": 0,
             "fear": 0,
-            "happy": 10,
-            "neutral": 68,
+            "happy": 11,
+            "neutral": 74,
             "sad": 0,
             "invalid": 0
           },
@@ -1979,7 +1979,7 @@
             "disgust": 0,
             "fear": 0,
             "happy": 0,
-            "neutral": 75,
+            "neutral": 85,
             "sad": 0,
             "invalid": 0
           },
@@ -1988,86 +1988,86 @@
             "disgust": 0,
             "fear": 0,
             "happy": 0,
-            "neutral": 73,
+            "neutral": 80,
             "sad": 5,
             "invalid": 0
           }
         },
         "per_class": {
           "anger": {
-            "precision": 0.9090909090909091,
-            "recall": 0.125,
-            "f1": 0.21978021978021975,
-            "support": 80
+            "precision": 0.9166666666666666,
+            "recall": 0.12790697674418605,
+            "f1": 0.22448979591836732,
+            "support": 86
           },
           "disgust": {
             "precision": 0,
             "recall": 0.0,
             "f1": 0,
-            "support": 74
+            "support": 86
           },
           "fear": {
             "precision": 1.0,
-            "recall": 0.08695652173913043,
-            "f1": 0.16,
-            "support": 69
+            "recall": 0.07058823529411765,
+            "f1": 0.13186813186813187,
+            "support": 85
           },
           "happy": {
-            "precision": 0.7142857142857143,
-            "recall": 0.1282051282051282,
-            "f1": 0.21739130434782608,
-            "support": 78
+            "precision": 0.7333333333333333,
+            "recall": 0.12941176470588237,
+            "f1": 0.22000000000000003,
+            "support": 85
           },
           "neutral": {
-            "precision": 0.18337408312958436,
+            "precision": 0.183585313174946,
             "recall": 1.0,
-            "f1": 0.30991735537190085,
-            "support": 75
+            "f1": 0.31021897810218974,
+            "support": 85
           },
           "sad": {
-            "precision": 0.35714285714285715,
-            "recall": 0.0641025641025641,
-            "f1": 0.10869565217391304,
-            "support": 78
+            "precision": 0.3125,
+            "recall": 0.058823529411764705,
+            "f1": 0.09900990099009901,
+            "support": 85
           }
         },
         "top_confusions": [
           {
-            "truth": "sad",
-            "prediction": "neutral",
-            "count": 73
-          },
-          {
             "truth": "disgust",
             "prediction": "neutral",
-            "count": 70
+            "count": 82
+          },
+          {
+            "truth": "sad",
+            "prediction": "neutral",
+            "count": 80
           },
           {
             "truth": "happy",
             "prediction": "neutral",
-            "count": 68
+            "count": 74
           },
           {
             "truth": "anger",
             "prediction": "neutral",
-            "count": 66
+            "count": 71
           },
           {
             "truth": "fear",
             "prediction": "neutral",
-            "count": 57
+            "count": 71
           }
         ],
         "error_counts": {},
         "paired": {
-          "valid_pairs": 454,
-          "flips": 17,
-          "flip_rate": 0.037444933920704845,
-          "inherited_label_accuracy_delta": 0.011013215859030838,
+          "valid_pairs": 512,
+          "flips": 19,
+          "flip_rate": 0.037109375,
+          "inherited_label_accuracy_delta": 0.009765625,
           "correct_to_wrong": 3,
           "wrong_to_correct": 8,
           "transitions": {
-            "neutral → sad": 4,
+            "neutral → sad": 6,
             "sad → neutral": 1,
             "neutral → happy": 3,
             "happy → fear": 2,
@@ -2082,6 +2082,7 @@
             "s_5f1a6725a8684941",
             "s_af38a8a8d0e991c4",
             "s_b35847f80eaf0782",
+            "s_2a94e9ec2d9bcb0f",
             "s_059f7513bdf4516c",
             "s_8dec4a541cf265ec",
             "s_fd20f8b68bd67d71",
@@ -2089,38 +2090,37 @@
             "s_dc2c10c7899160b5",
             "s_ea0f60969df11a70",
             "s_7acc3c832d7a2da9",
-            "s_578472fb6957c578",
-            "s_ad67b3f29d473757"
+            "s_578472fb6957c578"
           ]
         }
       },
       "pitch_up": {
-        "completed": 454,
-        "valid": 454,
-        "correct": 104,
-        "pending": 58,
-        "accuracy_completed": 0.2290748898678414,
-        "accuracy_all_lower_bound": 0.203125,
-        "macro_f1_completed": 0.1632773158944946,
+        "completed": 512,
+        "valid": 512,
+        "correct": 116,
+        "pending": 0,
+        "accuracy_completed": 0.2265625,
+        "accuracy_all_lower_bound": 0.2265625,
+        "macro_f1_completed": 0.15818178205960676,
         "json_valid_rate": 1.0,
         "schema_valid_rate": 1.0,
-        "latency_mean": 1.3077116740088106,
-        "latency_p95": 1.7245,
+        "latency_mean": 1.2937228515624999,
+        "latency_p95": 1.7056,
         "prediction_counts": {
-          "anger": 10,
+          "anger": 11,
           "disgust": 0,
           "fear": 10,
-          "happy": 11,
-          "neutral": 409,
-          "sad": 14
+          "happy": 13,
+          "neutral": 462,
+          "sad": 16
         },
         "confusion": {
           "anger": {
-            "anger": 10,
+            "anger": 11,
             "disgust": 0,
             "fear": 1,
             "happy": 0,
-            "neutral": 68,
+            "neutral": 73,
             "sad": 1,
             "invalid": 0
           },
@@ -2128,8 +2128,8 @@
             "anger": 0,
             "disgust": 0,
             "fear": 0,
-            "happy": 1,
-            "neutral": 70,
+            "happy": 2,
+            "neutral": 81,
             "sad": 3,
             "invalid": 0
           },
@@ -2138,16 +2138,16 @@
             "disgust": 0,
             "fear": 8,
             "happy": 2,
-            "neutral": 52,
-            "sad": 7,
+            "neutral": 66,
+            "sad": 9,
             "invalid": 0
           },
           "happy": {
             "anger": 0,
             "disgust": 0,
             "fear": 1,
-            "happy": 8,
-            "neutral": 69,
+            "happy": 9,
+            "neutral": 75,
             "sad": 0,
             "invalid": 0
           },
@@ -2156,7 +2156,7 @@
             "disgust": 0,
             "fear": 0,
             "happy": 0,
-            "neutral": 75,
+            "neutral": 85,
             "sad": 0,
             "invalid": 0
           },
@@ -2165,7 +2165,7 @@
             "disgust": 0,
             "fear": 0,
             "happy": 0,
-            "neutral": 75,
+            "neutral": 82,
             "sad": 3,
             "invalid": 0
           }
@@ -2173,130 +2173,130 @@
         "per_class": {
           "anger": {
             "precision": 1.0,
-            "recall": 0.125,
-            "f1": 0.2222222222222222,
-            "support": 80
+            "recall": 0.12790697674418605,
+            "f1": 0.2268041237113402,
+            "support": 86
           },
           "disgust": {
             "precision": 0,
             "recall": 0.0,
             "f1": 0,
-            "support": 74
+            "support": 86
           },
           "fear": {
             "precision": 0.8,
-            "recall": 0.11594202898550725,
-            "f1": 0.20253164556962025,
-            "support": 69
+            "recall": 0.09411764705882353,
+            "f1": 0.16842105263157894,
+            "support": 85
           },
           "happy": {
-            "precision": 0.7272727272727273,
-            "recall": 0.10256410256410256,
-            "f1": 0.1797752808988764,
-            "support": 78
+            "precision": 0.6923076923076923,
+            "recall": 0.10588235294117647,
+            "f1": 0.1836734693877551,
+            "support": 85
           },
           "neutral": {
-            "precision": 0.18337408312958436,
+            "precision": 0.18398268398268397,
             "recall": 1.0,
-            "f1": 0.30991735537190085,
-            "support": 75
+            "f1": 0.31078610603290674,
+            "support": 85
           },
           "sad": {
-            "precision": 0.21428571428571427,
-            "recall": 0.038461538461538464,
-            "f1": 0.06521739130434782,
-            "support": 78
+            "precision": 0.1875,
+            "recall": 0.03529411764705882,
+            "f1": 0.05940594059405941,
+            "support": 85
           }
         },
         "top_confusions": [
           {
             "truth": "sad",
             "prediction": "neutral",
-            "count": 75
+            "count": 82
           },
           {
             "truth": "disgust",
             "prediction": "neutral",
-            "count": 70
+            "count": 81
           },
           {
             "truth": "happy",
             "prediction": "neutral",
-            "count": 69
+            "count": 75
           },
           {
             "truth": "anger",
             "prediction": "neutral",
-            "count": 68
+            "count": 73
           },
           {
             "truth": "fear",
             "prediction": "neutral",
-            "count": 52
+            "count": 66
           }
         ],
         "error_counts": {},
         "paired": {
-          "valid_pairs": 454,
-          "flips": 15,
-          "flip_rate": 0.03303964757709251,
-          "inherited_label_accuracy_delta": 0.006607929515418502,
+          "valid_pairs": 512,
+          "flips": 18,
+          "flip_rate": 0.03515625,
+          "inherited_label_accuracy_delta": 0.005859375,
           "correct_to_wrong": 4,
           "wrong_to_correct": 7,
           "transitions": {
-            "neutral → sad": 4,
+            "neutral → sad": 6,
             "neutral → fear": 2,
             "anger → neutral": 2,
             "neutral → anger": 2,
+            "neutral → happy": 2,
             "happy → neutral": 1,
             "sad → neutral": 1,
-            "neutral → happy": 1,
             "happy → fear": 1,
             "happy → anger": 1
           },
           "examples": [
             "s_5f1a6725a8684941",
+            "s_2a94e9ec2d9bcb0f",
             "s_f618805540c059c6",
             "s_58ecbd3aab28641f",
             "s_a37af3acb4e3d771",
             "s_fd20f8b68bd67d71",
             "s_0c2908096473653e",
+            "s_6b5439236a642cf7",
             "s_7acc3c832d7a2da9",
+            "s_898327049ed09e74",
             "s_ad67b3f29d473757",
-            "s_2a102782dc2ca588",
-            "s_6b77963e66f127fb",
-            "s_b61a81248ec55d72",
-            "s_ea55fc1bf4dac521"
+            "s_2a102782dc2ca588"
           ]
         }
       },
       "pitch_down": {
-        "completed": 454,
-        "valid": 454,
-        "correct": 92,
-        "pending": 58,
-        "accuracy_completed": 0.2026431718061674,
-        "accuracy_all_lower_bound": 0.1796875,
-        "macro_f1_completed": 0.11870988528955624,
+        "completed": 512,
+        "valid": 512,
+        "correct": 103,
+        "pending": 0,
+        "accuracy_completed": 0.201171875,
+        "accuracy_all_lower_bound": 0.201171875,
+        "macro_f1_completed": 0.11457502184733463,
         "json_valid_rate": 1.0,
         "schema_valid_rate": 1.0,
-        "latency_mean": 1.2866429515418503,
-        "latency_p95": 1.8067,
+        "latency_mean": 1.2750763671875,
+        "latency_p95": 1.7129,
         "prediction_counts": {
-          "anger": 6,
+          "anger": 7,
           "disgust": 0,
           "fear": 8,
           "happy": 8,
-          "neutral": 424,
+          "neutral": 481,
           "sad": 8
         },
         "confusion": {
           "anger": {
-            "anger": 6,
+            "anger": 7,
             "disgust": 0,
             "fear": 1,
             "happy": 1,
-            "neutral": 71,
+            "neutral": 76,
             "sad": 1,
             "invalid": 0
           },
@@ -2305,7 +2305,7 @@
             "disgust": 0,
             "fear": 0,
             "happy": 1,
-            "neutral": 71,
+            "neutral": 83,
             "sad": 2,
             "invalid": 0
           },
@@ -2314,7 +2314,7 @@
             "disgust": 0,
             "fear": 6,
             "happy": 1,
-            "neutral": 57,
+            "neutral": 73,
             "sad": 5,
             "invalid": 0
           },
@@ -2323,7 +2323,7 @@
             "disgust": 0,
             "fear": 1,
             "happy": 5,
-            "neutral": 72,
+            "neutral": 79,
             "sad": 0,
             "invalid": 0
           },
@@ -2332,7 +2332,7 @@
             "disgust": 0,
             "fear": 0,
             "happy": 0,
-            "neutral": 75,
+            "neutral": 85,
             "sad": 0,
             "invalid": 0
           },
@@ -2341,7 +2341,7 @@
             "disgust": 0,
             "fear": 0,
             "happy": 0,
-            "neutral": 78,
+            "neutral": 85,
             "sad": 0,
             "invalid": 0
           }
@@ -2349,84 +2349,84 @@
         "per_class": {
           "anger": {
             "precision": 1.0,
-            "recall": 0.075,
-            "f1": 0.13953488372093023,
-            "support": 80
+            "recall": 0.08139534883720931,
+            "f1": 0.15053763440860218,
+            "support": 86
           },
           "disgust": {
             "precision": 0,
             "recall": 0.0,
             "f1": 0,
-            "support": 74
+            "support": 86
           },
           "fear": {
             "precision": 0.75,
-            "recall": 0.08695652173913043,
-            "f1": 0.15584415584415584,
-            "support": 69
+            "recall": 0.07058823529411765,
+            "f1": 0.12903225806451613,
+            "support": 85
           },
           "happy": {
             "precision": 0.625,
-            "recall": 0.0641025641025641,
-            "f1": 0.11627906976744184,
-            "support": 78
+            "recall": 0.058823529411764705,
+            "f1": 0.10752688172043011,
+            "support": 85
           },
           "neutral": {
-            "precision": 0.17688679245283018,
+            "precision": 0.17671517671517672,
             "recall": 1.0,
-            "f1": 0.30060120240480964,
-            "support": 75
+            "f1": 0.3003533568904594,
+            "support": 85
           },
           "sad": {
             "precision": 0.0,
             "recall": 0.0,
             "f1": 0,
-            "support": 78
+            "support": 85
           }
         },
         "top_confusions": [
           {
             "truth": "sad",
             "prediction": "neutral",
-            "count": 78
-          },
-          {
-            "truth": "happy",
-            "prediction": "neutral",
-            "count": 72
-          },
-          {
-            "truth": "anger",
-            "prediction": "neutral",
-            "count": 71
+            "count": 85
           },
           {
             "truth": "disgust",
             "prediction": "neutral",
-            "count": 71
+            "count": 83
+          },
+          {
+            "truth": "happy",
+            "prediction": "neutral",
+            "count": 79
+          },
+          {
+            "truth": "anger",
+            "prediction": "neutral",
+            "count": 76
           },
           {
             "truth": "fear",
             "prediction": "neutral",
-            "count": 57
+            "count": 73
           }
         ],
         "error_counts": {},
         "paired": {
-          "valid_pairs": 454,
-          "flips": 20,
-          "flip_rate": 0.04405286343612335,
-          "inherited_label_accuracy_delta": -0.019823788546255508,
-          "correct_to_wrong": 11,
+          "valid_pairs": 512,
+          "flips": 21,
+          "flip_rate": 0.041015625,
+          "inherited_label_accuracy_delta": -0.01953125,
+          "correct_to_wrong": 12,
           "wrong_to_correct": 2,
           "transitions": {
             "sad → neutral": 5,
             "neutral → happy": 1,
+            "happy → neutral": 5,
             "happy → fear": 1,
             "anger → neutral": 4,
             "neutral → anger": 1,
             "neutral → fear": 1,
-            "happy → neutral": 4,
             "fear → neutral": 1,
             "happy → sad": 1,
             "neutral → sad": 1
@@ -2435,6 +2435,7 @@
             "s_af38a8a8d0e991c4",
             "s_b35847f80eaf0782",
             "s_5fe403b8fca9ecd8",
+            "s_8831d60bb2df5362",
             "s_bddebd7683dbfd51",
             "s_8dec4a541cf265ec",
             "s_fd20f8b68bd67d71",
@@ -2442,8 +2443,7 @@
             "s_ad67b3f29d473757",
             "s_a78813fb098a74e9",
             "s_2a102782dc2ca588",
-            "s_6b77963e66f127fb",
-            "s_e189248c43c9e32e"
+            "s_6b77963e66f127fb"
           ]
         }
       }
@@ -3800,7 +3800,7 @@
     },
     "retry_note": "Only structurally invalid captions are requested again with the identical prompt. First outputs are retained. Emotion schema errors are not retried."
   },
-  "completed_emotion": 10346,
+  "completed_emotion": 10752,
   "attempts": {
     "qwen3.8-omni-flash": {
       "recorded_requests": 4102,
@@ -3816,13 +3816,13 @@
       "note": "Qwen3.8 includes caption attempts; usage is not an invoiced monetary cost."
     },
     "qwen3.5-omni-flash": {
-      "recorded_requests": 3182,
-      "first_attempt_valid": 3182,
+      "recorded_requests": 3584,
+      "first_attempt_valid": 3584,
       "error_counts": {},
       "usage": {
-        "prompt_tokens": 3583828,
-        "completion_tokens": 195243,
-        "total_tokens": 3779071
+        "prompt_tokens": 4036732,
+        "completion_tokens": 219932,
+        "total_tokens": 4256664
       },
       "note": "Qwen3.8 includes caption attempts; usage is not an invoiced monetary cost."
     },
@@ -3842,33 +3842,33 @@
     }
   },
   "moss": {
-    "completed": 433,
-    "valid": 433,
-    "correct": 94,
-    "pending": 79,
-    "accuracy_completed": 0.21709006928406466,
-    "accuracy_all_lower_bound": 0.18359375,
-    "macro_f1_completed": 0.1302590265011709,
+    "completed": 512,
+    "valid": 512,
+    "correct": 108,
+    "pending": 0,
+    "accuracy_completed": 0.2109375,
+    "accuracy_all_lower_bound": 0.2109375,
+    "macro_f1_completed": 0.13187163595430648,
     "json_valid_rate": 1.0,
     "schema_valid_rate": 1.0,
-    "latency_mean": 7.707452886836028,
-    "latency_p95": 8.582,
+    "latency_mean": 7.6935208984375,
+    "latency_p95": 8.5377,
     "prediction_counts": {
-      "anger": 33,
+      "anger": 35,
       "disgust": 0,
       "fear": 0,
-      "happy": 3,
-      "neutral": 377,
-      "sad": 20
+      "happy": 5,
+      "neutral": 448,
+      "sad": 24
     },
     "confusion": {
       "anger": {
-        "anger": 20,
+        "anger": 21,
         "disgust": 0,
         "fear": 0,
         "happy": 1,
-        "neutral": 51,
-        "sad": 3,
+        "neutral": 60,
+        "sad": 4,
         "invalid": 0
       },
       "disgust": {
@@ -3876,8 +3876,8 @@
         "disgust": 0,
         "fear": 0,
         "happy": 0,
-        "neutral": 65,
-        "sad": 2,
+        "neutral": 79,
+        "sad": 4,
         "invalid": 0
       },
       "fear": {
@@ -3885,16 +3885,16 @@
         "disgust": 0,
         "fear": 0,
         "happy": 0,
-        "neutral": 62,
+        "neutral": 72,
         "sad": 6,
         "invalid": 0
       },
       "happy": {
-        "anger": 3,
+        "anger": 4,
         "disgust": 0,
         "fear": 0,
-        "happy": 2,
-        "neutral": 59,
+        "happy": 4,
+        "neutral": 75,
         "sad": 2,
         "invalid": 0
       },
@@ -3903,7 +3903,7 @@
         "disgust": 0,
         "fear": 0,
         "happy": 0,
-        "neutral": 70,
+        "neutral": 80,
         "sad": 5,
         "invalid": 0
       },
@@ -3912,109 +3912,109 @@
         "disgust": 0,
         "fear": 0,
         "happy": 0,
-        "neutral": 70,
-        "sad": 2,
+        "neutral": 82,
+        "sad": 3,
         "invalid": 0
       }
     },
     "per_class": {
       "anger": {
-        "precision": 0.6060606060606061,
-        "recall": 0.26666666666666666,
-        "f1": 0.37037037037037035,
-        "support": 75
+        "precision": 0.6,
+        "recall": 0.2441860465116279,
+        "f1": 0.3471074380165289,
+        "support": 86
       },
       "disgust": {
         "precision": 0,
         "recall": 0.0,
         "f1": 0,
-        "support": 70
+        "support": 86
       },
       "fear": {
         "precision": 0,
         "recall": 0.0,
         "f1": 0,
-        "support": 75
+        "support": 85
       },
       "happy": {
-        "precision": 0.6666666666666666,
-        "recall": 0.030303030303030304,
-        "f1": 0.057971014492753624,
-        "support": 66
+        "precision": 0.8,
+        "recall": 0.047058823529411764,
+        "f1": 0.08888888888888889,
+        "support": 85
       },
       "neutral": {
-        "precision": 0.1856763925729443,
-        "recall": 0.9333333333333333,
-        "f1": 0.30973451327433627,
-        "support": 75
+        "precision": 0.17857142857142858,
+        "recall": 0.9411764705882353,
+        "f1": 0.300187617260788,
+        "support": 85
       },
       "sad": {
-        "precision": 0.1,
-        "recall": 0.027777777777777776,
-        "f1": 0.04347826086956522,
-        "support": 72
+        "precision": 0.125,
+        "recall": 0.03529411764705882,
+        "f1": 0.05504587155963303,
+        "support": 85
       }
     },
     "top_confusions": [
       {
         "truth": "sad",
         "prediction": "neutral",
-        "count": 70
+        "count": 82
       },
       {
         "truth": "disgust",
         "prediction": "neutral",
-        "count": 65
-      },
-      {
-        "truth": "fear",
-        "prediction": "neutral",
-        "count": 62
+        "count": 79
       },
       {
         "truth": "happy",
         "prediction": "neutral",
-        "count": 59
+        "count": 75
+      },
+      {
+        "truth": "fear",
+        "prediction": "neutral",
+        "count": 72
       },
       {
         "truth": "anger",
         "prediction": "neutral",
-        "count": 51
+        "count": 60
       }
     ],
     "error_counts": {},
     "repeated_evidence": [
       {
         "evidence": "整体语调平稳，无明显音高或音量变化，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足",
-        "count": 191
+        "count": 223
       },
       {
         "evidence": "整体语调平稳，无明显音高或音量波动，未表现出愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足",
-        "count": 78
-      },
-      {
-        "evidence": "整体语调平稳，无明显音高或音量变化，未表现出情绪波动的声学特征。",
-        "count": 18
+        "count": 96
       },
       {
         "evidence": "整体语调平稳，无明显音高或音量变化，未呈现愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足",
-        "count": 17
+        "count": 22
+      },
+      {
+        "evidence": "整体语调平稳，无明显音高或音量变化，未表现出情绪波动的声学特征。",
+        "count": 21
       },
       {
         "evidence": "整体语调平稳，无明显音高或音量变化，未表现出愤怒、恐惧、喜悦或悲伤等情绪特征，可辨识声学线索不足",
-        "count": 16
+        "count": 18
       },
       {
         "evidence": "语调平稳，音量适中，无明显情绪波动迹象",
-        "count": 15
+        "count": 17
       },
       {
         "evidence": "整体语调平稳，无明显音高或音量波动，未呈现愤怒、喜悦或悲伤等情绪特征，可辨识声学线索不足",
-        "count": 7
+        "count": 8
       },
       {
         "evidence": "音量突然升高，语调尖锐，表现出明显的愤怒情绪",
-        "count": 7
+        "count": 8
       },
       {
         "evidence": "语调平稳，音量正常，无明显情绪波动迹象",
@@ -4022,28 +4022,28 @@
       },
       {
         "evidence": "整体语调平稳，无明显音高或音量波动，未表现出愤怒、恐惧、喜悦或悲伤等情绪特征，可辨识声学线索不足",
-        "count": 5
+        "count": 6
       }
     ],
     "by_intensity": {
       "LO": {
-        "completed": 46,
-        "valid": 46,
+        "completed": 60,
+        "valid": 60,
         "correct": 0,
-        "pending": 14,
+        "pending": 0,
         "accuracy_completed": 0.0,
         "accuracy_all_lower_bound": 0.0,
         "macro_f1_completed": 0.0,
         "json_valid_rate": 1.0,
         "schema_valid_rate": 1.0,
-        "latency_mean": 7.812569565217391,
-        "latency_p95": 8.6894,
+        "latency_mean": 7.76512,
+        "latency_p95": 8.5772,
         "prediction_counts": {
           "anger": 0,
           "disgust": 0,
           "fear": 0,
           "happy": 0,
-          "neutral": 46,
+          "neutral": 60,
           "sad": 0
         },
         "confusion": {
@@ -4052,7 +4052,7 @@
             "disgust": 0,
             "fear": 0,
             "happy": 0,
-            "neutral": 9,
+            "neutral": 12,
             "sad": 0,
             "invalid": 0
           },
@@ -4061,7 +4061,7 @@
             "disgust": 0,
             "fear": 0,
             "happy": 0,
-            "neutral": 9,
+            "neutral": 12,
             "sad": 0,
             "invalid": 0
           },
@@ -4070,7 +4070,7 @@
             "disgust": 0,
             "fear": 0,
             "happy": 0,
-            "neutral": 7,
+            "neutral": 12,
             "sad": 0,
             "invalid": 0
           },
@@ -4079,7 +4079,7 @@
             "disgust": 0,
             "fear": 0,
             "happy": 0,
-            "neutral": 9,
+            "neutral": 12,
             "sad": 0,
             "invalid": 0
           },
@@ -4107,25 +4107,25 @@
             "precision": 0,
             "recall": 0.0,
             "f1": 0,
-            "support": 9
+            "support": 12
           },
           "disgust": {
             "precision": 0,
             "recall": 0.0,
             "f1": 0,
-            "support": 9
+            "support": 12
           },
           "fear": {
             "precision": 0,
             "recall": 0.0,
             "f1": 0,
-            "support": 7
+            "support": 12
           },
           "happy": {
             "precision": 0,
             "recall": 0.0,
             "f1": 0,
-            "support": 9
+            "support": 12
           },
           "neutral": {
             "precision": 0.0,
@@ -4142,51 +4142,51 @@
         },
         "top_confusions": [
           {
-            "truth": "sad",
+            "truth": "anger",
             "prediction": "neutral",
             "count": 12
           },
           {
-            "truth": "anger",
-            "prediction": "neutral",
-            "count": 9
-          },
-          {
             "truth": "disgust",
             "prediction": "neutral",
-            "count": 9
-          },
-          {
-            "truth": "happy",
-            "prediction": "neutral",
-            "count": 9
+            "count": 12
           },
           {
             "truth": "fear",
             "prediction": "neutral",
-            "count": 7
+            "count": 12
+          },
+          {
+            "truth": "happy",
+            "prediction": "neutral",
+            "count": 12
+          },
+          {
+            "truth": "sad",
+            "prediction": "neutral",
+            "count": 12
           }
         ],
         "error_counts": {}
       },
       "MD": {
-        "completed": 54,
-        "valid": 54,
+        "completed": 60,
+        "valid": 60,
         "correct": 4,
-        "pending": 6,
-        "accuracy_completed": 0.07407407407407407,
+        "pending": 0,
+        "accuracy_completed": 0.06666666666666667,
         "accuracy_all_lower_bound": 0.06666666666666667,
-        "macro_f1_completed": 0.09583333333333333,
+        "macro_f1_completed": 0.08446455505279034,
         "json_valid_rate": 1.0,
         "schema_valid_rate": 1.0,
-        "latency_mean": 7.869722222222222,
-        "latency_p95": 8.8117,
+        "latency_mean": 7.880545,
+        "latency_p95": 8.2764,
         "prediction_counts": {
           "anger": 5,
           "disgust": 0,
           "fear": 0,
           "happy": 1,
-          "neutral": 47,
+          "neutral": 53,
           "sad": 1
         },
         "confusion": {
@@ -4195,7 +4195,7 @@
             "disgust": 0,
             "fear": 0,
             "happy": 0,
-            "neutral": 8,
+            "neutral": 9,
             "sad": 0,
             "invalid": 0
           },
@@ -4213,7 +4213,7 @@
             "disgust": 0,
             "fear": 0,
             "happy": 0,
-            "neutral": 10,
+            "neutral": 11,
             "sad": 0,
             "invalid": 0
           },
@@ -4222,7 +4222,7 @@
             "disgust": 0,
             "fear": 0,
             "happy": 1,
-            "neutral": 8,
+            "neutral": 11,
             "sad": 0,
             "invalid": 0
           },
@@ -4240,7 +4240,7 @@
             "disgust": 0,
             "fear": 0,
             "happy": 0,
-            "neutral": 11,
+            "neutral": 12,
             "sad": 0,
             "invalid": 0
           }
@@ -4248,9 +4248,9 @@
         "per_class": {
           "anger": {
             "precision": 0.6,
-            "recall": 0.2727272727272727,
-            "f1": 0.37499999999999994,
-            "support": 11
+            "recall": 0.25,
+            "f1": 0.35294117647058826,
+            "support": 12
           },
           "disgust": {
             "precision": 0,
@@ -4262,13 +4262,13 @@
             "precision": 0,
             "recall": 0.0,
             "f1": 0,
-            "support": 11
+            "support": 12
           },
           "happy": {
             "precision": 1.0,
-            "recall": 0.1111111111111111,
-            "f1": 0.19999999999999998,
-            "support": 9
+            "recall": 0.08333333333333333,
+            "f1": 0.15384615384615385,
+            "support": 12
           },
           "neutral": {
             "precision": 0.0,
@@ -4280,12 +4280,22 @@
             "precision": 0.0,
             "recall": 0.0,
             "f1": 0,
-            "support": 11
+            "support": 12
           }
         },
         "top_confusions": [
           {
             "truth": "sad",
+            "prediction": "neutral",
+            "count": 12
+          },
+          {
+            "truth": "fear",
+            "prediction": "neutral",
+            "count": 11
+          },
+          {
+            "truth": "happy",
             "prediction": "neutral",
             "count": 11
           },
@@ -4295,42 +4305,32 @@
             "count": 10
           },
           {
-            "truth": "fear",
-            "prediction": "neutral",
-            "count": 10
-          },
-          {
             "truth": "anger",
             "prediction": "neutral",
-            "count": 8
-          },
-          {
-            "truth": "happy",
-            "prediction": "neutral",
-            "count": 8
+            "count": 9
           }
         ],
         "error_counts": {}
       },
       "HI": {
-        "completed": 46,
-        "valid": 46,
-        "correct": 9,
-        "pending": 14,
-        "accuracy_completed": 0.1956521739130435,
-        "accuracy_all_lower_bound": 0.15,
-        "macro_f1_completed": 0.12000000000000001,
+        "completed": 60,
+        "valid": 60,
+        "correct": 11,
+        "pending": 0,
+        "accuracy_completed": 0.18333333333333332,
+        "accuracy_all_lower_bound": 0.18333333333333332,
+        "macro_f1_completed": 0.15476190476190477,
         "json_valid_rate": 1.0,
         "schema_valid_rate": 1.0,
-        "latency_mean": 7.4983326086956525,
-        "latency_p95": 8.5846,
+        "latency_mean": 7.5256,
+        "latency_p95": 8.582,
         "prediction_counts": {
-          "anger": 15,
+          "anger": 16,
           "disgust": 0,
           "fear": 0,
-          "happy": 0,
-          "neutral": 31,
-          "sad": 0
+          "happy": 2,
+          "neutral": 41,
+          "sad": 1
         },
         "confusion": {
           "anger": {
@@ -4338,8 +4338,8 @@
             "disgust": 0,
             "fear": 0,
             "happy": 0,
-            "neutral": 1,
-            "sad": 0,
+            "neutral": 2,
+            "sad": 1,
             "invalid": 0
           },
           "disgust": {
@@ -4347,7 +4347,7 @@
             "disgust": 0,
             "fear": 0,
             "happy": 0,
-            "neutral": 9,
+            "neutral": 11,
             "sad": 0,
             "invalid": 0
           },
@@ -4361,11 +4361,11 @@
             "invalid": 0
           },
           "happy": {
-            "anger": 1,
+            "anger": 2,
             "disgust": 0,
             "fear": 0,
-            "happy": 0,
-            "neutral": 6,
+            "happy": 2,
+            "neutral": 8,
             "sad": 0,
             "invalid": 0
           },
@@ -4383,23 +4383,23 @@
             "disgust": 0,
             "fear": 0,
             "happy": 0,
-            "neutral": 7,
+            "neutral": 12,
             "sad": 0,
             "invalid": 0
           }
         },
         "per_class": {
           "anger": {
-            "precision": 0.6,
-            "recall": 0.9,
-            "f1": 0.7200000000000001,
-            "support": 10
+            "precision": 0.5625,
+            "recall": 0.75,
+            "f1": 0.6428571428571429,
+            "support": 12
           },
           "disgust": {
             "precision": 0,
             "recall": 0.0,
             "f1": 0,
-            "support": 10
+            "support": 12
           },
           "fear": {
             "precision": 0,
@@ -4408,10 +4408,10 @@
             "support": 12
           },
           "happy": {
-            "precision": 0,
-            "recall": 0.0,
-            "f1": 0,
-            "support": 7
+            "precision": 1.0,
+            "recall": 0.16666666666666666,
+            "f1": 0.2857142857142857,
+            "support": 12
           },
           "neutral": {
             "precision": 0.0,
@@ -4420,17 +4420,22 @@
             "support": 0
           },
           "sad": {
-            "precision": 0,
+            "precision": 0.0,
             "recall": 0.0,
             "f1": 0,
-            "support": 7
+            "support": 12
           }
         },
         "top_confusions": [
           {
+            "truth": "sad",
+            "prediction": "neutral",
+            "count": 12
+          },
+          {
             "truth": "disgust",
             "prediction": "neutral",
-            "count": 9
+            "count": 11
           },
           {
             "truth": "fear",
@@ -4438,14 +4443,9 @@
             "count": 8
           },
           {
-            "truth": "sad",
-            "prediction": "neutral",
-            "count": 7
-          },
-          {
             "truth": "happy",
             "prediction": "neutral",
-            "count": 6
+            "count": 8
           },
           {
             "truth": "fear",
@@ -4456,32 +4456,32 @@
         "error_counts": {}
       },
       "XX": {
-        "completed": 287,
-        "valid": 287,
-        "correct": 81,
-        "pending": 45,
-        "accuracy_completed": 0.28222996515679444,
-        "accuracy_all_lower_bound": 0.24397590361445784,
-        "macro_f1_completed": 0.1357961226094967,
+        "completed": 332,
+        "valid": 332,
+        "correct": 93,
+        "pending": 0,
+        "accuracy_completed": 0.28012048192771083,
+        "accuracy_all_lower_bound": 0.28012048192771083,
+        "macro_f1_completed": 0.13785605281975535,
         "json_valid_rate": 1.0,
         "schema_valid_rate": 1.0,
-        "latency_mean": 7.69359094076655,
-        "latency_p95": 8.4251,
+        "latency_mean": 7.67712891566265,
+        "latency_p95": 8.417,
         "prediction_counts": {
-          "anger": 13,
+          "anger": 14,
           "disgust": 0,
           "fear": 0,
           "happy": 2,
-          "neutral": 253,
-          "sad": 19
+          "neutral": 294,
+          "sad": 22
         },
         "confusion": {
           "anger": {
-            "anger": 8,
+            "anger": 9,
             "disgust": 0,
             "fear": 0,
             "happy": 1,
-            "neutral": 33,
+            "neutral": 37,
             "sad": 3,
             "invalid": 0
           },
@@ -4490,8 +4490,8 @@
             "disgust": 0,
             "fear": 0,
             "happy": 0,
-            "neutral": 37,
-            "sad": 1,
+            "neutral": 46,
+            "sad": 3,
             "invalid": 0
           },
           "fear": {
@@ -4499,7 +4499,7 @@
             "disgust": 0,
             "fear": 0,
             "happy": 0,
-            "neutral": 37,
+            "neutral": 41,
             "sad": 6,
             "invalid": 0
           },
@@ -4508,7 +4508,7 @@
             "disgust": 0,
             "fear": 0,
             "happy": 1,
-            "neutral": 36,
+            "neutral": 44,
             "sad": 2,
             "invalid": 0
           },
@@ -4517,7 +4517,7 @@
             "disgust": 0,
             "fear": 0,
             "happy": 0,
-            "neutral": 70,
+            "neutral": 80,
             "sad": 5,
             "invalid": 0
           },
@@ -4526,74 +4526,74 @@
             "disgust": 0,
             "fear": 0,
             "happy": 0,
-            "neutral": 40,
-            "sad": 2,
+            "neutral": 46,
+            "sad": 3,
             "invalid": 0
           }
         },
         "per_class": {
           "anger": {
-            "precision": 0.6153846153846154,
-            "recall": 0.17777777777777778,
-            "f1": 0.27586206896551724,
-            "support": 45
+            "precision": 0.6428571428571429,
+            "recall": 0.18,
+            "f1": 0.28124999999999994,
+            "support": 50
           },
           "disgust": {
             "precision": 0,
             "recall": 0.0,
             "f1": 0,
-            "support": 39
+            "support": 50
           },
           "fear": {
             "precision": 0,
             "recall": 0.0,
             "f1": 0,
-            "support": 45
+            "support": 49
           },
           "happy": {
             "precision": 0.5,
-            "recall": 0.024390243902439025,
-            "f1": 0.046511627906976744,
-            "support": 41
+            "recall": 0.02040816326530612,
+            "f1": 0.039215686274509796,
+            "support": 49
           },
           "neutral": {
-            "precision": 0.2766798418972332,
-            "recall": 0.9333333333333333,
-            "f1": 0.426829268292683,
-            "support": 75
+            "precision": 0.272108843537415,
+            "recall": 0.9411764705882353,
+            "f1": 0.42216358839050133,
+            "support": 85
           },
           "sad": {
-            "precision": 0.10526315789473684,
-            "recall": 0.047619047619047616,
-            "f1": 0.06557377049180328,
-            "support": 42
+            "precision": 0.13636363636363635,
+            "recall": 0.061224489795918366,
+            "f1": 0.08450704225352113,
+            "support": 49
           }
         },
         "top_confusions": [
           {
-            "truth": "sad",
-            "prediction": "neutral",
-            "count": 40
-          },
-          {
             "truth": "disgust",
             "prediction": "neutral",
-            "count": 37
+            "count": 46
           },
           {
-            "truth": "fear",
+            "truth": "sad",
             "prediction": "neutral",
-            "count": 37
+            "count": 46
           },
           {
             "truth": "happy",
             "prediction": "neutral",
-            "count": 36
+            "count": 44
+          },
+          {
+            "truth": "fear",
+            "prediction": "neutral",
+            "count": 41
           },
           {
             "truth": "anger",
             "prediction": "neutral",
-            "count": 33
+            "count": 37
           }
         ],
         "error_counts": {}

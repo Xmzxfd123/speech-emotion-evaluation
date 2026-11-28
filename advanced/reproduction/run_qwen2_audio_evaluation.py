@@ -1,4 +1,4 @@
-"""Run Qwen2-Audio on the fixed original 512 and unanimous 128 anonymous audios."""
+"""Run Qwen2-Audio only on the 128 unanimous anonymous audios."""
 import argparse,hashlib,json,os,random,time
 from pathlib import Path
 from run_moss_evaluation import ROOT,atomic,now,validate
@@ -22,9 +22,9 @@ def main():
     print('Loading Qwen2-Audio-7B-Instruct on MPS FP16',flush=True)
     model=Qwen2AudioForConditionalGeneration.from_pretrained(str(folder),local_files_only=True,torch_dtype=dtype,device_map=device,attn_implementation='sdpa').eval()
     sr=processor.feature_extractor.sampling_rate
-    protocol={'model':MODEL,'environment':'.venv-qwen-omni','torch':torch.__version__,'transformers':transformers.__version__,'device':device,'dtype':'float16','attn_implementation':'sdpa','do_sample':False,'max_new_tokens':1536,'use_cache':True,'checkpoint_generation_config':model.generation_config.to_dict(),'scope':{'original':512,'unanimous_single':128},'started_at':now()}
+    protocol={'model':MODEL,'environment':'.venv-qwen-omni','torch':torch.__version__,'transformers':transformers.__version__,'device':device,'dtype':'float16','attn_implementation':'sdpa','do_sample':False,'max_new_tokens':1536,'use_cache':True,'checkpoint_generation_config':model.generation_config.to_dict(),'scope':{'original':0,'unanimous_single':128},'started_at':now()}
     atomic(ROOT/'evaluation/qwen2_audio_protocol.json',protocol)
-    for stage in ['original','single']:
+    for stage in ['single']:
         base=ROOT/'evaluation' if stage=='original' else ROOT/'evaluation/advanced'
         rows=json.loads((base/'manifest.json').read_text());random.Random(20261130).shuffle(rows)
         prompt=(ROOT/'情绪识别提示词.txt').read_text() if stage=='original' else (base/'prompts/single.txt').read_text()
@@ -55,5 +55,5 @@ def main():
             print(json.dumps({'sample_id':s['sample_id'],'stage':stage,'valid':sv,'seconds':r['latency_seconds'],'tokens':tokens,'error':r['error']},ensure_ascii=False),flush=True)
             if failure:raise RuntimeError(failure)
             torch.mps.empty_cache()
-    atomic(ROOT/'evaluation/qwen2_audio_complete.json',{'completed_at':now(),'original':512,'unanimous_single':128})
+    atomic(ROOT/'evaluation/qwen2_audio_complete.json',{'completed_at':now(),'original':0,'unanimous_single':128})
 if __name__=='__main__':main()
