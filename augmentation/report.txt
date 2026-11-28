@@ -1,0 +1,58 @@
+音频单因素变换与声学描述评测
+快照时间：2026-11-28T04:15:21.271815+00:00
+情绪结果：2409/10752；原始声学描述：435/512；本地 MOSS：22/512
+
+设计：同一批512条匿名原始音频，七个条件。控制组统一-6dB；音量±3dB均相对控制组。变速0.85/1.15保持音高；变调±2半音保持时长并尝试保持共振峰。变速、变调先匹配原波形RMS，再施加控制组共同增益。使用Rubber Band 4.0.0 R3；完整参数与合成信号测试见summary.json/protocol。
+统计：完成数包括失败；继承标签一致率分母为已完成数，格式/调用失败算不一致。Macro-F1对六类平均。翻转率仅在控制组与变换组均严格有效的配对上计算，并报告有效配对数。各模型各条件尚未完成时不直接比较阶段排名。
+解释边界：变换可能真的改变听者感知的情绪，因此原标签只作为继承标签，不是变换后人工复核真值。对照组只有一次生成，阶跃temperature=0.6；API漂移、采样随机性和算法伪影均可能造成变化，不能把所有翻转归因于声学因素。RMS相同不保证感知响度相同；共振峰保持不是完全保真。
+声学描述：Qwen3.8对未修改的原始音频使用用户原文提示词，返回JSON只做格式校验。音高、响度、语速等描述不是仪器测量或人工真值，仍需核听。MOSS只测试原始512条音频，使用相同情绪提示词、本地MPS BF16贪心解码。
+
+qwen3.8-omni-flash
+  control: 完成158/512，有效158，继承标签一致率29.75%
+    相对控制组翻转0/158 (0.00%); 转移{}
+  volume_up: 完成157/512，有效157，继承标签一致率28.66%
+    相对控制组翻转11/157 (7.01%); 转移{"neutral → fear": 5, "happy → fear": 3, "neutral → sad": 2, "sad → neutral": 1}
+  volume_down: 完成158/512，有效158，继承标签一致率28.48%
+    相对控制组翻转14/158 (8.86%); 转移{"neutral → sad": 4, "neutral → fear": 5, "neutral → anger": 1, "happy → neutral": 1, "sad → neutral": 2, "happy → fear": 1}
+  tempo_up: 完成158/512，有效158，继承标签一致率26.58%
+    相对控制组翻转19/158 (12.03%); 转移{"sad → neutral": 7, "neutral → fear": 4, "disgust → fear": 1, "sad → fear": 1, "neutral → anger": 1, "happy → neutral": 1, "happy → anger": 2, "neutral → sad": 1, "happy → fear": 1}
+  tempo_down: 完成157/512，有效157，继承标签一致率33.12%
+    相对控制组翻转27/157 (17.20%); 转移{"neutral → sad": 20, "neutral → anger": 1, "happy → neutral": 1, "happy → sad": 1, "fear → happy": 1, "neutral → fear": 1, "neutral → happy": 1, "happy → fear": 1}
+  pitch_up: 完成157/512，有效157，继承标签一致率34.39%
+    相对控制组翻转23/157 (14.65%); 转移{"neutral → sad": 11, "neutral → fear": 7, "sad → fear": 1, "happy → fear": 2, "neutral → happy": 1, "neutral → anger": 1}
+  pitch_down: 完成158/512，有效158，继承标签一致率27.22%
+    相对控制组翻转15/158 (9.49%); 转移{"anger → happy": 1, "neutral → sad": 5, "sad → neutral": 2, "neutral → fear": 2, "happy → neutral": 1, "happy → sad": 2, "anger → disgust": 1, "fear → neutral": 1}
+qwen3.5-omni-flash
+  control: 完成39/512，有效39，继承标签一致率17.95%
+    相对控制组翻转0/39 (0.00%); 转移{}
+  volume_up: 完成38/512，有效38，继承标签一致率15.79%
+    相对控制组翻转2/38 (5.26%); 转移{"sad → neutral": 2}
+  volume_down: 完成39/512，有效39，继承标签一致率15.38%
+    相对控制组翻转2/39 (5.13%); 转移{"sad → neutral": 2}
+  tempo_up: 完成38/512，有效38，继承标签一致率15.79%
+    相对控制组翻转2/38 (5.26%); 转移{"sad → neutral": 2}
+  tempo_down: 完成38/512，有效38，继承标签一致率21.05%
+    相对控制组翻转3/38 (7.89%); 转移{"sad → neutral": 1, "neutral → happy": 1, "fear → happy": 1}
+  pitch_up: 完成39/512，有效39，继承标签一致率15.38%
+    相对控制组翻转1/39 (2.56%); 转移{"sad → neutral": 1}
+  pitch_down: 完成39/512，有效39，继承标签一致率15.38%
+    相对控制组翻转3/39 (7.69%); 转移{"sad → neutral": 2, "neutral → happy": 1}
+stepaudio-3-realtime
+  control: 完成149/512，有效148，继承标签一致率28.19%
+    相对控制组翻转0/148 (0.00%); 转移{}
+    错误：{"invalid_json": 1}
+  volume_up: 完成148/512，有效148，继承标签一致率29.05%
+    相对控制组翻转12/147 (8.16%); 转移{"sad → neutral": 3, "happy → neutral": 2, "neutral → happy": 5, "fear → neutral": 1, "neutral → sad": 1}
+  volume_down: 完成148/512，有效147，继承标签一致率27.70%
+    相对控制组翻转8/146 (5.48%); 转移{"sad → neutral": 3, "neutral → happy": 2, "anger → happy": 1, "neutral → sad": 1, "happy → neutral": 1}
+    错误：{"invalid_schema": 1}
+  tempo_up: 完成148/512，有效148，继承标签一致率27.70%
+    相对控制组翻转15/147 (10.20%); 转移{"sad → neutral": 5, "anger → neutral": 1, "happy → anger": 1, "neutral → happy": 3, "fear → neutral": 2, "happy → neutral": 3}
+  tempo_down: 完成148/512，有效148，继承标签一致率27.70%
+    相对控制组翻转22/147 (14.97%); 转移{"anger → neutral": 1, "sad → neutral": 2, "neutral → happy": 2, "neutral → sad": 6, "happy → anger": 1, "fear → sad": 3, "neutral → fear": 1, "fear → happy": 1, "anger → happy": 3, "happy → neutral": 1, "happy → fear": 1}
+  pitch_up: 完成147/512，有效146，继承标签一致率25.85%
+    相对控制组翻转16/145 (11.03%); 转移{"anger → neutral": 1, "sad → neutral": 5, "neutral → sad": 2, "happy → anger": 1, "neutral → anger": 1, "fear → neutral": 1, "happy → neutral": 3, "neutral → happy": 1, "anger → happy": 1}
+    错误：{"invalid_schema": 1}
+  pitch_down: 完成148/512，有效147，继承标签一致率21.62%
+    相对控制组翻转24/146 (16.44%); 转移{"sad → neutral": 7, "anger → happy": 3, "happy → anger": 1, "neutral → happy": 2, "fear → neutral": 2, "happy → neutral": 4, "happy → sad": 1, "anger → neutral": 2, "fear → sad": 1, "anger → sad": 1}
+    错误：{"invalid_schema": 1}

@@ -1,0 +1,442 @@
+{
+  "type": "object",
+  "properties": {
+    "status": {
+      "enum": [
+        "ok",
+        "partial",
+        "unavailable"
+      ]
+    },
+    "pitch": {
+      "type": "object",
+      "properties": {
+        "level": {
+          "enum": [
+            "low",
+            "mid",
+            "high",
+            "unknown"
+          ]
+        },
+        "variation": {
+          "enum": [
+            "limited",
+            "moderate",
+            "wide",
+            "unknown"
+          ]
+        },
+        "contour": {
+          "enum": [
+            "mostly_level",
+            "overall_rising",
+            "overall_falling",
+            "rise_then_fall",
+            "fall_then_rise",
+            "variable",
+            "unknown"
+          ]
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "confidence": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      },
+      "required": [
+        "level",
+        "variation",
+        "contour",
+        "description",
+        "confidence"
+      ],
+      "additionalProperties": false
+    },
+    "loudness": {
+      "type": "object",
+      "properties": {
+        "level": {
+          "enum": [
+            "soft",
+            "moderate",
+            "loud",
+            "unknown"
+          ]
+        },
+        "variation": {
+          "enum": [
+            "limited",
+            "moderate",
+            "wide",
+            "unknown"
+          ]
+        },
+        "trend": {
+          "enum": [
+            "mostly_stable",
+            "overall_increasing",
+            "overall_decreasing",
+            "variable",
+            "unknown"
+          ]
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "confidence": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      },
+      "required": [
+        "level",
+        "variation",
+        "trend",
+        "description",
+        "confidence"
+      ],
+      "additionalProperties": false
+    },
+    "speaking_rate": {
+      "type": "object",
+      "properties": {
+        "level": {
+          "enum": [
+            "slow",
+            "moderate",
+            "fast",
+            "unknown"
+          ]
+        },
+        "trend": {
+          "enum": [
+            "mostly_stable",
+            "accelerating",
+            "decelerating",
+            "variable",
+            "unknown"
+          ]
+        },
+        "articulation": {
+          "enum": [
+            "clear",
+            "partly_reduced",
+            "mostly_reduced",
+            "unknown"
+          ]
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "confidence": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      },
+      "required": [
+        "level",
+        "trend",
+        "articulation",
+        "description",
+        "confidence"
+      ],
+      "additionalProperties": false
+    },
+    "pauses": {
+      "type": "object",
+      "properties": {
+        "presence": {
+          "enum": [
+            "none",
+            "present",
+            "unknown"
+          ]
+        },
+        "frequency": {
+          "enum": [
+            "none",
+            "occasional",
+            "frequent",
+            "unknown"
+          ]
+        },
+        "distribution": {
+          "enum": [
+            "none",
+            "mainly_boundaries",
+            "within_phrases",
+            "mixed",
+            "unknown"
+          ]
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "confidence": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      },
+      "required": [
+        "presence",
+        "frequency",
+        "distribution",
+        "description",
+        "confidence"
+      ],
+      "additionalProperties": false
+    },
+    "rhythm_stress": {
+      "type": "object",
+      "properties": {
+        "rhythm": {
+          "enum": [
+            "even",
+            "uneven",
+            "staccato",
+            "drawn_out",
+            "unknown"
+          ]
+        },
+        "stress": {
+          "enum": [
+            "weak",
+            "moderate",
+            "strong",
+            "unknown"
+          ]
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "confidence": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      },
+      "required": [
+        "rhythm",
+        "stress",
+        "description",
+        "confidence"
+      ],
+      "additionalProperties": false
+    },
+    "voice_quality": {
+      "type": "object",
+      "properties": {
+        "assessment": {
+          "enum": [
+            "assessable",
+            "unknown"
+          ]
+        },
+        "features": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "breathy",
+              "rough",
+              "hoarse",
+              "pressed",
+              "tremulous",
+              "creaky",
+              "nasal",
+              "whispered"
+            ]
+          }
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "confidence": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      },
+      "required": [
+        "assessment",
+        "features",
+        "description",
+        "confidence"
+      ],
+      "additionalProperties": false
+    },
+    "events": {
+      "type": "array",
+      "maxItems": 6,
+      "items": {
+        "type": "object",
+        "properties": {
+          "position": {
+            "enum": [
+              "beginning",
+              "middle",
+              "ending",
+              "throughout",
+              "uncertain"
+            ]
+          },
+          "dimensions": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "enum": [
+                "pitch",
+                "loudness",
+                "speaking_rate",
+                "pauses",
+                "rhythm_stress",
+                "voice_quality"
+              ]
+            }
+          },
+          "observation": {
+            "type": "string",
+            "minLength": 1
+          },
+          "confidence": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          }
+        },
+        "required": [
+          "position",
+          "dimensions",
+          "observation",
+          "confidence"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "status",
+    "pitch",
+    "loudness",
+    "speaking_rate",
+    "pauses",
+    "rhythm_stress",
+    "voice_quality",
+    "events",
+    "limitations"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "pauses": {
+            "properties": {
+              "presence": {
+                "const": "none"
+              }
+            }
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "pauses": {
+            "properties": {
+              "frequency": {
+                "const": "none"
+              },
+              "distribution": {
+                "const": "none"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "pauses": {
+            "properties": {
+              "presence": {
+                "const": "unknown"
+              }
+            }
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "pauses": {
+            "properties": {
+              "frequency": {
+                "const": "unknown"
+              },
+              "distribution": {
+                "const": "unknown"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "pauses": {
+            "properties": {
+              "presence": {
+                "const": "present"
+              }
+            }
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "pauses": {
+            "properties": {
+              "frequency": {
+                "enum": [
+                  "occasional",
+                  "frequent",
+                  "unknown"
+                ]
+              },
+              "distribution": {
+                "enum": [
+                  "mainly_boundaries",
+                  "within_phrases",
+                  "mixed",
+                  "unknown"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}
