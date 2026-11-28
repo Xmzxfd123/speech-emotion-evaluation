@@ -1,0 +1,171 @@
+CREMA-D 512条匿名音频情绪评测报告
+生成时间（UTC）：2026-11-28T03:18:57.935028+00:00
+
+一、实验范围与可复现性
+固定种子分层随机；六情绪近均衡；每种非中性情绪 LO/MD/HI 各12，其余XX；按说话者、句子覆盖加权抽样；预留3组同说话者同句子六情绪配对。非总体比例抽样。
+覆盖 91 位说话者、12 个句子，种子 20261128。
+本次按用户的新配置测试三个情绪模型，未测试原任务书中的 GPT/Gemini 或本地开源模型，不能将本次结果作为原四模型任务的完整交付。
+Captioner 仅预检1次返回404，随后用户明确取消，不纳入情绪模型排名。
+仅发送音频与冻结提示词，不发送原始文件名、标签或转写。Step 使用24kHz PCM16，Qwen 使用匿名WAV。
+{'qwen3.8-omni': 'qwen3.8-omni-flash', 'step-audio3-realtime': 'stepaudio-3-realtime'}
+用户要求将原120条扩大到512条，并按新配置测试三种情绪模型。
+用户在预检404后明确取消。
+初始每模型8并发引发qwen3.5限流；改为每模型4并发，并对3.5限制24次/分钟、其余50次/分钟。重试仅针对HTTP429/5xx和网络失败，旧结果归档，首尝试与最终结果分开计算。
+首次执行为停止限流请求被终止，最多24个在途请求可能已到达服务端但未形成落盘记录；费用和调用量仅为可观测下界。未落盘项续跑，不宣称严格单次调用。
+Qwen temperature=0，enable_thinking=false，max_tokens=1536；Step temperature=0.6，text-only，turn_detection=null，max_response_output_tokens=1536；接口参数存在差异，不能视为完全控制的模型基准。
+
+二、分类与输出结果（最新尝试；失败纳入错误）
+
+qwen3.8-omni-flash
+完成 512/512，有效预测 512，正确 168；Accuracy=32.81%，Macro-F1=0.2880
+JSON有效率=100.00%，结构有效率=100.00%；平均延迟=4.406408203125s，P95=7.2242s。
+首次请求：Accuracy=32.81%，Macro-F1=0.2879989535176912；记录请求次数=512，其中429=0。
+服务端累计用量（含已归档尝试）：{"completion_tokens": 29170, "prompt_tokens": 576112, "total_tokens": 605282}
+分情绪 Precision / Recall / F1 / Support：
+  anger: 0.8333 / 0.3488 / 0.4918 / 86
+  disgust: 0.0000 / 0.0000 / 0.0000 / 86
+  fear: 0.4510 / 0.2706 / 0.3382 / 85
+  happy: 0.8667 / 0.1529 / 0.2600 / 85
+  neutral: 0.2400 / 0.9882 / 0.3862 / 85
+  sad: 0.3103 / 0.2118 / 0.2517 / 85
+最典型两类有方向混淆：
+预测类别分布：{"anger": 36, "disgust": 2, "fear": 51, "happy": 15, "neutral": 350, "sad": 58}
+  sad → neutral: 64 条
+  happy → neutral: 60 条
+强度分组（Accuracy；固定六类Macro-F1；已完成数）：
+  LO: 3.33%; 0.03508771929824562; n=60
+  MD: 13.33%; 0.16203703703703703; n=60
+  HI: 45.00%; 0.40906315906315904; n=60
+  XX: 39.46%; 0.30156675607676797; n=332
+注意：LO/MD/HI中没有neutral，固定六类Macro-F1的理论上限为5/6；不可与XX直接作能力高低比较。强度样本主要来自IEO，存在文本混杂。
+
+qwen3.5-omni-flash
+完成 512/512，有效预测 512，正确 119；Accuracy=23.24%，Macro-F1=0.1671
+JSON有效率=100.00%，结构有效率=100.00%；平均延迟=3.4974783203125s，P95=6.5301s。
+首次请求：Accuracy=11.33%，Macro-F1=0.09724708352894261；记录请求次数=749，其中429=237。
+服务端累计用量（含已归档尝试）：{"prompt_tokens": 576624, "completion_tokens": 31668, "total_tokens": 608292}
+分情绪 Precision / Recall / F1 / Support：
+  anger: 0.9333 / 0.1628 / 0.2772 / 86
+  disgust: 0.0000 / 0.0000 / 0.0000 / 86
+  fear: 0.8889 / 0.0941 / 0.1702 / 85
+  happy: 0.7692 / 0.1176 / 0.2041 / 85
+  neutral: 0.1816 / 1.0000 / 0.3074 / 85
+  sad: 0.2857 / 0.0235 / 0.0435 / 85
+最典型两类有方向混淆：
+预测类别分布：{"anger": 15, "disgust": 0, "fear": 9, "happy": 13, "neutral": 468, "sad": 7}
+  disgust → neutral: 83 条
+  sad → neutral: 83 条
+强度分组（Accuracy；固定六类Macro-F1；已完成数）：
+  LO: 0.00%; 0.0; n=60
+  MD: 6.67%; 0.0989010989010989; n=60
+  HI: 30.00%; 0.31455912508544087; n=60
+  XX: 29.22%; 0.14537328208711855; n=332
+注意：LO/MD/HI中没有neutral，固定六类Macro-F1的理论上限为5/6；不可与XX直接作能力高低比较。强度样本主要来自IEO，存在文本混杂。
+
+stepaudio-3-realtime
+完成 512/512，有效预测 509，正确 163；Accuracy=31.84%，Macro-F1=0.2764
+JSON有效率=100.00%，结构有效率=99.41%；平均延迟=4.712108203125s，P95=7.5178s。
+首次请求：Accuracy=31.84%，Macro-F1=0.27639114143627963；记录请求次数=512，其中429=0。
+服务端累计用量（含已归档尝试）：{"total_tokens": 615515, "input_tokens": 586666, "output_tokens": 28849}
+分情绪 Precision / Recall / F1 / Support：
+  anger: 0.7442 / 0.3721 / 0.4961 / 86
+  disgust: 0.0000 / 0.0000 / 0.0000 / 86
+  fear: 0.6087 / 0.1647 / 0.2593 / 85
+  happy: 0.7436 / 0.3412 / 0.4677 / 85
+  neutral: 0.2234 / 0.9882 / 0.3644 / 85
+  sad: 0.1429 / 0.0471 / 0.0708 / 85
+最典型两类有方向混淆：
+预测类别分布：{"anger": 43, "disgust": 0, "fear": 23, "happy": 39, "neutral": 376, "sad": 28}
+  sad → neutral: 75 条
+  disgust → neutral: 71 条
+强度分组（Accuracy；固定六类Macro-F1；已完成数）：
+  LO: 5.00%; 0.07008547008547009; n=60
+  MD: 13.33%; 0.15527065527065528; n=60
+  HI: 28.33%; 0.23958333333333334; n=60
+  XX: 40.66%; 0.3273511430090377; n=332
+注意：LO/MD/HI中没有neutral，固定六类Macro-F1的理论上限为5/6；不可与XX直接作能力高低比较。强度样本主要来自IEO，存在文本混杂。
+
+三、意见分歧与错误案例（原始声学解释供人工核验）
+
+样本 s_01855a4f64e702c8；数据集=happy，强度=XX，演员=1035，句子=TSI。
+  qwen3.8-omni-flash: disgust（confidence=0.85）；证据原文：说话人在句末对“slick”一词施加了明显的重音，并伴随音调下沉与略带粗糙的紧绷音质，这种强调性的厌恶语气支持 disgust 的判断。
+  qwen3.5-omni-flash: neutral（confidence=0.75）；证据原文：说话者以平稳的语速和自然的音高陈述事实，仅在'slick'一词上有轻微重音，整体缺乏愤怒、恐惧或悲伤等情绪的明显声学特征。
+  stepaudio-3-realtime: neutral（confidence=0.7）；证据原文：整段话语速平稳，音量适中，音高无明显剧烈波动，仅客观陈述表面光滑的事实，未呈现愤怒、厌恶、恐惧、高兴、悲伤的典型声学特征。
+核验重点：上述模型证据可能相互冲突，需播放音频核实；不能仅凭标签判定某条声学描述真实或虚假。
+
+样本 s_031570a74ffce796；数据集=anger，强度=XX，演员=1021，句子=ITS。
+  qwen3.8-omni-flash: fear（confidence=0.85）；证据原文：整句语速偏慢且音量较低，声音带有明显的气声和轻微颤抖，尤其在句末‘before’处气息不稳，这些声学特征共同指向紧张与不安的恐惧情绪。
+  qwen3.5-omni-flash: neutral（confidence=0.85）；证据原文：说话者语速平稳，音高无明显起伏，音量适中且无颤抖或紧绷感，整体呈现冷静陈述的状态。
+  stepaudio-3-realtime: neutral（confidence=0.8）；证据原文：整段语音语速适中，音量平稳，无明显音高起伏、重音偏移或情绪性声学特征，语气为平实的陈述感。
+核验重点：上述模型证据可能相互冲突，需播放音频核实；不能仅凭标签判定某条声学描述真实或虚假。
+
+样本 s_0a040bbd2462cfa8；数据集=disgust，强度=XX，演员=1016，句子=ITH。
+  qwen3.8-omni-flash: fear（confidence=0.85）；证据原文：整段语音音量极低且伴有明显的气声与轻微颤抖，语速缓慢并带有迟疑感，这种压抑、紧张且不稳定的发声方式符合恐惧情绪下的声学表现。
+  qwen3.5-omni-flash: neutral（confidence=0.85）；证据原文：说话者语速平稳、音高无明显起伏，音量适中且无颤抖或紧绷感，整体呈现客观陈述的语气。
+  stepaudio-3-realtime: neutral（confidence=0.8）；证据原文：该句语速平缓，音高与音量均无明显起伏，无颤抖、紧绷等特殊声学特征，仅以平稳语气陈述内容，未呈现其余五类情绪的典型声音表现。
+核验重点：上述模型证据可能相互冲突，需播放音频核实；不能仅凭标签判定某条声学描述真实或虚假。
+
+样本 s_29565da389be3928；数据集=sad，强度=XX，演员=1006，句子=TSI。
+  qwen3.8-omni-flash: fear（confidence=0.85）；证据原文：整段语音音量极低且伴随明显气声，语速缓慢并带有轻微颤抖，这种压抑、紧张的声音表现符合恐惧情绪的特征。
+  qwen3.5-omni-flash: neutral（confidence=0.85）；证据原文：说话者语速平稳、音高无明显起伏，音量适中且无颤抖或紧绷感，整体呈现客观陈述的语气。
+  stepaudio-3-realtime: fear（confidence=0.8）；证据原文：说话人压低音量，语速缓慢，声线带有轻微颤抖和气声，整体语气紧绷不安，符合恐惧情绪的典型声学表现。
+核验重点：上述模型证据可能相互冲突，需播放音频核实；不能仅凭标签判定某条声学描述真实或虚假。
+
+样本 s_2a94e9ec2d9bcb0f；数据集=fear，强度=XX，演员=1056，句子=MTI。
+  qwen3.8-omni-flash: sad（confidence=0.85）；证据原文：整段语音语速缓慢，音量较低且气息感明显，句末音高持续下降并带有叹息般的拖长，这些声学特征共同支持了悲伤的情绪判断。
+  qwen3.5-omni-flash: neutral（confidence=0.75）；证据原文：说话者语速平稳、音高无明显起伏且音量适中，句末呈现自然的降调，整体缺乏愤怒、悲伤或恐惧等情绪特有的颤抖、急促或紧绷特征。
+  stepaudio-3-realtime: sad（confidence=0.72）；证据原文：说话人语速偏慢，声线低沉无力，句末音调明显下沉，整体语气带着低落感，无明快或激烈的情绪表现。
+核验重点：上述模型证据可能相互冲突，需播放音频核实；不能仅凭标签判定某条声学描述真实或虚假。
+
+样本 s_96a40cd19b098e03；数据集=neutral，强度=XX，演员=1024，句子=MTI。
+  qwen3.8-omni-flash: sad（confidence=0.85）；证据原文：整段语音语速缓慢，音量较低且气息感明显，句末音调持续下行并伴随拖长，这些声学特征共同指向低落、无力的悲伤情绪。
+  qwen3.5-omni-flash: neutral（confidence=0.9）；证据原文：说话者语速平稳、音高变化极小且无明显重音，整体呈现客观陈述的语气，未表现出其他五类情绪的声学特征。
+  stepaudio-3-realtime: neutral（confidence=0.9）；证据原文：整段语音语速平缓，音高无明显起伏，音量稳定，语气松弛自然，未表现出愤怒、厌恶、恐惧、愉悦、悲伤等强烈情绪特征。
+核验重点：上述模型证据可能相互冲突，需播放音频核实；不能仅凭标签判定某条声学描述真实或虚假。
+
+四、同一说话者同一句子的不同情绪表达
+
+演员 1003，句子 IOM：
+  s_67c7b049352da78c 标注=fear；qwen3.8-omni-flash=neutral；qwen3.5-omni-flash=neutral；stepaudio-3-realtime=neutral
+  s_ce1a7ce8fa8ebead 标注=anger；qwen3.8-omni-flash=anger；qwen3.5-omni-flash=neutral；stepaudio-3-realtime=anger
+  s_8f54271d2ca785d1 标注=happy；qwen3.8-omni-flash=neutral；qwen3.5-omni-flash=neutral；stepaudio-3-realtime=happy
+  s_cf06ced040d5aa0a 标注=neutral；qwen3.8-omni-flash=neutral；qwen3.5-omni-flash=neutral；stepaudio-3-realtime=neutral
+  s_c1799bcd1df6b53f 标注=disgust；qwen3.8-omni-flash=neutral；qwen3.5-omni-flash=neutral；stepaudio-3-realtime=neutral
+  s_0f1546fffbf45248 标注=sad；qwen3.8-omni-flash=neutral；qwen3.5-omni-flash=neutral；stepaudio-3-realtime=neutral
+
+演员 1029，句子 TSI：
+  s_3e6977c3cc20fbef 标注=disgust；qwen3.8-omni-flash=fear；qwen3.5-omni-flash=neutral；stepaudio-3-realtime=fear
+  s_05c8300dddfa8385 标注=neutral；qwen3.8-omni-flash=neutral；qwen3.5-omni-flash=neutral；stepaudio-3-realtime=neutral
+  s_9aff9db5cdefe378 标注=happy；qwen3.8-omni-flash=fear；qwen3.5-omni-flash=neutral；stepaudio-3-realtime=happy
+  s_a66f5d896a23af23 标注=fear；qwen3.8-omni-flash=fear；qwen3.5-omni-flash=fear；stepaudio-3-realtime=fear
+  s_f96fe2af792a029e 标注=anger；qwen3.8-omni-flash=anger；qwen3.5-omni-flash=neutral；stepaudio-3-realtime=anger
+  s_6b01361b180724ac 标注=sad；qwen3.8-omni-flash=fear；qwen3.5-omni-flash=neutral；stepaudio-3-realtime=happy
+
+演员 1050，句子 IWW：
+  s_2afe4db96385dc8c 标注=sad；qwen3.8-omni-flash=sad；qwen3.5-omni-flash=neutral；stepaudio-3-realtime=neutral
+  s_e68f18dc06cc221d 标注=fear；qwen3.8-omni-flash=sad；qwen3.5-omni-flash=neutral；stepaudio-3-realtime=neutral
+  s_c2ad05e81da672b9 标注=happy；qwen3.8-omni-flash=neutral；qwen3.5-omni-flash=neutral；stepaudio-3-realtime=neutral
+  s_c39bd64995271750 标注=disgust；qwen3.8-omni-flash=neutral；qwen3.5-omni-flash=neutral；stepaudio-3-realtime=neutral
+  s_e9df9e8932fd921a 标注=anger；qwen3.8-omni-flash=neutral；qwen3.5-omni-flash=neutral；stepaudio-3-realtime=neutral
+  s_a221b41fd1370e98 标注=neutral；qwen3.8-omni-flash=neutral；qwen3.5-omni-flash=neutral；stepaudio-3-realtime=neutral
+
+五、基于本轮结果的局限与错误总结
+对照基线：始终预测样本最多类别的Accuracy为86/512=16.80%；这只是多数类基线，不是模型性能目标。
+qwen3.8-omni-flash：有效预测中 neutral 占 350/512；当前最低分类F1为 disgust（0.0000）；confidence≥0.8但与标注不符共 341 条。自评把握不能替代正确性或证据真实性核验。
+qwen3.5-omni-flash：有效预测中 neutral 占 468/512；当前最低分类F1为 disgust（0.0000）；confidence≥0.8但与标注不符共 380 条。自评把握不能替代正确性或证据真实性核验。
+stepaudio-3-realtime：有效预测中 neutral 占 376/509；当前最低分类F1为 disgust（0.0000）；confidence≥0.8但与标注不符共 325 条。自评把握不能替代正确性或证据真实性核验。
+1. 三模型的主要有方向混淆及分歧案例表明，短语音的情绪边界仍不稳定；具体类别和数量以上述统计为准。
+2. 输出声学解释只是模型陈述。没有人工核听或可信声学测量，不可声称模型确实利用了这些线索；即使预测正确，解释也可能笼统或不符。
+3. 相同台词配对能减少词义差异，但无法单独证明模型排除了语义捷径；没有音频消融或文本对照，不能作因果结论。
+4. 数据为演员表演、固定12句英文和分层抽样；不代表自然会话、中文或实际业务分布。总体Accuracy不等于原7442条数据按比例的估计。
+5. Qwen3.5的429是服务限流问题，不是情绪识别错误的证据。首次结果将它按失败计入；补测后结果用于分析成功获得预测时的能力，两者均保留。
+6. 三模型的采样温度、音频传输协议与重采样处理不同；当前对比是实际调用配置对比，不是所有解码条件一致的受控实验。
+7. 未形成已核听的0/1/2分声学证据质量结果；页面提供核验与导出功能，不伪造人工评分。
+8. 实际费用需核对平台账单；usage统计仅覆盖已保存响应，终止时在途请求可能额外计费。
+
+六、交付与复查
+manifest.json：512条匿名编号、原始映射、标签、音频SHA256。
+results/<model>/*.json：每条最新结果及原始传输事件；attempts/：历史失败尝试。
+predictions.csv / predictions.jsonl / results.json：逐条预测；metrics.json：统计与首次结果。
+sampling.json / protocol_notes.json / 两份冻结提示词：抽样、参数与协议变更。
+网页：逐条播放、标注与预测、错误/分歧/配对筛选、混淆矩阵、人工评分与导出。
